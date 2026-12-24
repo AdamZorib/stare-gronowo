@@ -10,7 +10,7 @@ Pierwszy raz wieś pojawia się w dokumencie z 1349 roku, pod nazwą „Grymo
 
 ### Sołtys bez sołectwa
 
-W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w Bukowie. Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w [Bukowie](https://adamzorib.github.io/bukowo/). Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Kazimierz Wielki
 
@@ -148,7 +148,7 @@ Pastor Grützmacher służył tu od 1787 roku do śmierci w 1845 roku. [3](ht
 
 Licytacja po pastorze. [27](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
 
-Dwa lata później następny dziedzic, von Gemmingen, wystawił na licytację meble z dworu: szafy, sofy, stoły i łóżka. [28](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
+Dwa lata później von Gemmingen, który był dziedzicem po Peletach, wystawił na licytację meble z dworu: szafy, sofy, stoły i łóżka. [28](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
 
 ![„Mahoniowe i brzozowe”](assets/meble1847.webp)
 
@@ -160,7 +160,7 @@ W 1831 roku przez Prusy szła cholera. Dotarła i do Grunau. W listopadzie u
 
 ### Nowe Gronowo
 
-W 1841 roku dziedzic chciał oddać w wieczystą dzierżawę 49 działek w lesie. [26](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) Od 1846 roku na ziemi Grunau i Wedelshofu powstawała nowa wieś. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853) W 1856 roku król zrobił z niej osobną gminę, Neu Grunau. [30](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Dziś to Nowe Gronowo.
+W 1841 roku dziedzic chciał oddać w wieczystą dzierżawę 49 działek w lesie. [26](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) Od 1846 roku na ziemi Grunau i Wedelshofu powstawała nowa wieś. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853) W 1856 roku król zrobił z niej osobną gminę, Neu Grunau. [30](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Dziś to [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/).
 
 ### Sześćdziesiąt stóp od ulicy
 
@@ -179,6 +179,8 @@ Po wsi krążył stary dębowy kij, gruby jak noga. Sołtys przyklejał na nim l
 ![„Kij gruby jak noga”](assets/kij1882.webp)
 
 Notatka zbieracza ludowych zwyczajów. [32](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
+
+Wilhelm Uthke miał w 1887 roku 65 lat i wciąż uczył. Miał 151 uczniów i jednego pomocnika. Ten pomocnik, Alfred Milz, miał dwadzieścia dwa lata. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up)
 
 ### Zasłonięty obraz
 
@@ -372,10 +374,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 990 | Wieś 464, dwór 526. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n34/mode/1up) |
 | 1910 | 1004 | Wieś 482, dwór 522. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up) |
 | 1925 | 1136 | 934 ewangelików, 193 katolików. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) |
-| 1933 | 975 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
-| 1939 | 985 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
+| 1933 | 975 | Spis powszechny. Cała gmina. [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
+| 1939 | 985 | Spis powszechny. Cała gmina. [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
 | 2000 | ponad 800 | Dane z gazety. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59938) |
-| 2002 | 711 | Spis powszechny. [62](https://www.polskawliczbach.pl/wies_Stare_Gronowo) |
+| 2002 | 711 | Spis powszechny. [63](https://www.polskawliczbach.pl/wies_Stare_Gronowo) |
 | 2010 | 710 | Dane z gazety. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646) |
 | 2021 | 639 | Spis powszechny. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo) |
 
@@ -433,7 +435,7 @@ W niemieckich wykazach szukaj zestawu *Grunau, Kreis Flatow*. Nazwa powiatu jes
 
 W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy w Kamieniu Krajeńskim, po niemiecku Kamin. Na miejscu był też urząd stanu cywilnego. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [63](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -479,7 +481,7 @@ Młyn nad Kamionką, przy samej granicy. [41](http://maps.mapywig.org/m/German_m
 
 Sąsiednia wieś na południu. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-**Kroniki okolicy** [Bukowo](https://adamzorib.github.io/bukowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Starym Gronowie z mapy
 
@@ -711,13 +713,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 60. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) · DE  
    S. 492–493, nr 25, i s. 496–497, nr 133 „Grunau”: wieś 448 osób, dwór 363, razem 79 domów; w 1867 roku 475 i 340 osób. Dwór stoi na obrazie 510. — Odczyt ze skanu · XII 2026
 
-61. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) · DE  
+61. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) · DE  
+   S. 82–83, nr 14: szkoła ewangelicka, 2 klasy, 2 nauczycieli, 151 uczniów; Wilhelm Uthke, ur. 7 III 1822, i Alfred Milz, ur. 14 IV 1865. — Odczyt ze skanu · XII 2026
+
+62. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) · DE  
    Mieszkańcy gminy Grunau: 1925: 456, 1933: 975, 1939: 985. — Sprawdzono ze źródłem · XII 2026
 
-62. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Stare_Gronowo) · PL  
+63. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Stare_Gronowo) · PL  
    Mieszkańcy w spisach powszechnych: 711 w 2002 roku i 639 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
