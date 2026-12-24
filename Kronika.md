@@ -4,11 +4,13 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Las do wycięcia
 
-Stare Gronowo leży na Krajnie, niedaleko Debrzna. Do 1945 roku nazywało się Grunau. [8](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873) Ma dwór z parkiem, kościół generała i zakład, w którym wypalano kafle.
+Stare Gronowo leży na Krajnie, niedaleko Debrzna. Do 1945 roku nazywało się Grunau. [9](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873) Ma dwór z parkiem, kościół generała i zakład, w którym wypalano kafle.
+
+Pierwszy raz wieś pojawia się w dokumencie z 1349 roku, pod nazwą „Grymowo”. [9](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873) W tym samym roku zapisano też strugę Curvus, czyli Krzywą. To najpewniej struga, która płynie przez wieś. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853)
 
 ### Sołtys bez sołectwa
 
-W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w Bukowie. Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w Bukowie. Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Kazimierz Wielki
 
@@ -16,253 +18,329 @@ W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w Bukowie. Powód b
 
 Trzy razy w roku wieś musiała podać obiad sędziemu: raz sołtys, dwa razy chłopi. Kto nie podał, płacił. Na wojnę sołtys miał jechać konno, w pancerzu i hełmie. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Pismo wydał Jan z Czarnkowa, autor słynnej kroniki. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Był to ostatni rok życia króla.
+Król zmienił też prawo. Od tej pory o kradzież, zabójstwo czy podpalenie nie sądził tu królewski urzędnik. Sądził sołtys, według prawa z Chełmna. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Obok wsi rósł las dębowy. Ludzie, którzy mieli go wykarczować, dostali osobne pismo. Przez kilka lat nie płacili nic. Ilu lat? Pisarz, który przepisywał dokument, tej liczby nie wpisał. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Oba pisma wyszły z rąk Jana z Czarnkowa, podkanclerzego i autora słynnej kroniki. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Był to ostatni rok życia króla.
 
 ### Wieś w zastawie
 
-W 1397 roku wojewoda Sędziwój z Szubina zastawił wieś i las [Krzyżakom](https://adamzorib.github.io/czarne/slownik.html#komtur). [7](https://www.digitale-sammlungen.de/de/view/bsb00054657?page=18) W 1432 roku wrogowie zabrali stąd 16 sztuk bydła i cztery konie. [8](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873)
+W 1397 roku wojewoda Sędziwój z Szubina zastawił wieś i las [Krzyżakom](https://adamzorib.github.io/czarne/slownik.html#komtur). Umówiono się, że gdyby król się sprzeciwił, zakon dostanie pieniądze z powrotem. [8](https://www.digitale-sammlungen.de/de/view/bsb00054657?page=18) Czterdzieści lat później kolejni panowie prosili o zwrot wsi. Wielki mistrz odmówił. [8](https://www.digitale-sammlungen.de/de/view/bsb00054657?page=18)
+
+### Bydło, konie i garnki
+
+Na pograniczu nie było spokojnie. W 1432 roku wrogowie zabrali stąd 16 sztuk bydła i cztery konie. Trzy lata później przyjechał niejaki Runge z Sypniewa. Wziął cztery sztuki bydła i wiele domowych sprzętów, „nawet kościoła nie uszanował”. [9](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873)
 
 ## 1454–1772 · Na kolanach nad strugą
 
+### Kolejni panowie
+
+Po wojnie trzynastoletniej król oddał wieś Ostrorogowi. Potem mieli ją Grudzińscy, Potuliccy, Podewilsowie i Goltzowie. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+
 ### Zabrane siekiery
 
-Dziedzic Goltz i miasto Debrzno spierali się o las Babusch. W listopadzie 1679 roku pięciu leśnych Goltza pobiło mieszczan i zabrało im siekiery. W styczniu Goltz sam znieważył burmistrza Nitzego na jeziorze, przy ludziach. [10](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=8)
+W 1413 roku wielki mistrz dał miastu Debrzno prawa w lesie Babusch. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) Panowie z Grunau uważali ten las za swój. W 1605 roku sam król musiał upomnieć Podewilsa, żeby nie nękał mieszczan. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) Nie pomogło.
+
+Dziedzicem był potem Eccard von der Goltz. W listopadzie 1679 roku pięciu leśnych Goltza pobiło mieszczan i zabrało im siekiery. W styczniu Goltz sam znieważył burmistrza Nitzego na jeziorze, przy ludziach. Miasto rozesłało listy do sąsiadów: jeśli nic nie zrobimy, małe miasta stracą swoje prawa. [11](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=8)
 
 ### Sucha struga
 
-17 listopada 1681 roku królewscy komisarze szli przez las i bagno. Kazali sypać kopce graniczne. Na wielkim kamieniu był już krzyż, więc wykuto drugi. [9](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+17 listopada 1681 roku królewscy komisarze szli przez las i bagno. Kazali sypać kopce graniczne. Na wielkim kamieniu był już krzyż, więc wykuto drugi. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
 
-Przy strudze Staluna stanęli. Miała nieść dużo wody, a była sucha. Czy to na pewno ona? Burmistrz i mieszczanie uklękli, podnieśli palce i przysięgli, że tak. [9](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) Król Jan III Sobieski przyznał las miastu. [9](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+Przy strudze Staluna stanęli. Miała nieść dużo wody, a była sucha. Czy to na pewno ona? Burmistrz i mieszczanie uklękli, podnieśli palce i przysięgli, że tak. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) Król Jan III Sobieski przyznał las miastu. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) Podróże i pobyt posłów w Warszawie kosztowały Debrzno trzy tysiące talarów. [11](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=8)
 
 ![Dwanaście kopców](assets/przysiega1681.webp)
 
-Łaciński protokół w druku z 1891 roku. Nazwisko „Matthias Nitze” stoi w trzecim wierszu od dołu. [9](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+Łaciński protokół w druku z 1891 roku. Nazwisko „Matthias Nitze” stoi w trzecim wierszu od dołu. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+
+### Kościół do rozbiórki
+
+Kościół był w rękach luteranów. Katoliccy biskupi chcieli go odzyskać. W 1720 roku sąd dał dziedzicowi sześć tygodni na usunięcie pastora. W 1740 roku kazano kościół rozebrać. [9](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873) Nic z tego nie wyszło. Pastor został, a z nim kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
 ### Próba wody
 
-Catharina Bätke mieszkała w Myśligoszczy. Pastor zapisał, że była miła, bystra i gospodarna. Bydło dobrze się jej chowało. Sąsiedzi zaczęli mówić o czarach. [11](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
+Catharina Bätke mieszkała w Myśligoszczy. Pastor zapisał, że była miła, bystra i gospodarna. Bydło dobrze się jej chowało. Sąsiedzi zaczęli mówić o czarach. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
-W okolicy podejrzanych wrzucano do wody. Kto nie tonął, uchodził za czarownika. Catharina sama namówiła męża, żeby zawiózł ją na taką próbę do Grunau. Unosiła się na wodzie, tak jak inne. [11](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
+W okolicy podejrzanych wrzucano do wody. Kto nie tonął, uchodził za czarownika. Catharina sama namówiła męża, żeby zawiózł ją na taką próbę do Grunau. Unosiła się na wodzie, tak jak inne. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
-Dwór uznał ją za niewinną, bo zgłosiła się sama. Ludzie nie uwierzyli. Kiedy zmarła w 1734 roku, pastor Lachmann napisał w księdze, że ta próba to żadna próba, tylko zabobon. [11](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
+Dwór uznał ją za niewinną, bo zgłosiła się sama. Ludzie nie uwierzyli. Kiedy zmarła w 1734 roku, pastor Lachmann napisał w księdze, że ta próba to żadna próba, tylko zabobon. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
 ![„Miła kobieta”](assets/czary1734.webp)
 
-Zapis pastora z księgi zmarłych, wydrukowany w 1882 roku. [11](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
+Zapis pastora z księgi zmarłych, wydrukowany w 1882 roku. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
 ## 1772–1871 · Generał pyta
 
 ![Wieś i wielki las](assets/mapa1800.webp)
 
-Grunau, na zachód las Babusch, na północy młyn nad Kamionką. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Grunau, na zachód las Babusch, na północy młyn nad Kamionką. [13](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Karczma „Pod Zielonym Jeleniem”
+
+Na zachód od wsi ciągnął się wielki las. Stała w nim karczma „Pod Zielonym Jeleniem” i dom zwany Zamkiem w Lesie. Karczmę przy hucie ludzie nazywali Kawiarnią. Dziś nie ma żadnego z tych miejsc. Znamy je z ksiąg gruntowych. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853)
 
 ### Generał von Pelet
 
-Dziedzicem był wtedy pruski generał von Pelet. Kazał żołnierzom pływać, biegać i szermować, a młodym oficerom pisać sprawozdania. W 1806 roku dostał się do niewoli i odszedł z wojska. Zmarł tutaj w 1823 roku. Miał 81 lat. [13](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255)
+Około 1800 roku dziedzicem był pruski generał von Pelet. W 1794 roku szturmował szańce pod Warszawą. Kazał żołnierzom pływać, biegać i szermować, a młodym oficerom pisać sprawozdania. W 1806 roku dostał się do niewoli i odszedł z wojska. Zmarł tutaj w 1823 roku. Miał 81 lat. [14](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255)
 
 ![Życie generała](assets/pelet1835.webp)
 
-Książka o pruskich generałach. U dołu: „jedyny generał armii”, który szedł za nowym sposobem wojowania. [13](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255)
+Książka o pruskich generałach. U dołu: „jedyny generał armii”, który szedł za nowym sposobem wojowania. [14](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255)
 
-W 1802 roku wieś dostała murowany kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Generał zapłacił i sam narysował plan. [14](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193) Kościół stoi do dziś. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
+W 1802 roku wieś dostała murowany kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Generał zapłacił i sam narysował plan. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193) Kościół stoi do dziś. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
 
 ### Szkoła z 1809 roku
 
-Izba miała sześć okien. Na ścianach wisiało ponad sześćdziesiąt mądrych zdań, wypisanych dużymi literami. Dziewczęta nosiły czerwone wstążki. Generał przychodził i sam odpytywał dzieci. Tym, które lepiej czytały, dał po książeczce o ratowaniu przy pożarze. [14](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
+Izba miała sześć okien. Na ścianach wisiało ponad sześćdziesiąt mądrych zdań, wypisanych dużymi literami. Dziewczęta nosiły czerwone wstążki. Generał przychodził i sam odpytywał dzieci. Dwudziestu ośmiu, które lepiej czytały, dał po książeczce o tym, co robić w biedzie i przy pożarze. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
+
+Nauczyciel nazywał się Spitke. Uczył czytać także pisma z urzędu, a do śpiewu grał na skrzypcach. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
 
 ![Sześć okien](assets/szkola1809.webp)
 
-Opis szkoły w Grunau, druk z 1883 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
+Opis szkoły w Grunau, druk z 1883 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
 
 ### Styczeń 1813
 
-Napoleon przegrał w Rosji. 17 stycznia 1813 roku pod Grunau zebrał się pruski batalion, który osłaniał odwrót cesarskiej gwardii. Rosjanie skręcili za Francuzami i zabrali im prawie wszystkie wozy. [15](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=10)
+Napoleon przegrał w Rosji. 17 stycznia 1813 roku pod Grunau zebrał się pruski batalion, który osłaniał odwrót cesarskiej gwardii. Rosjanie skręcili za Francuzami i zabrali im prawie wszystkie wozy. [16](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=10)
 
 ### Postrach podróżnych
 
-Wiosną i jesienią drogi do Jastrowia i Debrzna były nie do przejechania. Generał kazał je wyrównać, zbudować mosty i posadzić drzewa. Pochwaliła go za to gazeta w Berlinie. [16](https://www.digitale-sammlungen.de/de/view/bsb10486253?page=730)
+Wiosną i jesienią drogi do Jastrowia i Debrzna były nie do przejechania. Generał kazał je wyrównać, zbudować mosty i posadzić drzewa. Pochwaliła go za to gazeta w Berlinie. [17](https://www.digitale-sammlungen.de/de/view/bsb10486253?page=730)
 
 ![„Postrach podróżnych”](assets/droga1817.webp)
 
-Berlińska gazeta chwali nową drogę. [16](https://www.digitale-sammlungen.de/de/view/bsb10486253?page=730)
+Berlińska gazeta chwali nową drogę. [17](https://www.digitale-sammlungen.de/de/view/bsb10486253?page=730)
 
 ### Huta w lesie
 
-Generał założył też hutę szkła. W 1825 roku jej kierownik Börner polecał butelki, flaszki do likieru, szkło dla aptek i szyby „każdego rozmiaru”. [18](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=152) Hutę zlikwidowano w 1848 roku. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853)
+Generał założył też hutę szkła. W 1821 roku zapowiedział, że wydzierżawi ją na dwanaście lat. [19](https://www.digitale-sammlungen.de/de/view/bsb10001666?page=571) Dwa lata później dzierżawcy szukała już wdowa po nim. Huta, pisała, leży „pośrodku lasów”, pięć mil od rzeki, którą można wysłać towar. [20](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=342)
+
+![„Pośrodku lasów”](assets/huta1823.webp)
+
+Generałowa szuka dzierżawcy huty. [20](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=342)
+
+W 1825 roku kierownik huty Börner polecał butelki, flaszki do likieru, szkło dla aptek i szyby „każdego rozmiaru”. [21](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=152) Hutę zlikwidowano w 1848 roku. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853)
 
 ![„Flaszki do likieru”](assets/huta1825.webp)
 
-Ogłoszenie kierownika huty. [18](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=152)
+Ogłoszenie kierownika huty. [21](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=152)
 
 ### Generałowa
 
-Po śmierci męża majątkiem zajęła się Karoline von Pelet, z domu von Wedel. Założyła folwark i nazwała go Wedelshof, na cześć swoich rodziców. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853)
+Po śmierci męża majątkiem zajęła się Karoline von Pelet, z domu von Wedel. Założyła folwark i nazwała go Wedelshof, na cześć swoich rodziców. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853) W 1833 roku ogłosiła, że szuka dzierżawcy. W Grunau można było trzymać dwa tysiące owiec i stał tam nowy aparat do pędzenia wódki. [22](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=465)
+
+![„Generałowa von Pelet z domu von Wedel”](assets/dzierzawa1833.webp)
+
+Ogłoszenie o dzierżawie majątku. [22](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=465)
 
 ### Pięćdziesiąt osiem lat
 
-Pastor Grützmacher służył tu od 1787 roku do śmierci w 1845 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Zostawił bogatą bibliotekę, wóz, sanie i dwie krowy. Wszystko poszło na licytację. [20](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370) Dwa lata później następny dziedzic wyprzedał meble z dworu. [21](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
+Pastor Grützmacher służył tu od 1787 roku do śmierci w 1845 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Po pięćdziesięciu latach pracy dostał od króla order. [24](https://www.digitale-sammlungen.de/de/view/bsb10486443?page=309) Chrzest kosztował u niego 22 srebrne grosze, a konfirmacja talara. [23](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=705) Zostawił bogatą bibliotekę, wóz, sanie i dwie krowy. Wszystko poszło na licytację. [26](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
+
+![„Bogaty zbiór książek”](assets/licytacja1845.webp)
+
+Licytacja po pastorze. [26](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
+
+Dwa lata później następny dziedzic, von Gemmingen, wyprzedał meble z dworu: szafy, sofy, stoły i łóżka. [27](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
 
 ![„Mahoniowe i brzozowe”](assets/meble1847.webp)
 
-Licytacja mebli we dworze. [21](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
+Licytacja mebli we dworze. [27](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
 
 ### Nowe Gronowo
 
-W 1841 roku dziedzic wystawił na sprzedaż 49 działek w lesie. [19](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) Od 1846 roku powstawała tam nowa wieś. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853) W 1856 roku król zrobił z niej osobną gminę, Neu Grunau. [22](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Dziś to Nowe Gronowo.
+W 1841 roku dziedzic wystawił na sprzedaż 49 działek w lesie. [25](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) Od 1846 roku powstawała tam nowa wieś. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853) W 1856 roku król zrobił z niej osobną gminę, Neu Grunau. [29](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Dziś to Nowe Gronowo.
+
+### Sześćdziesiąt stóp od ulicy
+
+W 1847 roku nowy właściciel Livonius chciał postawić gorzelnię z kotłem parowym. Ogłosił to w gazecie. Kto miał coś przeciw, mógł się zgłosić w ciągu czterech tygodni. [28](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=679)
+
+### Weteran
+
+W 1863 roku, pół wieku po wojnach z Napoleonem, dawnym żołnierzom wypłacono po dwanaście talarów. Był wśród nich Johann Hollatz z Grunau. [30](https://www.digitale-sammlungen.de/de/view/bsb10526055?page=282)
 
 ## 1871–1918 · Wiadomość na kiju
 
 ### Kij sołtysa
 
-Po wsi krążył stary dębowy kij, gruby jak noga. Sołtys przyklejał na nim lakiem swoje rozkazy. Laku zebrało się tyle, że zrobiła się z niego bula. Opowiedział o tym nauczyciel Uthke. [23](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
+Po wsi krążył stary dębowy kij, gruby jak noga. Sołtys przyklejał na nim lakiem swoje rozkazy. Laku zebrało się tyle, że zrobiła się z niego bula. Opowiedział o tym nauczyciel Uthke. [31](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
 
 ![„Kij gruby jak noga”](assets/kij1882.webp)
 
-Notatka zbieracza ludowych zwyczajów. [23](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
+Notatka zbieracza ludowych zwyczajów. [31](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
 
 ### Zasłonięty obraz
 
-Zimą 1883 roku do szkół w okolicy kupiono portrety Lutra. Uczyły się w nich dzieci obu wyznań. Część katolickich nauczycieli zapowiedziała, że nie wejdzie do klasy, dopóki obraz nie będzie zasłonięty. Tak pisała katolicka gazeta. [24](https://www.digitale-sammlungen.de/de/view/bsb11464627?page=5)
+Zimą 1883 roku do szkół w okolicy kupiono portrety Lutra. Uczyły się w nich dzieci obu wyznań. Część katolickich nauczycieli zapowiedziała, że nie wejdzie do klasy, dopóki obraz nie będzie zasłonięty. Tak pisała katolicka gazeta. [32](https://www.digitale-sammlungen.de/de/view/bsb11464627?page=5)
 
 ### Fabryka pieców
 
-Na ziemi dworu znaleziono dobrą glinę. W 1896 roku ośmiu ludzi z okolicy założyło fabrykę pieców. Był wśród nich dziedzic Höpfner, dekarz, szklarz i trzech kupców. [27](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
+Na ziemi dworu znaleziono dobrą glinę. W 1896 roku ośmiu ludzi z okolicy założyło fabrykę pieców. Był wśród nich dziedzic Höpfner, dekarz, szklarz i trzech kupców. [35](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
 
 ![„Niewyczerpane złoże gliny”](assets/fabryka1897.webp)
 
-Fabryka pieców w spisie spółek. [27](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
+Fabryka pieców w spisie spółek. [35](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
 
-W 1897 roku przyjechali tu wozami drabiniastymi uczniowie z Debrzna. Dyrektor Dander pokazał im fabrykę. Potem śpiewali w parku. [28](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522)
+W 1897 roku przyjechali tu wozami drabiniastymi uczniowie z Debrzna. Dyrektor Dander pokazał im fabrykę. Potem w parku dziedzica były śpiewy, gry i ćwiczenia z żelaznymi laskami. [36](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522)
 
 ### Karczmarz Schlemann
 
-Karczmarz Carl Schlemann zmarł w 1900 roku. Pożegnały go razem trzy związki: dawni żołnierze, strzelcy i męski chór. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
+Karczmarz Carl Schlemann zmarł w 1900 roku. Pożegnały go razem trzy związki: dawni żołnierze, strzelcy i męski chór. „Wierny kolega, miły brat strzelecki i śpiewaczy”, napisali w gazecie. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
 
 ### Poseł
 
-Baron Wilhelm Knigge z Grunau w 1912 roku został posłem do parlamentu w Berlinie. [31](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
+Baron Wilhelm Knigge urodził się w Kurlandii, dziś na Łotwie. Do jedenastego roku życia uczył się w domu. Służył w huzarach. W 1912 roku, już jako dziedzic Grunau, został posłem do parlamentu w Berlinie. [39](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
 
 ![Poseł z Grunau](assets/knigge1912.webp)
 
-Baron Wilhelm Knigge, portret z księgi Reichstagu. [31](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
+Baron Wilhelm Knigge, portret z księgi Reichstagu. [39](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
 
 ## 1918–1945 · Tuż za wsią koniec mapy
 
+![Fabryka, dwór, kościół](assets/mapa1936.webp)
+
+Wieś na mapie 1∶25 000. „Fbr.” to fabryka, „Gut” to dwór, „Zollhaus” to dom celny. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+
 ### Granica
 
-Po pierwszej wojnie granica z Polską stanęła tuż za wsią. Przy szosie był dom celny. Sąsiednie Witkowo znalazło się po polskiej stronie. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Po pierwszej wojnie granica z Polską stanęła tuż za wsią. Przy szosie był dom celny. Sąsiednie Witkowo znalazło się po polskiej stronie. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ![Dalej nic](assets/mapa1936granica.webp)
 
-Za słupami granicznymi mapa jest pusta. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Za słupami granicznymi mapa jest pusta. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-Przepustkę dostawał ten, kto miał za granicą ziemię albo chodził do kościoła ewangelickiego w Grunau. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+Przepustkę dostawał ten, kto miał za granicą ziemię albo chodził do kościoła ewangelickiego w Grunau. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416) W 1926 roku zawisł w nim nowy dzwon z napisem „Pokój na ziemi”. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
 ### 1 września 1939
 
-Kornela Tetzlaff z Witkowa miała dwanaście lat. „W nocy nie spaliśmy, wszyscy byliśmy w strachu”, wspominała. Rano najpierw jechały motory z koszami. Potem czołgi, nawet przez pola. „Na samochodzie jechała kamera”. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+Kornela Tetzlaff z Witkowa miała dwanaście lat. „W nocy nie spaliśmy, wszyscy byliśmy w strachu”, wspominała. Rano najpierw jechały motory z koszami. Potem czołgi, nawet przez pola. „Na samochodzie jechała kamera”. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
-W miejscu szlabanu rósł buk. Stał tam jeszcze w 2002 roku. W korze miał wycięte znaki, „których znaczenia nikt nie zna”. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+W miejscu szlabanu rósł buk. Stał tam jeszcze w 2002 roku. W korze miał wycięte znaki, „których znaczenia nikt nie zna”. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
 ## Od 1945 · Pierwszy kierownik
 
+### Kościół
+
+W październiku 1945 roku kościół generała poświęcono jako katolicki, pod wezwaniem świętych Piotra i Pawła. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Do 1954 roku wieś była siedzibą gminy. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo)
+
 ### Walizka pełna kafli
 
-Po wojnie w Starym Gronowie została zniszczona fabryka. W 1947 roku przyjechał Witold Wojtkiewicz, który znał się na ceramice jeszcze z Litwy. Zebrał ludzi. Bielak łatał dach, Czułowski robił kafle, Marta Prochowska uczyła się nowego zawodu. „Nikt zresztą nie pytał o pieniądze”. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+Po dawnej fabryce zostały rudery, walące się szopy i kilka maszyn. W 1947 roku przyjechał Witold Wojtkiewicz, który znał się na ceramice jeszcze z Litwy. Zebrał ludzi. Bielak łatał dach. „Nie mieliśmy ani grosza na ten cel”, wspominał. „Nikt zresztą nie pytał o pieniądze”. Czułowski robił kafle ręcznie. Jan Buława przychodził z pobliskiej Dąbrowy. Marta Prochowska nauczyła się zupełnie nowego zawodu. Po latach mówiono, że potrafi „zapędzić w kozi róg” dobrych formierzy. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
-W grudniu Wojtkiewicz pchał na stację w Bukowie dziecięcy wózek z wielką walizką. W walizce miał pierwsze kafle. Schował wózek przy stacji i pojechał szukać kupców: do Gdańska, Szczecina i Poznania. W Szczecinie podpisał pierwszą umowę. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+W grudniu Wojtkiewicz pchał na stację w Bukowie dziecięcy wózek z wielką walizką. W walizce miał pierwsze kafle. Schował wózek przy stacji i pojechał szukać kupców: do Gdańska, Szczecina i Poznania. W Szczecinie podpisał pierwszą umowę. W 1948 roku zakład zrobił już 80 tysięcy kafli, a rok później prawie dwa razy tyle. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
 ### Róże
 
-16 grudnia 1964 roku otwarto nową kaflarnię. Wojtkiewicz miał już 79 lat. Dostał róże. „To kwiaty dla załogi”, powiedział. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+16 grudnia 1964 roku otwarto nową kaflarnię. Ludzie siedzieli na ławkach, deskach i stołach. Za oknem prószył śnieg. Wojtkiewicz miał już 79 lat i był na emeryturze. Dostał róże. „To kwiaty dla załogi”, powiedział. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
 ### Artyści w zakładzie
 
-W latach osiemdziesiątych przyjeżdżali tu na plenery artyści. Spali w szkole, a pracowali w zakładzie. W 1985 roku mieli ozdobić jego fronton. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3500) Czy coś z tych prac zostało, nie wiemy.
+W latach osiemdziesiątych przyjeżdżali tu na plenery artyści. Spali w szkole, a pracowali w zakładzie. Swoje prace pokazywali potem w Słupsku, w Baszcie Czarownic. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3601) W 1985 roku mieli ozdobić fronton zakładu. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3500) Czy coś z tych prac zostało, nie wiemy.
 
 ### Dwa Gronowa
 
-Latem 1985 roku Nowe Gronowo przyjechało do Starego na turniej. Na czele jechały najstarsze powozy, na końcu najnowsze maszyny. Był konkurs na haft i na najlepszą potrawę. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) W tym samym roku powstał zespół Gronowianki. [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
+Latem 1985 roku Nowe Gronowo przyjechało do Starego na turniej. Na czele jechały najstarsze powozy, na końcu najnowsze maszyny. Był konkurs na haft i na najlepszą potrawę. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) W tym samym roku powstał zespół Gronowianki. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
+
+### Rok 2000
+
+W 2000 roku mieszkało tu ponad 800 osób. Wielu nie miało pracy. Zespół ćwiczył po domach, bo we wsi nie było świetlicy. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59938) Maria Sułkowska przyjmowała turystów. Gość z Łodzi poszedł z rodziną do siana i pomagał, jak umiał. W jej ogrodzie stał stary kamień graniczny. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592)
+
+### Dwieście dwadzieścia trzy podpisy
+
+W 2001 roku w środku wsi miał stanąć maszt telefonii komórkowej. Mieszkańcy zebrali 223 podpisy przeciw. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
 
 ### Stary cmentarz
 
-W 2001 roku na cmentarzu obok polskich grobów stało wiele niemieckich, z rzeźbionymi drzewami i kwiatami. Część żeliwnych krzyży ktoś upiłował. [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
+W 2001 roku na cmentarzu obok polskich grobów stało wiele niemieckich, z rzeźbionymi drzewami i kwiatami. Część żeliwnych krzyży ktoś upiłował. Sołtys Edward Kutzmann opowiadał, że kiedyś złapali tu złodziei. Widywał też rodziny z Niemiec, które szukały swoich bliskich. „Niestety, teraz już chyba ich nie odnajdą”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
 
 ### Dach pałacu
 
-Wieś długo starała się o dwór. W 2002 roku go dostała i zdobyła 58 tysięcy złotych na nowy dach. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) W 2010 roku była w nim świetlica i biblioteka. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
+Wieś długo starała się o dwór. W 2002 roku go dostała i zdobyła 58 tysięcy złotych na nowy dach. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) W 2010 roku była w nim świetlica i biblioteka. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
 
 ### Pomnik przed sklepem
 
-Teresa Chruścicka kupiła sklep. Okazało się, że razem z placem ma też pomnik Armii Czerwonej. „Uszkodziłam trzy kosiarki”, skarżyła się. Sołtys odpowiadał: „Działka jest pani Chruścickiej, pomnik nasz”. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259) Wieś zebrała się i przegłosowała rozbiórkę. Pomnik zniknął w czerwcu 2008 roku. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
+Teresa Chruścicka kupiła sklep. Okazało się, że razem z placem ma też pomnik Armii Czerwonej. „Uszkodziłam trzy kosiarki”, skarżyła się. Sołtys odpowiadał: „Działka jest pani Chruścickiej, pomnik nasz”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259) W październiku 2007 roku zebrała się cała wieś. Starsi mówili, że żołnierze nie tylko przepędzili Niemców. Okradali też domy i gwałcili kobiety. Większość była za rozbiórką. Pomnik zniknął w czerwcu 2008 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
 
 ### Dziś
 
-W 2021 roku mieszkało tu 639 osób. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo) „Teraz udało się to pozbierać w jedną całość”, mówił w 2010 roku sołtys o kaflarni, dawnym PGR i starej wsi. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
+W 2021 roku mieszkało tu 639 osób. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo) „Teraz udało się to pozbierać w jedną całość”, mówił w 2010 roku sołtys o kaflarni, dawnym PGR i starej wsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
 
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**2 I 1358** — Engilke traci urząd i dostaje łany w Bukowie. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**2 I 1358** — Engilke traci urząd i dostaje łany w Bukowie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **30 I 1370** — Kazimierz Wielki każe założyć wieś. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1397** — Wieś i las w zastawie u Krzyżaków. [7](https://www.digitale-sammlungen.de/de/view/bsb00054657?page=18)
+**1397** — Wieś i las w zastawie u Krzyżaków. [8](https://www.digitale-sammlungen.de/de/view/bsb00054657?page=18)
 
-**1432** — Napad. Giną krowy i konie. [8](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873)
+**1432** — Napad. Giną krowy i konie. [9](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873)
 
-**XI 1679** — Leśni zabierają mieszczanom siekiery. [10](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=8)
+**1605** — Król upomina Podewilsa w sprawie lasu. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
 
-**17 XI 1681** — Przysięga nad suchą strugą. [9](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+**XI 1679** — Leśni zabierają mieszczanom siekiery. [11](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=8)
 
-**31 III 1683** — Jan III Sobieski podpisuje wyrok. [9](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+**17 XI 1681** — Przysięga nad suchą strugą. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
 
-**14 X 1734** — Pogrzeb Cathariny Bätke. [11](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
+**31 III 1683** — Jan III Sobieski podpisuje wyrok. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+
+**1720** — Sąd każe usunąć pastora. Bez skutku. [9](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873)
+
+**14 X 1734** — Pogrzeb Cathariny Bätke. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
 **1802** — Murowany kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
-**1809** — Wizytator chwali szkołę. [14](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
+**1809** — Wizytator chwali szkołę. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
 
-**17 I 1813** — Odwrót wojsk Napoleona. [15](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=10)
+**17 I 1813** — Odwrót wojsk Napoleona. [16](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=10)
 
-**1817** — Gazeta w Berlinie pisze o drodze. [16](https://www.digitale-sammlungen.de/de/view/bsb10486253?page=730)
+**1817** — Gazeta w Berlinie pisze o drodze. [17](https://www.digitale-sammlungen.de/de/view/bsb10486253?page=730)
 
-**1823** — Umiera generał von Pelet. [13](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255)
+**1823** — Umiera generał von Pelet. [14](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255)
 
-**11 II 1825** — Ogłoszenie huty szkła. [18](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=152)
+**11 II 1825** — Ogłoszenie huty szkła. [21](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=152)
 
 **28 XII 1831** — Zatwierdzono nazwę Wedelshof. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853)
 
-**16 VI 1845** — Licytacja po pastorze. [20](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
+**16 VI 1845** — Licytacja po pastorze. [26](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
 
 **1846** — Początek Nowego Gronowa. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853)
 
-**20 IV 1847** — Licytacja mebli we dworze. [21](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
+**20 IV 1847** — Licytacja mebli we dworze. [27](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
+
+**30 VIII 1847** — Livonius ogłasza budowę gorzelni. [28](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=679)
 
 **1848** — Koniec huty. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853)
 
-**1 II 1856** — Nowe Gronowo osobną gminą. [22](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150)
+**1 II 1856** — Nowe Gronowo osobną gminą. [29](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150)
 
-**1882** — Notatka o kiju sołtysa. [23](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
+**1863** — Dwanaście talarów dla weterana Hollatza. [30](https://www.digitale-sammlungen.de/de/view/bsb10526055?page=282)
 
-**1 VII 1896** — Powstaje fabryka pieców. [27](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
+**1882** — Notatka o kiju sołtysa. [31](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
 
-**25 XI 1900** — Umiera karczmarz Schlemann. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
+**1 VII 1896** — Powstaje fabryka pieców. [35](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
 
-**1912** — Baron Knigge posłem. [31](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
+**25 XI 1900** — Umiera karczmarz Schlemann. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
 
-**1 IX 1939** — Wojsko przekracza granicę pod wsią. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+**1912** — Baron Knigge posłem. [39](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
 
-**XII 1947** — Wojtkiewicz rusza z walizką kafli. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+**1 IX 1939** — Wojsko przekracza granicę pod wsią. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
-**16 XII 1964** — Otwarcie nowej kaflarni. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+**X 1945** — Kościół poświęcony jako katolicki. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
-**1985** — Turniej z Nowym Gronowem. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436)
+**XII 1947** — Wojtkiewicz rusza z walizką kafli. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
-**2002** — Wieś dostaje dwór. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405)
+**16 XII 1964** — Otwarcie nowej kaflarni. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
-**VI 2008** — Znika pomnik. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
+**1985** — Turniej z Nowym Gronowem. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436)
+
+**V 2001** — 223 podpisy przeciw masztowi. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
+
+**2002** — Wieś dostaje dwór. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405)
+
+**VI 2008** — Znika pomnik. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
 
 ## Liczby, nazwy, osoby
 
@@ -272,14 +350,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| ok. 1820 | 327 | Sama wieś. W hucie mieszkało jeszcze 40 osób, w cegielni 9, w młynie 8. [17](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=102) |
-| 1885 | 735 | Wieś 438, dwór 297. We wsi 403 ewangelików, 21 katolików i 14 Żydów. [25](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=180) |
-| 1895 | 751 | Wieś 400, dwór 351. [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=180) |
-| 1905 | 990 | Wieś 464, dwór 526. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n34/mode/1up) |
+| ok. 1820 | 327 | Sama wieś. W hucie mieszkało jeszcze 40 osób, w cegielni 9, w młynie 8. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=102) |
+| 1885 | 735 | Wieś 438, dwór 297. We wsi 403 ewangelików, 21 katolików i 14 Żydów. [33](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=180) |
+| 1895 | 751 | Wieś 400, dwór 351. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=180) |
+| 1905 | 990 | Wieś 464, dwór 526. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n34/mode/1up) |
 | 1910 | 1004 | Wieś 482, dwór 522. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up) |
 | 1925 | 1136 | 934 ewangelików, 193 katolików. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) |
-| 2000 | ponad 800 | Dane z gazety. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59938) |
-| 2010 | 710 | Dane z gazety. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646) |
+| 2000 | ponad 800 | Dane z gazety. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59938) |
+| 2010 | 710 | Dane z gazety. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646) |
 | 2021 | 639 | Spis powszechny. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo) |
 
 ### Imiona i nazwiska
@@ -310,6 +388,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Paul Höpfner** — dziedzic, współzałożyciel fabryki
 
+**Johann Hollatz** — weteran wojen z Napoleonem
+
+**Livonius** — dziedzic, budował gorzelnię
+
+**Spitke** — nauczyciel w 1809 roku
+
 **Carl Schlemann** — karczmarz
 
 **Wilhelm Knigge** — baron, poseł
@@ -318,13 +402,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Marta Prochowska** — formierka w kaflarni
 
+**Jan Buława** — pracownik kaflarni
+
+**Maria Sułkowska** — przyjmowała turystów
+
+**Edward Kutzmann** — sołtys od 1988 roku
+
+**Kornela Tetzlaff** — świadek 1 września 1939 roku
+
 ### Gdzie szukać śladów rodziny?
 
 W niemieckich wykazach szukaj zestawu *Grunau, Kreis Flatow*. Nazwa powiatu jest ważna. Wsi Grunau było wiele, między innymi koło Elbląga i Malborka. Nowe Gronowo to osobna wieś, *Neu Grunau*. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up)
 
 W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy w Kamieniu Krajeńskim, po niemiecku Kamin. Na miejscu był też urząd stanu cywilnego. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [44](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [55](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -336,7 +428,7 @@ Dotknij punktu na mapie, aby poznać jego związek ze Starym Gronowem. Możesz p
 
 ### Stare Gronowo (Grunau)
 
-Wieś ze dworem, kościołem i fabryką. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Wieś ze dworem, kościołem i fabryką. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Nowe Gronowo (Neu Grunau)
 
@@ -344,11 +436,11 @@ Powstawało od 1846 roku na działkach po lesie. [4](https://archive.org/detail
 
 ### Myśligoszcz (Marienfelde)
 
-Stąd pochodziła Catharina Bätke. [11](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
+Stąd pochodziła Catharina Bätke. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
 ### Babusch (Babusch)
 
-Nazwa po lesie, o który dziedzic spierał się z Debrznem. [9](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+Nazwa po lesie, o który dziedzic spierał się z Debrznem. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
 
 ### Wedelshof (Wedelshof)
 
@@ -356,19 +448,19 @@ Folwark generałowej von Pelet. [4](https://archive.org/details/dlibra.bibliotek
 
 ### Bukowo (Buchholz)
 
-W 1358 roku Engilke dostał tu dwa łany. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1358 roku Engilke dostał tu dwa łany. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Stacja Bukowo (Bahnhof Buchholz)
 
-Tu w 1947 roku Wojtkiewicz dopchał wózek z kaflami. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+Tu w 1947 roku Wojtkiewicz dopchał wózek z kaflami. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
 ### Młyn (Grunauer Mühle)
 
-Młyn nad Kamionką, przy samej granicy. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Młyn nad Kamionką, przy samej granicy. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Buka (Böck)
 
-Sąsiednia wieś na południu. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Sąsiednia wieś na południu. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 **Kroniki okolicy** [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -378,43 +470,43 @@ Mapa z 1936 roku. Zaczynamy przy fabryce, a kończymy na drodze do granicy.
 
 ### Fabryka (Fabrik)
 
-Założona w 1896 roku. Po wojnie Wojtkiewicz uruchomił we wsi kaflarnię. [27](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725) [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717) [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Założona w 1896 roku. Po wojnie Wojtkiewicz uruchomił we wsi kaflarnię. [35](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725) [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717) [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Park (Park)
 
-Tu w 1897 roku śpiewali uczniowie z Debrzna. [28](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522) [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Tu w 1897 roku śpiewali uczniowie z Debrzna. [36](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522) [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Dwór (Gut)
 
-Od 2002 roku należy do wsi. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Od 2002 roku należy do wsi. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Kościół (Kirche)
 
-Generał sam narysował plan. [14](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193) [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Generał sam narysował plan. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193) [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Droga przez wieś (Dorfstraße)
 
-Zagrody stoją po obu stronach. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Zagrody stoją po obu stronach. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Cmentarz (Friedhof)
 
-Na końcu wsi. Są tu polskie i dawne niemieckie groby. [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617) [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Na końcu wsi. Są tu polskie i dawne niemieckie groby. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617) [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Dom celny (Zollhaus)
 
-Stał przy szosie w stronę granicy. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Stał przy szosie w stronę granicy. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Droga na południe (Weg nach Süden)
 
-Za wsią szosa skręca między pola i las. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Za wsią szosa skręca między pola i las. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ## Grunau im Kreis Flatow
 
-Stare Gronowo, bis 1945 Grunau, wurde am 30. Januar 1370 durch König Kasimir den Großen angelegt. Andreas von Tuchel erhielt achtzig Hufen zur Besetzung. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Schon 1358 wird ein früherer Schulze Engilke genannt. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Stare Gronowo, bis 1945 Grunau, wurde am 30. Januar 1370 durch König Kasimir den Großen angelegt. Andreas von Tuchel erhielt achtzig Hufen zur Besetzung. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Schon 1358 wird ein früherer Schulze Engilke genannt. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Um 1800 gehörte das Gut dem General von Pelet, der hier 1823 starb. [13](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255) Er ließ die Kirche nach eigenem Entwurf bauen und prüfte selbst die Schulkinder. [14](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193) 1896 entstand die Westpreußische Ofen- und Thonwaren-Fabrik. [27](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
+Um 1800 gehörte das Gut dem General von Pelet, der hier 1823 starb. [14](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255) Er ließ die Kirche nach eigenem Entwurf bauen und prüfte selbst die Schulkinder. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193) 1896 entstand die Westpreußische Ofen- und Thonwaren-Fabrik. [35](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
 
-Einwohner mit Gut: 735 im Jahr 1885, 751 im Jahr 1895, 990 im Jahr 1905, 1004 im Jahr 1910, 1136 im Jahr 1925. [25](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=180) [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=180) [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n34/mode/1up) [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
+Einwohner mit Gut: 735 im Jahr 1885, 751 im Jahr 1895, 990 im Jahr 1905, 1004 im Jahr 1910, 1136 im Jahr 1925. [33](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=180) [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=180) [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n34/mode/1up) [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
 Zur Familienforschung 1910: Standesamt und evangelisches Kirchspiel Grunau, katholisches Kirchspiel Kamin. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up)
 
@@ -437,121 +529,154 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 5. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 92](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
    S. 106–108: przywilej Kazimierza Wielkiego dla Andrzeja z Tucholi, Bydgoszcz, 30 I 1370. — Tekst rozpoznany maszynowo · XII 2026
 
-6. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 67](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+6. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 93](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 108–109: zwolnienie z danin dla ludzi osadzonych na dąbrowie („super querceto”), Bydgoszcz, 30 I 1370; uwagi wydawcy. — Tekst rozpoznany maszynowo · XII 2026
+
+7. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 67](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 82–83: przywilej komtura dla Engilke, który stracił sołectwo „zcu Grunow”, 2 I 1358. — Tekst rozpoznany maszynowo · XII 2026
 
-7. [Dokument wojewody kaliskiego Sędziwoja z 1397 r. w wydaniu źródeł](https://www.digitale-sammlungen.de/de/view/bsb00054657?page=18) · ŁAC  
+8. [Dokument wojewody kaliskiego Sędziwoja z 1397 r. w wydaniu źródeł](https://www.digitale-sammlungen.de/de/view/bsb00054657?page=18) · ŁAC  
    S. 16 i 59: zastaw wsi „Grvnow” i lasu Babsko za 850 marek pruskich. — Tekst rozpoznany maszynowo · XII 2026
 
-8. [Słownik geograficzny Królestwa Polskiego, t. 2, 1881](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873) · PL  
+9. [Słownik geograficzny Królestwa Polskiego, t. 2, 1881](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873) · PL  
    S. 853–854, hasło Gronowo (Grunau) w pow. złotowskim. — Tekst rozpoznany maszynowo · XII 2026
 
-9. [Programm des Progymnasiums zu Pr. Friedland, 1891](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) · ŁAC  
+10. [Programm des Progymnasiums zu Pr. Friedland, 1891](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) · ŁAC  
    S. 16–19: wyrok komisji królewskiej w sporze o las Babusch, sypanie kopców 17 XI 1681, przysięga burmistrza; kolejni właściciele Grunau od 1454 r. — Odczyt ze skanu · XII 2026
 
-10. [Programm des Progymnasiums zu Pr. Friedland, 1886](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=8) · DE  
+11. [Programm des Progymnasiums zu Pr. Friedland, 1886](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=8) · DE  
    S. 7–9: proces miasta Pr. Friedland z Eccardem v. d. Goltz z Grunau, 1678–1682. — Odczyt ze skanu · XII 2026
 
-11. [A. Treichel, Ein Beitrag zur Hexengeschichte Westpreußens, 1882](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2) · DE  
+12. [A. Treichel, Ein Beitrag zur Hexengeschichte Westpreußens, 1882](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2) · DE  
    S. 1–3: zapis z księgi zmarłych parafii Grunau o Catharinie Bätke, 14 X 1734. — Odczyt ze skanu · XII 2026
 
-12. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+13. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
-13. [Pantheon des Preußischen Heeres, 1835](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255) · DE  
+14. [Pantheon des Preußischen Heeres, 1835](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255) · DE  
    S. 242–243: życiorys generała v. Pelet. — Odczyt ze skanu · XII 2026
 
-14. [Dr. Schulz, Beiträge zu einer Geschichte des Schulwesens in Westpreußen im Jahre 1809, Zeitschrift des Historischen Vereins für den Reg.-Bez. Marienwerder, 1883](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193) · DE  
+15. [Dr. Schulz, Beiträge zu einer Geschichte des Schulwesens in Westpreußen im Jahre 1809, Zeitschrift des Historischen Vereins für den Reg.-Bez. Marienwerder, 1883](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193) · DE  
    S. 69–70: wizytacja szkoły w Grunau w 1809 r. — Odczyt ze skanu · XII 2026
 
-15. [Geschichte des Königlich Preußischen Dreizehnten Infanterie-Regiments, 1868](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=10) · DE  
+16. [Geschichte des Königlich Preußischen Dreizehnten Infanterie-Regiments, 1868](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=10) · DE  
    S. 5–6: odwrót batalionu przez Kamień i Grunau, 17 I 1813. — Odczyt ze skanu · XII 2026
 
-16. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 1817](https://www.digitale-sammlungen.de/de/view/bsb10486253?page=730) · DE  
+17. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 1817](https://www.digitale-sammlungen.de/de/view/bsb10486253?page=730) · DE  
    Doniesienie o drogach zbudowanych przez generała v. Pelet. — Odczyt ze skanu · XII 2026
 
-17. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=102) · DE  
+18. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=102) · DE  
    Nr 3464 i sąsiednie: wieś, huta, cegielnia, młyn. — Tekst rozpoznany maszynowo · XII 2026
 
-18. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1825](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=152) · DE  
+19. [Amts-Blatt der Regierung zu Köslin, 1821, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10001666?page=571) · DE  
+   S. 3: generał v. Pelet wydzierżawia dobra i nową hutę szkła, 23 IX 1821. — Odczyt ze skanu · XII 2026
+
+20. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1823](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=342) · DE  
+   S. 298: wdowa po generale szuka dzierżawcy huty, 7 IX 1823. — Odczyt ze skanu · XII 2026
+
+21. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1825](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=152) · DE  
    S. 56: amtmann Börner zachwala wyroby huty, 11 II 1825. — Odczyt ze skanu · XII 2026
 
-19. [Amtsblatt der Kgl. Regierung zu Bromberg, 1841, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) · DE  
+22. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1833](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=465) · DE  
+   S. 245: generałowa v. Pelet z domu v. Wedel wydzierżawia Grunau i Wedelshof, 25 VII 1833. — Odczyt ze skanu · XII 2026
+
+23. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1834](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=705) · DE  
+   Ewangelicy z Kamienia przyłączeni do parafii Grunau od 1 X 1834; opłaty kościelne. — Tekst rozpoznany maszynowo · XII 2026
+
+24. [Allgemeine Preußische Staats-Zeitung nr 255, 14 IX 1837](https://www.digitale-sammlungen.de/de/view/bsb10486443?page=309) · DE  
+   Order Orła Czerwonego III klasy dla pastora Grützmachera. — Odczyt ze skanu · XII 2026
+
+25. [Amtsblatt der Kgl. Regierung zu Bromberg, 1841, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) · DE  
    S. 678, nr 1373: v. Pelet rozdaje w dzierżawę wieczystą 49 parcel, 9 VIII 1841. — Odczyt ze skanu · XII 2026
 
-20. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1845](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370) · DE  
+26. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1845](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370) · DE  
    S. 166, nr 15: licytacja rzeczy po pastorze Grützmacherze. — Odczyt ze skanu · XII 2026
 
-21. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244) · DE  
+27. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244) · DE  
    S. 163, nr 17: v. Gemmingen licytuje meble z dworu. — Odczyt ze skanu · XII 2026
 
-22. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1856](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) · DE  
+28. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=679) · DE  
+   S. 459, nr 44: radca Livonius chce budować gorzelnię. — Odczyt ze skanu · XII 2026
+
+29. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1856](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) · DE  
    S. 90, III: Neu Grunau samodzielną gminą, rozkaz z 1 II 1856. — Odczyt ze skanu · XII 2026
 
-23. [A. Treichel, Die Klucke und die Kriwule, 1882](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6) · DE  
+30. [Militär-Wochenblatt, rocznik 1863](https://www.digitale-sammlungen.de/de/view/bsb10526055?page=282) · DE  
+   S. 252: zapomogi dla weteranów, Johann Hollatz z Grunau. — Odczyt ze skanu · XII 2026
+
+31. [A. Treichel, Die Klucke und die Kriwule, 1882](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6) · DE  
    S. 16: dębowy kij sołtysa w Grunau. — Odczyt ze skanu · XII 2026
 
-24. [Nürnberger katholisches Sonntagsblatt, 1884](https://www.digitale-sammlungen.de/de/view/bsb11464627?page=5) · DE  
+32. [Nürnberger katholisches Sonntagsblatt, 1884](https://www.digitale-sammlungen.de/de/view/bsb11464627?page=5) · DE  
    S. 3: spór o portrety Lutra w szkołach koło Friedlandu; gazeta katolicka. — Odczyt ze skanu · XII 2026
 
-25. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=180) · DE  
+33. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=180) · DE  
    S. 166–171: gmina nr 27, Neu Grunau nr 58, dwór nr 130. — Odczyt ze skanu · XII 2026
 
-26. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=180) · DE  
+34. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=180) · DE  
    S. 164–169: gmina nr 27, dwór nr 124, Neu Grunau nr 60. — Odczyt ze skanu · XII 2026
 
-27. [Handbuch der deutschen Aktien-Gesellschaften, 1897](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725) · DE  
+35. [Handbuch der deutschen Aktien-Gesellschaften, 1897](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725) · DE  
    S. 651: spółka fabryki pieców i wyrobów glinianych w Grunau. — Odczyt ze skanu · XII 2026
 
-28. [Programm des Progymnasiums zu Pr. Friedland, 1898](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522) · DE  
+36. [Programm des Progymnasiums zu Pr. Friedland, 1898](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522) · DE  
    Dzień Sedanu 1897: wycieczka szkoły do Grunau. — Tekst rozpoznany maszynowo · XII 2026
 
-29. [Der Gesellige nr 279, XI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970) · DE  
+37. [Der Gesellige nr 279, XI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970) · DE  
    Nekrolog karczmarza Carla Schlemanna, 26 XI 1900. — Tekst rozpoznany maszynowo · XII 2026
 
-30. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n34/mode/1up) · DE  
+38. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n34/mode/1up) · DE  
    S. 44–49: gmina nr 28, Berge, Neu Grunau nr 62, dwór nr 121. — Odczyt ze skanu · XII 2026
 
-31. [Reichstags-Handbuch, 13. Legislaturperiode, 1912](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295) · DE  
+39. [Reichstags-Handbuch, 13. Legislaturperiode, 1912](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295) · DE  
    S. 294 i portret na s. 460: baron Wilhelm Knigge. — Odczyt ze skanu · XII 2026
 
-32. [Meßtischblatt 2470 Grunau, 1∶25 000](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) · MAPA  
+40. [Meßtischblatt 2470 Grunau, 1∶25 000](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) · MAPA  
    Zdjęcie 1921, wydanie 1925, uzupełnienia do 1936. Serwis Mapster, egzemplarz UMK w Toruniu. — Odczyt ze skanu · XII 2026
 
-33. [Dziennik Człuchowski, 6 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416) · PL  
+41. [Dziennik Człuchowski, 6 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416) · PL  
    Wspomnienia z 1 IX 1939 r. ze Starego Gronowa i Witkowa. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-34. [Głos Koszaliński nr 8 (3834), styczeń 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717) · PL  
+42. [Głos Koszaliński nr 8 (3834), styczeń 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717) · PL  
    Reportaż: Witold Wojtkiewicz i początki kaflarni. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-35. [Głos Pomorza nr 166 (10292), VII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3500) · PL  
+43. [Głos Pomorza nr 198 (9189), 1981](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3601) · PL  
+   Zapowiedź wystawy „Ceramika dla architektury – Stare Gronowo 81”. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+44. [Głos Pomorza nr 166 (10292), VII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3500) · PL  
    Plener: artyści mieszkają w szkole, pracują w zakładzie. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-36. [Głos Pomorza nr 152 (10278), początek VII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) · PL  
+45. [Głos Pomorza nr 152 (10278), początek VII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) · PL  
    Turniej wsi Nowe i Stare Gronowo, korowód pojazdów. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-37. [Dziennik Człuchowski, 10 XI 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59938) · PL  
+46. [Dziennik Człuchowski, 10 XI 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59938) · PL  
    Reportaż o wsi, sołtys Edward Kutzman. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-38. [Dziennik Człuchowski, XI 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939) · PL  
+47. [Dziennik Człuchowski, XI 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939) · PL  
    Zespół Gronowianki. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-39. [Dziennik Bałtycki, dodatek człuchowski, 2 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617) · PL  
+48. [Dziennik Bałtycki, dodatek człuchowski, 4 V 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585) · PL  
+   Podpisy przeciw masztowi. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [Dziennik Bałtycki, dodatek człuchowski, 25 V 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) · PL  
+   Gospodarstwo agroturystyczne. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [Dziennik Bałtycki, dodatek człuchowski, 2 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617) · PL  
    Stare niemieckie nagrobki na cmentarzu. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-40. [Dziennik Bałtycki, dodatek człuchowski, 19 VII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) · PL  
+51. [Dziennik Bałtycki, dodatek człuchowski, 19 VII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) · PL  
    Odnowa Wsi, pałac, festyn. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-41. [Dziennik Bałtycki, dodatek człuchowski, 31 VIII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259) · PL  
+52. [Dziennik Bałtycki, dodatek człuchowski, 31 VIII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259) · PL  
    Pomnik Armii Czerwonej na prywatnej działce. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-42. [Dziennik Bałtycki, dodatek człuchowski, 20 VI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515) · PL  
+53. [Dziennik Bałtycki, dodatek człuchowski, 20 VI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515) · PL  
    Rozebranie pomnika. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-43. [Dziennik Bałtycki, dodatek człuchowski, 24 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646) · PL  
+54. [Dziennik Bałtycki, dodatek człuchowski, 24 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646) · PL  
    „Sołectwo pod lupą”: Stare Gronowo. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+55. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
