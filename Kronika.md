@@ -98,7 +98,7 @@ W 1802 roku wieś dostała murowany kościół. [3](https://poewangelicku.pl/p
 
 ### Szkoła z 1809 roku
 
-Izba miała sześć okien. Na ścianach wisiało ponad sześćdziesiąt mądrych zdań, wypisanych dużymi literami. Dziewczęta nosiły czerwone wstążki. Generał przychodził i sam odpytywał dzieci. Dwudziestu ośmiu, które lepiej czytały, dał po książeczce o tym, co robić w biedzie i przy pożarze. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
+Izba miała sześć okien. Na ścianach wisiało ponad sześćdziesiąt mądrych zdań, wypisanych dużymi literami. Dziewczęta nosiły czerwone wstążki. Generał przychodził i sam odpytywał dzieci. Dwudziestu ośmiorgu, które lepiej czytały, dał po książeczce o tym, co robić w biedzie i przy pożarze. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
 
 Nauczyciel nazywał się Spitke. Uczył czytać także pisma z urzędu, a do śpiewu grał na skrzypcach. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
 
@@ -457,9 +457,9 @@ Powstawało od 1846 roku na ziemi Grunau i Wedelshofu. [4](https://archive.org
 
 Stąd pochodziła Catharina Bätke. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
-### Babusch (Babusch)
+### Boboszewo (Babusch)
 
-Nazwa po lesie, o który dziedzic spierał się z Debrznem. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+Niemiecka nazwa po lesie, o który dziedzic spierał się z Debrznem. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
 
 ### Wedelshof (Wedelshof)
 
