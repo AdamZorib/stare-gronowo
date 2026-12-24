@@ -36,7 +36,7 @@ Na pograniczu nie było spokojnie. W 1432 roku wrogowie zabrali stąd 16 sztuk
 
 ### Kolejni panowie
 
-Po wojnie trzynastoletniej król oddał wieś Ostrorogowi. Potem mieli ją Grudzińscy, Potuliccy, Podewilsowie i Goltzowie. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+W 1454 roku, kiedy zaczęła się wojna z zakonem, król oddał wieś Ostrorogowi. Potem mieli ją Grudzińscy, Potuliccy, Podewilsowie i Goltzowie. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
 
 ### Zabrane siekiery
 
@@ -71,6 +71,12 @@ Dwór uznał ją za niewinną, bo zgłosiła się sama. Ludzie nie uwierzyli. Ki
 Zapis pastora z księgi zmarłych, wydrukowany w 1882 roku. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
 ## 1772–1871 · Generał pyta
+
+### Miasteczko z synagogą
+
+W 1789 roku Grunau nie było zwykłą wsią. Opis Prus nazywa je miasteczkiem targowym. Stał tu kościół i synagoga. Mieszkali Żydzi i wytwórcy sukna. Odbywały się targi. [55](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=119) Jeszcze w 1819 roku pisano o „wielu Żydach”. [56](https://www.digitale-sammlungen.de/de/view/bsb11997921?page=282)
+
+Potem miasteczko znowu stało się wsią. W 1885 roku mieszkało tu czternastu Żydów, dziesięć lat później sześciu, a w 1905 roku już nikt. [33](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=180) [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=180) [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n34/mode/1up) Gdzie stała synagoga, nie wiemy.
 
 ![Wieś i wielki las](assets/mapa1800.webp)
 
@@ -290,6 +296,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 X 1734** — Pogrzeb Cathariny Bätke. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
+**1789** — Miasteczko targowe z kościołem i synagogą. [55](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=119)
+
 **1802** — Murowany kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
 **1809** — Wizytator chwali szkołę. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
@@ -416,7 +424,7 @@ W niemieckich wykazach szukaj zestawu *Grunau, Kreis Flatow*. Nazwa powiatu jes
 
 W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy w Kamieniu Krajeńskim, po niemiecku Kamin. Na miejscu był też urząd stanu cywilnego. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [55](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [57](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -676,7 +684,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 54. [Dziennik Bałtycki, dodatek człuchowski, 24 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646) · PL  
    „Sołectwo pod lupą”: Stare Gronowo. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+55. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=119) · DE  
+   S. 105, nr 2: dobra Grunau generała v. Gruszczinski; miasteczko targowe z kościołem, synagogą i sukiennikami. — Odczyt ze skanu · XII 2026
+
+56. [Geographisch-statistisches Zeitungs-, Post- und Comtoir-Lexikon, 1819](https://www.digitale-sammlungen.de/de/view/bsb11997921?page=282) · DE  
+   Grunau, Kreis Flatow: osada targowa „mit vielen Juden”. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
