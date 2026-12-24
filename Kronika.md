@@ -375,6 +375,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 975 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
 | 1939 | 985 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
 | 2000 | ponad 800 | Dane z gazety. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59938) |
+| 2002 | 711 | Spis powszechny. [62](https://www.polskawliczbach.pl/wies_Stare_Gronowo) |
 | 2010 | 710 | Dane z gazety. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646) |
 | 2021 | 639 | Spis powszechny. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo) |
 
@@ -432,7 +433,7 @@ W niemieckich wykazach szukaj zestawu *Grunau, Kreis Flatow*. Nazwa powiatu jes
 
 W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy w Kamieniu Krajeńskim, po niemiecku Kamin. Na miejscu był też urząd stanu cywilnego. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [62](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [63](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -713,7 +714,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 61. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) · DE  
    Mieszkańcy gminy Grunau: 1925: 456, 1933: 975, 1939: 985. — Sprawdzono ze źródłem · XII 2026
 
-62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+62. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Stare_Gronowo) · PL  
+   Mieszkańcy w spisach powszechnych: 711 w 2002 roku i 639 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
