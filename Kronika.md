@@ -60,7 +60,7 @@ Kościół był najpewniej w rękach luteranów. Katoliccy biskupi chcieli go o
 
 ### Próba wody
 
-Catharina Bätke mieszkała w Myśligoszczy. Pastor zapisał, że była miła, bystra i gospodarna. Bydło dobrze się jej chowało. Sąsiedzi zaczęli mówić o czarach. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
+Catharina Bätke mieszkała w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Pastor zapisał, że była miła, bystra i gospodarna. Bydło dobrze się jej chowało. Sąsiedzi zaczęli mówić o czarach. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
 W okolicy podejrzanych wrzucano do wody. Kto nie tonął, uchodził za czarownika. Catharina sama namówiła męża, żeby zawiózł ją na taką próbę do Grunau. Unosiła się na wodzie, tak jak inne. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
@@ -365,6 +365,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | ok. 1820 | 327 | Sama wieś. W hucie mieszkało jeszcze 40 osób, w cegielni 9, w młynie 8. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=102) |
+| 1867 | 815 | Wieś 475, dwór 340. [60](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) |
+| 1871 | 811 | 79 domów. Wieś 448, dwór 363, w tym folwark Wedelshof 87. [60](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) |
 | 1885 | 735 | Wieś 438, dwór 297. We wsi 403 ewangelików, 21 katolików i 14 Żydów. [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=180) |
 | 1895 | 751 | Wieś 400, dwór 351. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=180) |
 | 1905 | 990 | Wieś 464, dwór 526. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n34/mode/1up) |
@@ -428,7 +430,7 @@ W niemieckich wykazach szukaj zestawu *Grunau, Kreis Flatow*. Nazwa powiatu jes
 
 W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy w Kamieniu Krajeńskim, po niemiecku Kamin. Na miejscu był też urząd stanu cywilnego. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [60](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [61](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -474,7 +476,7 @@ Młyn nad Kamionką, przy samej granicy. [41](http://maps.mapywig.org/m/German_m
 
 Sąsiednia wieś na południu. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-**Kroniki okolicy** [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Starym Gronowie z mapy
 
@@ -703,7 +705,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 59. [Gazeta z 1902 roku, nr 193](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr193) · DE  
    Stulecie kościoła w Grunau: budowa kosztowała generała von Peleta dziesięć tysięcy talarów. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+60. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) · DE  
+   S. 492–493, nr 25, i s. 496–497, nr 133 „Grunau”: wieś 448 osób, dwór 363, razem 79 domów; w 1867 roku 475 i 340 osób. Dwór stoi na obrazie 510. — Odczyt ze skanu · XII 2026
+
+61. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
