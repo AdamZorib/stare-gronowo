@@ -476,7 +476,7 @@ Młyn nad Kamionką, przy samej granicy. [41](http://maps.mapywig.org/m/German_m
 
 Sąsiednia wieś na południu. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Bukowo](https://adamzorib.github.io/bukowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Starym Gronowie z mapy
 
