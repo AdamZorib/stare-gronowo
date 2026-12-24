@@ -56,7 +56,7 @@ Przy strudze Staluna stanęli. Miała nieść dużo wody, a była sucha. Czy to
 
 ### Kościół do rozbiórki
 
-Kościół był w rękach luteranów. Katoliccy biskupi chcieli go odzyskać. W 1720 roku sąd dał dziedzicowi sześć tygodni na usunięcie pastora. W 1740 roku kazano kościół rozebrać. [9](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873) Nic z tego nie wyszło. Pastor został, a z nim kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
+Kościół był najpewniej w rękach luteranów. Katoliccy biskupi chcieli go odzyskać. W 1720 roku sąd dał dziedzicowi sześć tygodni na usunięcie pastora. W 1740 roku kazano kościół rozebrać. [9](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873) Nic z tego nie wyszło. Pastor został, a z nim kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
 ### Próba wody
 
