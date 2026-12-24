@@ -372,6 +372,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 990 | Wieś 464, dwór 526. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n34/mode/1up) |
 | 1910 | 1004 | Wieś 482, dwór 522. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up) |
 | 1925 | 1136 | 934 ewangelików, 193 katolików. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) |
+| 1933 | 975 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
+| 1939 | 985 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
 | 2000 | ponad 800 | Dane z gazety. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59938) |
 | 2010 | 710 | Dane z gazety. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646) |
 | 2021 | 639 | Spis powszechny. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo) |
@@ -430,7 +432,7 @@ W niemieckich wykazach szukaj zestawu *Grunau, Kreis Flatow*. Nazwa powiatu jes
 
 W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy w Kamieniu Krajeńskim, po niemiecku Kamin. Na miejscu był też urząd stanu cywilnego. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [61](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [62](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -708,7 +710,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 60. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) · DE  
    S. 492–493, nr 25, i s. 496–497, nr 133 „Grunau”: wieś 448 osób, dwór 363, razem 79 domów; w 1867 roku 475 i 340 osób. Dwór stoi na obrazie 510. — Odczyt ze skanu · XII 2026
 
-61. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+61. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) · DE  
+   Mieszkańcy gminy Grunau: 1925: 456, 1933: 975, 1939: 985. — Sprawdzono ze źródłem · XII 2026
+
+62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
