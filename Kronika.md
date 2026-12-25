@@ -160,7 +160,7 @@ W 1831 roku przez Prusy szła cholera. Dotarła i do Grunau. W listopadzie u
 
 ### Nowe Gronowo
 
-W 1841 roku dziedzic chciał oddać w wieczystą dzierżawę 49 działek w lesie. [26](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) Od 1846 roku na ziemi Grunau i Wedelshofu powstawała nowa wieś. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853) W 1856 roku król zrobił z niej osobną gminę, Neu Grunau. [30](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Dziś to [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/).
+W 1841 roku dziedzic chciał oddać w wieczystą dzierżawę 49 działek w lesie. [26](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) Od 1846 roku na ziemi Grunau i Wedelshofu powstawała nowa wieś. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853) W 1856 roku król zrobił z niej osobną gminę, Neu Grunau. [30](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Dziś to Nowe Gronowo.
 
 ### Sześćdziesiąt stóp od ulicy
 
@@ -204,6 +204,14 @@ W 1897 roku przyjechali tu wozami drabiniastymi uczniowie z Debrzna. Dyrektor
 
 Karczmarz Carl Schlemann zmarł w 1900 roku. Pożegnały go razem trzy związki: dawni żołnierze, strzelcy i męski chór. „Wierny kolega, miły brat strzelecki i śpiewaczy”, napisali w gazecie. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
 
+### Biała wrona
+
+„Biała wrona” to po polsku ktoś niezwykły. W Grunau była naprawdę. Muzeum w Gdańsku miało w zbiorach wronę stąd, „prawie całkiem białą”. W 1905 roku wydało książkę na swoje dwudziestopięciolecie i pokazało w niej zdjęcie tego ptaka. [71](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up) Kto go znalazł, podpis nie mówi.
+
+![Biała wrona](assets/biala-wrona-1905.webp)
+
+Ptak na dole to „prawie całkiem biała” wrona z Grunau. Nad nią wisi gniazdo remiza znad Wisły. [71](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up)
+
 ### Poseł
 
 Baron Wilhelm Knigge urodził się w Kurlandii, dziś na Łotwie. Do jedenastego roku życia uczył się w domu. Służył w huzarach. W 1912 roku, już jako dziedzic Grunau, został posłem do parlamentu w Berlinie. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
@@ -211,6 +219,14 @@ Baron Wilhelm Knigge urodził się w Kurlandii, dziś na Łotwie. Do jedenasteg
 ![Poseł z Grunau](assets/knigge1912.webp)
 
 Baron Wilhelm Knigge, portret z księgi Reichstagu. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
+
+Rok wcześniej, 11 czerwca 1911 roku, otwierał w Grunau nową strzelnicę. Przyjechały bractwa strzeleckie z Sępólna, Debrzna i Chojnic. Baron wygłosił mowę. Najlepiej strzelał mistrz malarski Krueger z Debrzna i to on zabrał do domu ciężki srebrny puchar. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
+
+![Nowa strzelnica](assets/strzelnica-1911.webp)
+
+Gazeta z Torunia o święcie strzeleckim w Grunau. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
+
+W czasie pierwszej wojny światowej Knigge zarządzał powiatem w Lipawie, w swojej rodzinnej Kurlandii. Zmarł w 1932 roku w Pile. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) W 1929 roku na liście towarzystwa miłośników drzew był baron Knigge z Grunau, najpewniej on. [73](https://archive.org/details/DDG_MV_1929/page/n71/mode/1up)
 
 ## 1918–1945 · Tuż za wsią koniec mapy
 
@@ -234,11 +250,23 @@ Kornela Tetzlaff z Witkowa miała dwanaście lat. „W nocy nie spaliśmy, wsz
 
 W miejscu szlabanu rósł buk. Stał tam jeszcze w 2002 roku. W korze miał wycięte znaki, „których znaczenia nikt nie zna”. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
+### Walenty Rozpłoch
+
+24 października 1941 roku powieszono w Starym Gronowie Walentego Rozpłocha. Pochodził z Białośliwia koło Wyrzyska. Był wcześniej jeńcem wojennym. W czerwcu 1943 roku w Gronowie-Młynie, najpewniej przy tutejszym młynie, powieszono dwóch następnych jeńców. Jeden z nich był Polakiem. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71060)
+
+W 1971 roku komisja badająca zbrodnie hitlerowskie szukała przez gazetę świadków. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71060) Za co ich zabito i czy ktoś się zgłosił, nie wiemy.
+
+### Wóz obity dywanami
+
+Kuchnia w pałacu była w piwnicy, bo tam było chłodno. W schowkach stały wino, kartofle i konfitury. Od 1940 roku gotowała tu [Fryderyka Kalla](https://adamzorib.github.io/nowe-gronowo/#kalla). [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
+
+Baron Knigge, najpewniej syn posła, zaplanował ucieczkę wcześniej. Wyjechali 25 stycznia 1945 roku, razem ze służbą. Wóz był obity dywanami i jechały nim 22 osoby. Co noc spali w innym majątku, bo baron nie pozwalał nocować na wozach. Po ośmiu tygodniach dotarli do majątku rodziny pod Hanowerem. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
+
 ### Zaginiony w Pile
 
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej rolnik Hugo Albrecht z miejscowości „Grunau/Pomm.”, najpewniej ze Starego Gronowa. Miał 55 lat i służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w styczniu 1945 roku w Pile. [66](https://archive.org/details/vc-vermiss/page/n5)
 
-Jak front przeszedł przez samą wieś, nie wiemy.
+Jak front przeszedł potem przez samą wieś, nie wiemy.
 
 ## Od 1945 · Pierwszy kierownik
 
@@ -256,9 +284,17 @@ W grudniu Wojtkiewicz pchał na stację w Bukowie dziecięcy wózek z wielką
 
 16 grudnia 1964 roku otwarto nową kaflarnię. Ludzie siedzieli na ławkach, deskach i stołach. Za oknem prószył śnieg. Wojtkiewicz miał już 79 lat i był na emeryturze. To jemu pozwolono nacisnąć guzik i uruchomić młyn. Dostał też róże. „To kwiaty dla załogi”, powiedział. W 1947 roku zrobiono tu 40 tysięcy kafli. Nowy zakład miał robić cztery miliony, sto razy więcej. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
+### Człowiek starej daty
+
+Czterech milionów nie zrobiono nigdy. Najwięcej wyszło 870 tysięcy. Bielak, ten sam, który po wojnie łatał dach, był już kierownikiem. Jeszcze w czasie budowy mówił, że maszyny stoją źle. „Pan jesteś człowiek starej daty”, usłyszał. Potem trzeba było je przestawiać. Tutejsza glina też się nie nadała, było w niej za dużo marglu. Wożono inną, aż ze Śląska. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70272)
+
+Najgorsze było co innego. Budowano coraz więcej nowych domów, a kafle kupowano coraz rzadziej. Po wojnie ludzie stali pod bramą w kolejce i brali je jeszcze gorące. Teraz zakład musiał przestać je robić. Robił nawilżacze do kaloryferów i parapety, a potem rurki do osuszania pól. Zwolnione kobiety szyły w domach ubrania dla spółdzielni ze Złotowa. W marcu 1970 roku zostało 48 pracowników i nadzieja na nową produkcję, płytki ceramiczne. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70272)
+
 ### Artyści w zakładzie
 
-W latach osiemdziesiątych przyjeżdżali tu na plenery artyści. Spali w szkole, a pracowali w zakładzie. Swoje prace pokazywali potem w Słupsku, w Baszcie Czarownic. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3601) W 1985 roku mieli ozdobić fronton zakładu. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3500) Czy coś z tych prac zostało, nie wiemy.
+W latach osiemdziesiątych przyjeżdżali tu na plenery artyści. Spali w szkole, a pracowali w zakładzie. Swoje prace pokazywali potem w Słupsku, w Baszcie Czarownic. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3601) W 1985 roku mieli ozdobić fronton zakładu. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3500)
+
+W 1988 roku plener odbył się po raz dziesiąty. Przyjechali też goście z Bułgarii, NRD, Związku Radzieckiego i Hiszpanii. Prace sprzedawano na targach sztuki w Poznaniu. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3859) Część przetrwała. W 2001 roku ceramikę z Gronowa dostało w darze muzeum w Słupsku. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
 ### Dwa Gronowa
 
@@ -275,6 +311,12 @@ W 2001 roku w środku wsi miał stanąć maszt telefonii komórkowej. Mieszka
 ### Stary cmentarz
 
 W 2001 roku na cmentarzu obok polskich grobów stało wiele niemieckich, z rzeźbionymi drzewami i kwiatami. Część żeliwnych krzyży ktoś upiłował. Sołtys Edward Kutzmann opowiadał, że kiedyś złapali tu złodziei. Widywał też rodziny z Niemiec, które szukały swoich bliskich. „Niestety, teraz już chyba ich nie odnajdą”. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
+
+### Kamień ze zwierzętami
+
+Na północ od drogi do Witkowa, przy wyschniętym rowie, który był kiedyś granicą, leży wielki głaz. Wyryto na nim kształty zwierząt. W 2001 roku dyrektor szkoły opowiadał, że mógł to być stół ofiarny. On sam wolał myśleć, że to kamień graniczny Krzyżaków. Przyznawał jednak, że nikt tego nie potwierdził. Głaz jest rozbity na trzy części. Ktoś wywiercił w nim otwory, pewnie na proch. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
+
+Prostszy znak wyjęto z rzeki Kamionki. To słupek z granicy sprzed 1939 roku. Z jednej strony ma literę P, z drugiej D. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
 
 ### Dach pałacu
 
@@ -350,17 +392,27 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 XI 1900** — Umiera karczmarz Schlemann. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
 
+**1905** — Zdjęcie białej wrony z Grunau w książce muzeum. [71](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up)
+
+**11 VI 1911** — Otwarcie nowej strzelnicy. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
+
 **1912** — Baron Knigge posłem. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
 
 **1 IX 1939** — Wojsko przekracza granicę pod wsią. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
+**24 X 1941** — Powieszenie Walentego Rozpłocha. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71060)
+
 **I 1945** — Rolnik Hugo Albrecht, najpewniej stąd, ginie bez wieści w Pile. [66](https://archive.org/details/vc-vermiss/page/n5)
+
+**25 I 1945** — Dwór wyjeżdża na zachód. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
 
 **X 1945** — Kościół poświęcony jako katolicki. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
 **XII 1947** — Wojtkiewicz rusza z walizką kafli. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
 **16 XII 1964** — Otwarcie nowej kaflarni. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+
+**III 1970** — Zakład nie robi już kafli. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70272)
 
 **1985** — Turniej z Nowym Gronowem. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436)
 
@@ -750,6 +802,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 68. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33) · DE  
    S. 34: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+69. [„Uciekając z pałacu”, Dziennik Człuchowski, nr 48 (161), 30 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621) · PL  
+   Fryderyka Kalla, kucharka barona Knigge w latach 1940–1945: kuchnia w piwnicy, wyjazd wozami 25 I 1945, osiem tygodni drogi, powrót w listopadzie 1946. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [Głos Koszaliński, nr 200 (5956), 19 VII 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71060) · PL  
+   Komunikat komisji badania zbrodni hitlerowskich: 24 X 1941 powieszono w Starym Gronowie jeńca Walentego Rozpłocha z Białośliwia; w czerwcu 1943 w Gronowie-Młynie dwóch jeńców. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [Das Westpreußische Provinzial-Museum 1880–1905, Gdańsk 1905](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up) · DE  
+   Tablica 31, rys. 2: „prawie całkiem biała” wrona siwa z Grunau, powiat złotowski. — Odczyt ze skanu · XII 2026
+
+72. [Die Presse (Toruń), nr 139, 16 VI 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up) · DE  
+   Poświęcenie nowej strzelnicy w Grunau 11 VI 1911; przemawiał baron Knigge; królem jubileuszowym został malarz Krueger z Debrzna. — Odczyt ze skanu · XII 2026
+
+73. [Deutsche Dendrologische Gesellschaft, spis członków 1929](https://archive.org/details/DDG_MV_1929/page/n71/mode/1up) · DE  
+   „Frhr. Knigge, M. d. Staatsrats, Rgtsbes., Grunau, Kr. Flatow”: członek towarzystwa miłośników drzew i pruskiej Rady Państwa. — Tekst rozpoznany maszynowo · XII 2026
+
+74. [Wikipedia (de), Wilhelm Freiherr Knigge](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) · DE  
+   Poseł, właściciel Grunau; w czasie I wojny szef powiatu w Lipawie; zm. 2 VII 1932 w Pile. — Opracowanie wtórne · odczyt XII 2026
+
+75. [S. Zajkowska, „Pod złą gwiazdą urodzona”, Głos, nr 81 (5474), III 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70272) · PL  
+   Dlaczego nowa kaflarnia się nie udała: błędny projekt, 870 tysięcy kafli zamiast czterech milionów, koniec produkcji kafli. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+76. [Dziennik Bałtycki, dodatek człuchowski, nr 45 (158), 9 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) · PL  
+   Głaz z rytami koło Starego Gronowa i słupek graniczny z literami P i D wyjęty z Kamionki. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Głos Pomorza, nr 284 (11321), XII 1988](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3859) · PL  
+   Dziesiąty plener ceramiczny; prace sprzedawano na targach „Interart” w Poznaniu. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+78. [Dziennik Bałtycki, 28 XII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) · PL  
+   Dary dla muzeum w Słupsku, wśród nich ceramika z pleneru w Starym Gronowie. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
