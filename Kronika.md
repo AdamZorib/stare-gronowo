@@ -234,7 +234,7 @@ W miejscu szlabanu rósł buk. Stał tam jeszcze w 2002 roku. W korze miał 
 
 ### Kościół
 
-W październiku 1945 roku kościół generała poświęcono jako katolicki, pod wezwaniem świętych Piotra i Pawła. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Do 1954 roku wieś była siedzibą gminy. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo)
+W październiku 1945 roku kościół generała poświęcono jako katolicki, pod wezwaniem świętych Piotra i Pawła. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Zrobił to ksiądz Jan Schulz, pierwszy powojenny proboszcz z [Debrzna](https://adamzorib.github.io/debrzno/). [64](https://debrzno-salezjanie.pl/historia-dziela/) Do 1954 roku wieś była siedzibą gminy. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo)
 
 ### Walizka pełna kafli
 
@@ -435,7 +435,7 @@ W niemieckich wykazach szukaj zestawu *Grunau, Kreis Flatow*. Nazwa powiatu jes
 
 W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy w Kamieniu Krajeńskim, po niemiecku Kamin. Na miejscu był też urząd stanu cywilnego. [2](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n28/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -481,7 +481,7 @@ Młyn nad Kamionką, przy samej granicy. [41](http://maps.mapywig.org/m/German_m
 
 Sąsiednia wieś na południu. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-**Kroniki okolicy** [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Starym Gronowie z mapy
 
@@ -722,7 +722,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 63. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Stare_Gronowo) · PL  
    Mieszkańcy w spisach powszechnych: 711 w 2002 roku i 639 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+64. [Parafia Wniebowzięcia Najświętszej Maryi Panny w Debrznie, „Historia w zarysie”, bez daty](https://debrzno-salezjanie.pl/historia-dziela/) · PL  
+   W październiku 1945 roku ks. Jan Schulz poświęcił kościół poprotestancki w Gronowie. — Opracowanie wtórne · odczyt XII 2026
+
+65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
