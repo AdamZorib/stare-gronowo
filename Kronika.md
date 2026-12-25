@@ -230,6 +230,12 @@ Kornela Tetzlaff z Witkowa miała dwanaście lat. „W nocy nie spaliśmy, wsz
 
 W miejscu szlabanu rósł buk. Stał tam jeszcze w 2002 roku. W korze miał wycięte znaki, „których znaczenia nikt nie zna”. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
+### Zaginiony w Pile
+
+Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej rolnik Hugo Albrecht z miejscowości „Grunau/Pomm.”, najpewniej ze Starego Gronowa. Miał 55 lat i służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w styczniu 1945 roku w Pile. [66](https://archive.org/details/vc-vermiss/page/n5)
+
+Jak front przeszedł przez samą wieś, nie wiemy.
+
 ## Od 1945 · Pierwszy kierownik
 
 ### Kościół
@@ -344,6 +350,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IX 1939** — Wojsko przekracza granicę pod wsią. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
+**I 1945** — Rolnik Hugo Albrecht ginie bez wieści w Pile. [66](https://archive.org/details/vc-vermiss/page/n5)
+
 **X 1945** — Kościół poświęcony jako katolicki. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
 **XII 1947** — Wojtkiewicz rusza z walizką kafli. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
@@ -428,6 +436,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Edward Kutzmann** — sołtys od 1988 roku
 
 **Kornela Tetzlaff** — świadek 1 września 1939 roku
+
+**Hugo Albrecht** — rolnik, zaginął w 1945 roku
 
 ### Gdzie szukać śladów rodziny?
 
@@ -727,6 +737,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+66. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
+   Volkssturm: Hugo Albrecht, rolnik, ur. 15 III 1889, Grunau/Pomm., Schneidemühl, I 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
