@@ -192,7 +192,7 @@ Zimą z 1883 na 1884 rok pastorzy z Grunau i Debrzna zamówili do szkół por
 
 ### Fabryka pieców
 
-Na ziemi dworu znaleziono dobrą glinę. W 1895 roku stała tu już fabryka pieców. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=180) Rok później ośmiu ludzi z okolicy założyło spółkę. Był wśród nich dziedzic Höpfner, dekarz, szklarz i trzech kupców. [36](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
+Na ziemi dworu znaleziono dobrą glinę. W 1895 roku stała tu już fabryka pieców. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=180) Rok później ośmiu ludzi z okolicy założyło spółkę. Był wśród nich dziedzic Höpfner, dekarz, szklarz i trzech kupców. [36](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725) Jeszcze tego samego lata fabryka pokazała na wystawie w Grudziądzu dwa piece. Dwie najbardziej znane firmy, z Elbląga i z Grudziądza, zrezygnowały z udziału. Gazeta pochwaliła zielony piec z kominkiem. Kolorem przypominał kafle ze średniowiecza. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_171_257734/page/n4) Wiosną 1897 roku spółka chciała prawie potroić kapitał, ze 110 do 300 tysięcy marek. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_131_264502/page/n5)
 
 ![„Złoże gliny bez dna”](assets/fabryka1897.webp)
 
@@ -203,6 +203,10 @@ W 1897 roku przyjechali tu wozami drabiniastymi uczniowie z Debrzna. Dyrektor
 ### Karczmarz Schlemann
 
 Karczmarz Carl Schlemann zmarł w 1900 roku. Pożegnały go razem trzy związki: dawni żołnierze, strzelcy i męski chór. „Wierny kolega, miły brat strzelecki i śpiewaczy”, napisali w gazecie. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
+
+### Gospoda Pod Lipą Schillera
+
+9 maja 1905 roku minęło sto lat od śmierci Friedricha Schillera, wielkiego niemieckiego poety. Tego dnia męski chór posadził lipę w ogrodzie karczmarza Utkego. Około dwóch tygodni później uroczyście ją poświęcono, z pieśniami i przemową nauczyciela Bluma. Utke nazwał przy okazji swoją gospodę „Pod Lipą Schillera”. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549583/page/n1)
 
 ### Biała wrona
 
@@ -391,6 +395,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 VII 1896** — Powstaje spółka: fabryka pieców. [36](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
 
 **25 XI 1900** — Umiera karczmarz Schlemann. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
+
+**9 V 1905** — Chór sadzi lipę ku czci Schillera. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549583/page/n1)
 
 **1905** — Zdjęcie białej wrony z Grunau w książce muzeum. [71](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up)
 
@@ -832,6 +838,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Dziennik Bałtycki, 28 XII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) · PL  
    Dary dla muzeum w Słupsku, wśród nich ceramika z pleneru w Starym Gronowie. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+79. [„Der Gesellige”, Grudziądz, nr 171, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_171_257734/page/n4) · DE  
+   Relacja z wystawy w Grudziądzu: piece fabryki z Grunau — Odczyt ze skanu · XII 2026
+
+80. [„Der Gesellige”, Grudziądz, nr 131, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_131_264502/page/n5) · DE  
+   Ogłoszenie: nowe akcje fabryki pieców w Grunau — Odczyt ze skanu · XII 2026
+
+81. [Thorner Zeitung, 30 V 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549583/page/n1) · DE  
+   Wiadomość z Grunau z 25 maja: lipa Schillera — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
