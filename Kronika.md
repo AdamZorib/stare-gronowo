@@ -166,6 +166,10 @@ W 1841 roku dziedzic chciał oddać w wieczystą dzierżawę 49 działek w l
 
 W 1847 roku nowy właściciel Livonius chciał postawić gorzelnię z kotłem parowym. Starosta ogłosił to w dzienniku urzędowym. Kto miał coś przeciw, mógł się zgłosić w ciągu czterech tygodni. [29](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=679)
 
+### Wybrał prawo, został lekarzem
+
+Gustav Müller, urodzony w Gronowie, zdał maturę w Chojnicach w 1857 roku. Miał dwadzieścia jeden lat i pojechał do Berlina studiować prawo. Dziewięć lat później był jednak doktorem medycyny. [67](https://archive.org/details/kpbc.umk.pl.551_konitz_jahresberichtuber_1857_001_212525/page/n38) [68](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33)
+
 ### Weteran
 
 W 1863 roku, pół wieku po wojnach z Napoleonem, dziewiętnastu dawnym żołnierzom z całych Prus wypłacono po dwanaście talarów. Był wśród nich Johann Hollatz z Grunau. [31](https://www.digitale-sammlungen.de/de/view/bsb10526055?page=282)
@@ -350,7 +354,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IX 1939** — Wojsko przekracza granicę pod wsią. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
-**I 1945** — Rolnik Hugo Albrecht ginie bez wieści w Pile. [66](https://archive.org/details/vc-vermiss/page/n5)
+**I 1945** — Rolnik Hugo Albrecht, najpewniej stąd, ginie bez wieści w Pile. [66](https://archive.org/details/vc-vermiss/page/n5)
 
 **X 1945** — Kościół poświęcony jako katolicki. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
@@ -740,6 +744,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 66. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
    Volkssturm: Hugo Albrecht, rolnik, ur. 15 III 1889, Grunau/Pomm., Schneidemühl, I 1945. — Odczyt ze skanu · XII 2026
+
+67. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1857](https://archive.org/details/kpbc.umk.pl.551_konitz_jahresberichtuber_1857_001_212525/page/n38) · DE  
+   S. 19: maturzyści z 1857 roku. — Odczyt ze skanu · XII 2026
+
+68. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33) · DE  
+   S. 34: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
