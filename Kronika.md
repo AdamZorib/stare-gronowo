@@ -10,7 +10,7 @@ Pierwszy raz wieś pojawia się w dokumencie z 1349 roku, pod nazwą „Grymo
 
 ### Sołtys bez sołectwa
 
-W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w [Bukowie](https://adamzorib.github.io/bukowo/). Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1358 roku komtur z [Człuchowa](https://adamzorib.github.io/czluchow/) dał Engilkemu dwa łany w [Bukowie](https://adamzorib.github.io/bukowo/). Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Kazimierz Wielki
 
