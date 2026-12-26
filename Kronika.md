@@ -142,13 +142,13 @@ Ogłoszenie o dzierżawie majątku. [23](https://www.digitale-sammlungen.de/de/
 
 ### Pięćdziesiąt siedem lat
 
-Pastor Grützmacher służył tu od 1787 roku do śmierci w 1845 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Po pięćdziesięciu latach pracy dostał od króla order. [25](https://www.digitale-sammlungen.de/de/view/bsb10486443?page=309) W 1834 roku do parafii przyłączono ewangelików z okolic Kamienia. Za chrzest płacili 22 srebrne grosze, a za naukę i konfirmację talara. [24](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=705) Zostawił bogatą bibliotekę, wóz, sanie i dwie krowy. Wszystko wystawiono na licytację. [27](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
+Pastor Grützmacher służył tu od 1787 roku do śmierci w 1845 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Po pięćdziesięciu latach pracy dostał od króla order. [25](https://www.digitale-sammlungen.de/de/view/bsb10486443?page=309) W 1834 roku do parafii przyłączono ewangelików z okolic Kamienia. Za chrzest płacili 22 srebrne grosze, a za naukę i konfirmację talara. [24](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=705) Pastor zostawił bogatą bibliotekę, wóz, sanie i dwie krowy. Wszystko wystawiono na licytację. [27](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
 
 ![„Bogaty zbiór książek”](assets/licytacja1845.webp)
 
 Licytacja po pastorze. [27](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
 
-Dwa lata później von Gemmingen, który był dziedzicem po Peletach, wystawił na licytację meble z dworu: szafy, sofy, stoły i łóżka. [28](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
+W 1847 roku von Gemmingen, który był dziedzicem po Peletach, wystawił na licytację meble z dworu: szafy, sofy, stoły i łóżka. [28](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
 
 ![„Mahoniowe i brzozowe”](assets/meble1847.webp)
 
