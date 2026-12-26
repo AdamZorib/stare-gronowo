@@ -246,9 +246,9 @@ W czasie pierwszej wojny światowej Knigge zarządzał powiatem w Lipawie, w 
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 128 wpisów z miejscem Grunau (albo Alt Grunau) w powiecie złotowskim. Nazwa bywa przekręcona, na przykład Grünau. To 108 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 24 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 134 wpisy z miejscem Grunau (albo Alt Grunau) w powiecie złotowskim. Nazwa bywa przekręcona, na przykład Grünau. To 112 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 25 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Willi Christ. Z 1915 roku: Gustav Butz, Gustav Redies, Emil Bleck, Otto Zühlke, Gustav Draht, Otto Ewald, Karl Gehrt, Willi Rottscholl, Traugott Eymes, Friedrich Kämpf. Z 1916 roku: Emil Sprafske, Emil Pankau, Julius Busjahn, Friedrich Schlieter, Julius Loewenthal. Z 1917 roku: Max Gutowski, Gustav Adam, Konrad Grunau, Emil Manthey. Z 1918 roku: Karl Hinz II, dr Gustav Müller, Gustav Holz, Paul Schülke. Przy nazwisku Karl Gehrt późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [89](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: Willi Christ. Z 1915 roku: Gustav Butz, Gustav Redies, Emil Bleck, Otto Zühlke, Gustav Draht, Otto Ewald, Karl Gehrt, Willi Rottscholl, Traugott Eymes, Friedrich Kämpf. Z 1916 roku: Emil Sprafske, Emil Pankau, Julius Busjahn, Friedrich Schlieter, Julius Loewenthal. Z 1917 roku: Max Gutowski, Gustav Adam, Konrad Grunau, Emil Manthey. Z 1918 roku: Karl Hinz II, dr Gustav Müller, Gustav Holz, Paul Schülke. Z 1919 roku: August Abendroth. Przy nazwisku Karl Gehrt późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [89](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Emil Sprafske był na listach trzy razy. W lutym i w grudniu 1915 roku był ranny. W lutym 1916 roku podano, że nie żyje. [89](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -428,7 +428,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1913** — Ślub córki barona Knigge. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4)
 
-**1914–1919** — Listy strat z wojny. Przy 24 nazwiskach słowo „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 25 nazwiskach słowo „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
 
 **1 IX 1939** — Wojsko przekracza granicę pod wsią. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
@@ -896,7 +896,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość ze Złotowa z 15 października: ślub w Grunau — Odczyt ze skanu · XII 2026
 
 89. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks niemieckich list strat: 128 wpisów z miejscem Grunau (albo Alt Grunau), Kreis Flatow, 108 różnych nazwisk z imieniem, 24 ze słowem „tot”. Także z przekręconą nazwą, na przykład Grünau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 134 wpisy z miejscem Grunau (albo Alt Grunau), Kreis Flatow, 112 różnych nazwisk z imieniem, 25 ze słowem „tot”. Także z przekręconą nazwą, na przykład Grünau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
