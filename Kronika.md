@@ -10,9 +10,9 @@ Pierwszy raz wieś pojawia się w dokumencie z 1349 roku, pod nazwą „Grymo
 
 ### Sołtys bez sołectwa
 
-W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w Bukowie. Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w Bukowie, bo Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-### Kazimierz Wielki
+### Kazimierz Wielki zakłada wieś na nowo
 
 30 stycznia 1370 roku w Bydgoszczy król Kazimierz polecił Andrzejowi z Tucholi założyć tę wieś na nowo. Las miał ustąpić polom. [Zasadźca](https://adamzorib.github.io/czarne/slownik.html#zasadzca) dostał osiemdziesiąt [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) do rozdzielenia. Osiem było dla niego, cztery dla kościoła. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -48,7 +48,7 @@ Dziedzicem był potem Eccard von der Goltz. W listopadzie 1679 roku pięciu le
 
 17 listopada 1681 roku królewscy komisarze szli przez las i bagno. Kazali sypać kopce graniczne. Na wielkim kamieniu był już krzyż, a obok wykuto drugi. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
 
-Przy strudze Staluna stanęli. Miała nieść dużo wody, a była sucha. Czy to na pewno ona? Burmistrz i mieszczanie uklękli, podnieśli palce i przysięgli, że tak. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) Król Jan III Sobieski przyznał las miastu. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) Podróże i pobyt posłów w Warszawie kosztowały Debrzno trzy tysiące talarów. [11](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=8)
+Przy strudze Staluna stanęli. Miała nieść dużo wody, a była sucha. Czy to na pewno ona? Burmistrz i mieszczanie uklękli, podnieśli palce i przysięgli, że tak. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) 31 marca 1683 roku król Jan III Sobieski podpisał wyrok, w którym przyznał las miastu. [10](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) Podróże i pobyt posłów w Warszawie kosztowały Debrzno trzy tysiące talarów. [11](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=8)
 
 ![Dwanaście kopców](assets/przysiega1681.webp)
 
@@ -98,7 +98,7 @@ W 1802 roku wieś dostała murowany kościół. [3](https://poewangelicku.pl/p
 
 Rok przed śmiercią, wiosną 1822 roku, generał dał dwadzieścia tysięcy wypalonych cegieł ludziom, którym [spłonęły domy w Debrznie](https://adamzorib.github.io/debrzno/#pozar1822). [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YAFI4UMHLGICBCGGH26SAWMOV3QJRE5E?issuepage=9)
 
-### Niedziele ze szczepieniem
+### Szczepienie przeciw ospie
 
 Zimą 1804 roku generał zaprosił do szkoły wszystkich rodziców z dziećmi. Król chciał, żeby szczepiono przeciw ospie. Generał sam to wytłumaczył. Rodziców przekonywał, z dziećmi rozmawiał jak najmilej i prawie każdemu dał drobny prezent. Potem Zoch, miejski chirurg z Debrzna, od razu zaszczepił dzieci. Generał zapłacił. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7EAXN6ZE2CUWIP2WWEMGA4RERM4OU7QO?issuepage=7)
 
@@ -114,13 +114,13 @@ Nauczyciel nazywał się Spitke. Uczył czytać także pisma z urzędu, a do �
 
 Opis szkoły w Grunau, druk z 1883 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
 
-### Styczeń 1813
+### Odwrót Napoleona
 
 Napoleon przegrał w Rosji. 17 stycznia 1813 roku pod Grunau zebrał się pruski batalion, który osłaniał odwrót cesarskiej gwardii. Rosjanie skręcili za Francuzami i zabrali im prawie wszystkie wozy. [16](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=10)
 
-### Postrach podróżnych
+### Generał naprawia drogi
 
-Wiosną i jesienią podróżni bali się dróg do Jastrowia i Debrzna. Generał kazał je wyrównać, zbudować mosty i posadzić drzewa. Pochwaliła go za to gazeta w Berlinie. [17](https://www.digitale-sammlungen.de/de/view/bsb10486253?page=730)
+Wiosną i jesienią podróżni bali się dróg do Jastrowia i Debrzna. Generał kazał je wyrównać, zbudować mosty i posadzić drzewa. W 1817 roku pochwaliła go za to gazeta w Berlinie. [17](https://www.digitale-sammlungen.de/de/view/bsb10486253?page=730)
 
 ![„Postrach podróżnych”](assets/droga1817.webp)
 
@@ -152,13 +152,19 @@ Ogłoszenie o dzierżawie majątku. [23](https://www.digitale-sammlungen.de/de/
 
 W 1831 roku przez Prusy szła cholera. Dotarła i do Grunau. W listopadzie urząd ogłosił, że wieś jest już od niej wolna. [22](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=845) Ilu ludzi zmarło, nie wiemy.
 
-### Pięćdziesiąt siedem lat
+### Pastor Grützmacher
 
-Pastor Grützmacher służył tu od 1787 roku do śmierci w 1845 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) W 1814 roku pomagał przy kursie dla osiemnastu nauczycieli w [Bukowie](https://adamzorib.github.io/bukowo/#kurs). [139](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23) Po pięćdziesięciu latach pracy dostał od króla order. [25](https://www.digitale-sammlungen.de/de/view/bsb10486443?page=309) W 1838 roku w Bukowie spłonęły [kościół i piętnaście domów](https://adamzorib.github.io/bukowo/#pozar1838). Pastor prosił wtedy o pomoc dla tej wsi w berlińskiej gazecie. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7) W 1834 roku do parafii przyłączono ewangelików z okolic Kamienia. Za chrzest płacili 22 srebrne grosze, a za naukę i konfirmację talara. [24](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=705) Pastor zostawił bogatą bibliotekę, wóz, sanie i dwie krowy. Wszystko wystawiono na licytację. [27](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
+Pastor Grützmacher służył tu od 1787 roku do śmierci w 1845 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) W 1814 roku pomagał przy kursie dla osiemnastu nauczycieli w [Bukowie](https://adamzorib.github.io/bukowo/#kurs). [139](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23) W 1834 roku do parafii przyłączono ewangelików z okolic Kamienia. Za chrzest płacili 22 srebrne grosze, a za naukę i konfirmację talara. [24](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=705) Po pięćdziesięciu latach pracy dostał od króla order. [25](https://www.digitale-sammlungen.de/de/view/bsb10486443?page=309) W 1838 roku w Bukowie spłonęły [kościół i piętnaście domów](https://adamzorib.github.io/bukowo/#pozar1838). Pastor prosił wtedy o pomoc dla tej wsi w berlińskiej gazecie. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7) Pastor zostawił bogatą bibliotekę, wóz, sanie i dwie krowy. Wszystko wystawiono na licytację. [27](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
 
 ![„Bogaty zbiór książek”](assets/licytacja1845.webp)
 
 Licytacja po pastorze. [27](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
+
+### Nowe Gronowo
+
+W 1841 roku dziedzic chciał oddać w wieczystą dzierżawę 49 działek w lesie. [26](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) Od 1846 roku na ziemi Grunau i Wedelshofu powstawała nowa wieś. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853) W 1856 roku król zrobił z niej osobną gminę, Neu Grunau. [30](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Dziś to [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/#ogloszenie).
+
+### Meble z dworu
 
 W 1847 roku von Gemmingen, który był dziedzicem po Peletach, wystawił na licytację meble z dworu: szafy, sofy, stoły i łóżka. [28](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
 
@@ -166,13 +172,9 @@ W 1847 roku von Gemmingen, który był dziedzicem po Peletach, wystawił na li
 
 Licytacja mebli we dworze. [28](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
 
-### Nowe Gronowo
+### Gorzelnia Livoniusa
 
-W 1841 roku dziedzic chciał oddać w wieczystą dzierżawę 49 działek w lesie. [26](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) Od 1846 roku na ziemi Grunau i Wedelshofu powstawała nowa wieś. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853) W 1856 roku król zrobił z niej osobną gminę, Neu Grunau. [30](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Dziś to Nowe Gronowo.
-
-### Sześćdziesiąt stóp od ulicy
-
-W 1847 roku nowy właściciel Livonius chciał postawić gorzelnię z kotłem parowym. Starosta ogłosił to w dzienniku urzędowym. Kto miał coś przeciw, mógł się zgłosić w ciągu czterech tygodni. [29](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=679)
+W 1847 roku nowy właściciel Livonius chciał postawić gorzelnię z kotłem parowym, sześćdziesiąt stóp od ulicy. Starosta ogłosił to w dzienniku urzędowym. Kto miał coś przeciw, mógł się zgłosić w ciągu czterech tygodni. [29](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=679)
 
 ### Wybrał prawo, został lekarzem
 
@@ -200,11 +202,11 @@ Zimą z 1883 na 1884 rok pastorzy z Grunau i Debrzna zamówili do szkół por
 
 ### Prace ręczne
 
-10 sierpnia 1891 roku nauczyciele z okolicy spotkali się w [Debrznie](https://adamzorib.github.io/debrzno/). Utke z Grunau, najpewniej tutejszy nauczyciel, mówił o pracach ręcznych w szkole. Pokazał ładne rzeczy, które zrobiły dzieci. [141](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2) Tak samo nazywał się karczmarz, w którego ogrodzie posadzono później lipę Schillera. Czy byli rodziną, nie wiemy.
+10 sierpnia 1891 roku nauczyciele z okolicy spotkali się w [Debrznie](https://adamzorib.github.io/debrzno/). Utke z Grunau, najpewniej ten sam nauczyciel, którego spis z 1887 roku nazywa Uthke, mówił o pracach ręcznych w szkole. Pokazał ładne rzeczy, które zrobiły dzieci. [141](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2) Tak samo nazywał się karczmarz, w którego ogrodzie posadzono później lipę Schillera. Czy byli rodziną, nie wiemy.
 
 ### Kasa pięciu sąsiadów
 
-23 października 1895 roku powstała w Grunau kasa pożyczkowa. Przyjmowała oszczędności i pożyczała pieniądze członkom. Za jej długi odpowiadali całym majątkiem. Na czele stał Köhne z Battrow, a zastępował go Höpffner z Grunau, najpewniej tutejszy dziedzic. W zarządzie byli jeszcze Blank z młyna w Grunau, Wegener z Beatenhof i Fengler z [Babuscha](https://adamzorib.github.io/debrzno/#babusch1864). [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14) Cztery lata później sąd wyznaczył licytację majątku dziedzica.
+23 października 1895 roku powstała w Grunau kasa pożyczkowa. Przyjmowała oszczędności i pożyczała pieniądze członkom. Za jej długi odpowiadali całym majątkiem. Na czele stał Köhne z Battrow, a zastępował go Höpffner z Grunau, najpewniej tutejszy dziedzic Paul Höpfner. W zarządzie byli jeszcze Blank z młyna w Grunau, Wegener z Beatenhof i Fengler z [Babuscha](https://adamzorib.github.io/debrzno/#babusch1864). [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14) Cztery lata później sąd wyznaczył licytację majątku dziedzica.
 
 ### Fabryka pieców
 
@@ -264,9 +266,9 @@ Na przełomie maja i czerwca 1901 roku bractwo strzeleckie z Grunau wybierał
 
 Wiadomość z 3 czerwca 1901 roku: strzał dla cesarza, król i dwaj rycerze. „Grunau” to Stare Gronowo. [136](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_131_163703/page/n4)
 
-### Mniej niż połowa ceny
+### Fabryka pieców na licytacji
 
-Fabryka pieców zbankrutowała i poszła na przymusową licytację. Gazeta napisała o tym na początku czerwca 1902 roku. Kupili ją razem kupcy Stakebrand i Klotz z Chojnic oraz firma synów Elkusa ze Złotowa. Zapłacili 52 tysiące marek. Wcześniej ktoś dał za nią 120 tysięcy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528934/page/n1) Sześć lat wcześniej ta sama fabryka pokazywała w Grudziądzu zielony piec. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_171_257734/page/n4)
+Fabryka pieców zbankrutowała i poszła na przymusową licytację. Gazeta napisała o tym na początku czerwca 1902 roku. Kupili ją razem kupcy Stakebrand i Klotz z Chojnic oraz firma synów Elkusa ze Złotowa. Zapłacili 52 tysiące marek. Wcześniej ktoś dał za nią 120 tysięcy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528934/page/n1)
 
 ### Stulecie kościoła
 
@@ -284,7 +286,7 @@ Według zapowiedzi podczas święta miano położyć kamień węgielny pod wież
 
 ### Biała wrona
 
-„Biała wrona” to po polsku ktoś niezwykły. W Grunau była naprawdę. Muzeum w Gdańsku miało w zbiorach wronę stąd, „prawie całkiem białą”. W 1905 roku wydało książkę na swoje dwudziestopięciolecie i pokazało w niej zdjęcie tego ptaka. [71](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up) Kto go znalazł, podpis nie mówi.
+Muzeum w Gdańsku miało w zbiorach wronę z Grunau, „prawie całkiem białą”. W 1905 roku wydało książkę na swoje dwudziestopięciolecie i pokazało w niej zdjęcie tego ptaka. [71](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up) Kto go znalazł, podpis nie mówi.
 
 ![Biała wrona](assets/biala-wrona-1905.webp)
 
@@ -296,6 +298,10 @@ W niedzielę 19 sierpnia 1906 roku wieczorem przemawiał tu poseł Böckler. N
 
 Znamy to tylko z gazety, która popierała Böcklera. Jej słowom o tłumie i oklaskach lepiej nie ufać.
 
+### Szparagi z dworu
+
+W maju 1909 roku dwór sprzedawał przez gazetę świeże szparagi, od trzydziestu do trzydziestu pięciu fenigów za funt. Skrzynki miały jechać na stację w [Bukowie](https://adamzorib.github.io/bukowo/#kartofle1906). [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14)
+
 ### Siódmy syn garncarza
 
 W czerwcu 1910 roku gazeta podała, że cesarz Wilhelm II został ojcem chrzestnym siódmego syna garncarza Louisa Fladera z Grunau. Cesarz pozwolił wpisać swoje imię do księgi parafialnej i podarował chłopcu książeczkę oszczędnościową, a na niej pięćdziesiąt marek. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2) Jak chłopiec miał na imię, gazeta nie podała. Może jego ojciec robił piece w miejscowej fabryce, ale tego też nie wiemy.
@@ -304,9 +310,15 @@ W czerwcu 1910 roku gazeta podała, że cesarz Wilhelm II został ojcem chrzes
 
 Wiadomość o siódmym synu garncarza Fladera z Grunau w gazecie z 14 czerwca 1910 roku. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2)
 
-Rok wcześniej dwór sprzedawał przez gazetę świeże szparagi, od trzydziestu do trzydziestu pięciu fenigów za funt. Skrzynki miały jechać na stację w [Bukowie](https://adamzorib.github.io/bukowo/#kartofle1906). [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14)
+### Nowa strzelnica
 
-### Poseł
+11 czerwca 1911 roku baron Knigge, dziedzic Grunau, otwierał we wsi nową strzelnicę. Przyjechały bractwa strzeleckie z Sępólna, Debrzna i Chojnic. Baron wygłosił mowę. Najlepiej strzelał mistrz malarski Krueger z Debrzna i to on zabrał do domu ciężki srebrny puchar. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
+
+![Nowa strzelnica](assets/strzelnica-1911.webp)
+
+Gazeta z Torunia o święcie strzeleckim w Grunau. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
+
+### Baron Wilhelm Knigge
 
 Baron Wilhelm Knigge urodził się w Kurlandii, dziś na Łotwie. Do jedenastego roku życia uczył się w domu. Służył w huzarach. W 1912 roku, już jako dziedzic Grunau, został posłem do parlamentu w Berlinie. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295) Wybrano go w okręgu, który obejmował powiaty człuchowski i złotowski. Należał do konserwatystów. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge)
 
@@ -316,12 +328,6 @@ Kampania skończyła się awanturą. W sobotę przed wyborami, najpewniej 6 sty
 
 Baron Wilhelm Knigge, portret z księgi Reichstagu. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
 
-Rok wcześniej, 11 czerwca 1911 roku, otwierał w Grunau nową strzelnicę. Przyjechały bractwa strzeleckie z Sępólna, Debrzna i Chojnic. Baron wygłosił mowę. Najlepiej strzelał mistrz malarski Krueger z Debrzna i to on zabrał do domu ciężki srebrny puchar. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
-
-![Nowa strzelnica](assets/strzelnica-1911.webp)
-
-Gazeta z Torunia o święcie strzeleckim w Grunau. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
-
 Baronowa Knigge, najpewniej żona barona, miała przemawiać na zjazdach ewangelickich. We wrześniu 1906 roku w Tucholi tematem było to, co dziedziczka powinna robić dla ludzi ze swojej wsi. [95](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592356/page/n4) 3 października 1912 roku w Kościerzynie miała mówić o opiece nad niemowlętami. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_222_166720/page/n5) Znamy tylko zapowiedzi.
 
 W czerwcu 1913 roku żona barona, Klara z domu Castell-Rüdenhausen, dostała srebrny krzyż zasługi dla kobiet. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_140_168386/page/n5) Jesienią w Grunau był ślub. Córka barona, Elko, wyszła za Friedricha von Schwerina, który rządził rejencją we Frankfurcie nad Odrą. Pan młody miał 51 lat i był starszy od teścia. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4) [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) Wcześniej, od 1896 do 1903 roku, był landratem w Toruniu. Pewnie dlatego tamtejsza gazeta pisała i o zaręczynach, i o ślubie. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_200_168446/page/n1) [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4)
@@ -330,9 +336,9 @@ W czerwcu 1913 roku żona barona, Klara z domu Castell-Rüdenhausen, dostała
 
 Wiadomość o zaręczynach z sierpnia 1913 roku. Grunau to Stare Gronowo. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_200_168446/page/n1)
 
-W czasie pierwszej wojny światowej Knigge zarządzał powiatem w Lipawie, w swojej rodzinnej Kurlandii. Zmarł w 1932 roku w Pile. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) W 1929 roku na liście towarzystwa miłośników drzew był baron Knigge z Grunau, najpewniej on. [73](https://archive.org/details/DDG_MV_1929/page/n71/mode/1up)
+W czasie pierwszej wojny światowej Knigge zarządzał powiatem w Lipawie, w swojej rodzinnej Kurlandii. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) W 1929 roku na liście towarzystwa miłośników drzew był baron Knigge z Grunau, najpewniej on. [73](https://archive.org/details/DDG_MV_1929/page/n71/mode/1up) O jego upadłości i śmierci mówi rozdział Baron bankrutuje.
 
-### Zostały mury
+### Pożar fabryki pieców
 
 W październiku 1913 roku fabryka pieców spłonęła. Ogień pojawił się w nocy na górnym piętrze. Z budynku zostały tylko zewnętrzne mury. Spaliła się też maszynownia obok. Fabryka miała pracować dalej, ale tylko częściowo. Część robotników miała na jakiś czas stracić pracę. Fabryka należała wtedy do kupca Hillebranda ze Złotowa. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1)
 
@@ -340,7 +346,7 @@ W październiku 1913 roku fabryka pieców spłonęła. Ogień pojawił się w�
 
 Po polsku: spłonęła fabryka pieców w Gronowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1)
 
-W 1920 roku fabrykę pieców miał już Emil Conradt. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SJEMMPOVWBKPZQCIUB5XHCDIO4HSI37Y?issuepage=18) Kiedy dokładnie ją odbudowano, nie wiemy. Na mapie z 1936 roku jest zaznaczona. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) W 1947 roku były tu rudery i walące się szopy. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+W 1920 roku fabrykę pieców miał już Emil Conradt. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SJEMMPOVWBKPZQCIUB5XHCDIO4HSI37Y?issuepage=18) Kiedy dokładnie ją odbudowano, nie wiemy.
 
 ### Listy strat
 
@@ -364,7 +370,7 @@ Po pierwszej wojnie granica z Polską stanęła niecałe dwa kilometry za wsią
 
 Za słupami granicznymi mapa jest pusta. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-Przepustkę dostawał ten, kto miał za granicą ziemię albo chodził do kościoła ewangelickiego w Grunau. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416) W 1926 roku zawisł w nim nowy dzwon z napisem „Pokój na ziemi”. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) W 1927 roku do szkoły chodziło 121 dzieci. Uczyło je trzech nauczycieli. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up) Kierownik szkoły Genke stał w 1925 roku na czele koła pszczelarzy. [83](https://archive.org/details/mab-15/page/n72)
+Przepustkę dostawał ten, kto miał za granicą ziemię albo chodził do kościoła ewangelickiego w Grunau. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
 W sierpniu 1928 roku niemiecka gazeta napisała, że cztery kilometry od wsi, po polskiej stronie, budują wieżę. Ludzie zza granicy mówili, że będzie miała osiemdziesiąt metrów. Gazeta uznała, że służy wojsku, bo z tego miejsca widać dwa niemieckie powiaty. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSS7OS2GDEQSMWM45QJIKK3QTXIVSSBI?issuepage=2) To tylko domysł. Do czego była wieża i czy ją skończono, nie wiemy.
 
@@ -376,7 +382,7 @@ W 1927 roku listy z Grunau miały na stemplu pocztowym reklamę: „Sprawdzon
 
 Firma „Fabryka pieców Grunau” istniała dalej. Wiosną 1939 roku jej właścicielem był kupiec Karl Possekel z Królewca, a we wrześniu 1940 roku znowu Emil Conradt. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFE6UGPB4YTZWKTUWMSDMV2VGJ2JOC5K?issuepage=24) [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I7EZADCJSS4KNDFXLCP6AIWDROWB4GGT?issuepage=10) Siedem lat później polski kierownik zastał tu rudery. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
-### Kto to był Radabus?
+### Zarzut fałszywych papierów
 
 Pod koniec czerwca 1922 roku, kilka dni po zabójstwie ministra Rathenaua w Berlinie, lewicowe gazety wydrukowały list otwarty Felixa Clausa. Claus pisał, że ludzie z prawicy dawali mu pieniądze i pomagali się ukrywać. Wymienił ich z nazwiska. Jednym był baron Knigge z Grunau. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FACIQ7ODIN75QPDPZO6MICSTSNI44AH?issuepage=2)
 
@@ -386,15 +392,19 @@ Nacjonaliści z Piły odpowiedzieli w prawicowej gazecie. Według nich Claus b
 
 Obie strony walczyły ze sobą o władzę i obie miały powód, żeby przesadzać. Kto mówił prawdę, nie wiemy. O żadnym procesie nic nie znaleźliśmy.
 
+### Dzwon, szkoła i pszczelarze
+
+Kierownik szkoły Genke stał w 1925 roku na czele koła pszczelarzy. [83](https://archive.org/details/mab-15/page/n72) W 1926 roku w kościele ewangelickim zawisł nowy dzwon z napisem „Pokój na ziemi”. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) W 1927 roku do szkoły chodziło 121 dzieci. Uczyło je trzech nauczycieli. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+
 ### Baron bankrutuje
 
 W czwartek 22 października 1931 roku o szesnastej sąd w Złotowie ogłosił upadłość barona Kniggego, dawnego posła. O tej samej godzinie ogłosił drugą, Wilhelma Kniggego młodszego, najpewniej syna. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AOJWDWXS4GTAELOSRX3NBKGUHJSQY4OJ?issuepage=12) 4 marca 1932 roku wierzyciele zgodzili się na ugodę i w kwietniu obie sprawy zamknięto. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QXXCK7CAXTHP7ESY4BTXWKC6ZCP5YQ7K?issuepage=20) Ile dostali, nie wiemy.
 
-W lipcu 1932 roku stary baron umarł w Pile. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) Dwór został najpewniej przy rodzinie. Jeszcze w styczniu 1945 roku baron Knigge uciekał stąd wozem. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
+W lipcu 1932 roku stary baron umarł w Pile. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) Dwór został najpewniej przy rodzinie. Jeszcze w styczniu 1945 roku baron Knigge, najpewniej syn posła, uciekał stąd wozem. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
 
-### 1 września 1939
+### Pierwszy dzień wojny
 
-Kornela Tetzlaff z Witkowa miała dwanaście lat. „W nocy nie spaliśmy, wszyscy byliśmy w strachu”, wspominała. Rano najpierw jechały motory z koszami. Potem czołgi, nawet przez pola. „Na samochodzie jechała kamera”. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+1 września 1939 roku Kornela Tetzlaff z Witkowa miała dwanaście lat. „W nocy nie spaliśmy, wszyscy byliśmy w strachu”, wspominała. Rano najpierw jechały motory z koszami. Potem czołgi, nawet przez pola. „Na samochodzie jechała kamera”. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
 W miejscu szlabanu rósł buk. Stał tam jeszcze w 2002 roku. W korze miał wycięte znaki, „których znaczenia nikt nie zna”. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
@@ -418,7 +428,7 @@ Jak front przeszedł potem przez samą wieś, nie wiemy.
 
 ## Od 1945 · Pierwszy kierownik
 
-### Kościół
+### Kościół staje się katolicki
 
 W październiku 1945 roku kościół generała poświęcono jako katolicki, pod wezwaniem świętych Piotra i Pawła. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Zrobił to ksiądz Jan Schulz, pierwszy powojenny proboszcz z [Debrzna](https://adamzorib.github.io/debrzno/). [64](https://debrzno-salezjanie.pl/historia-dziela/) Do 1954 roku wieś była siedzibą gminy. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo)
 
@@ -428,11 +438,11 @@ Po dawnej fabryce zostały rudery, walące się szopy i kilka maszyn. W 1947 
 
 W grudniu Wojtkiewicz pchał na stację w Bukowie dziecięcy wózek z wielką walizką. W walizce miał pierwsze kafle. Schował wózek przy stacji i pojechał szukać kupców: do Gdańska, Szczecina i Poznania. W Szczecinie podpisał pierwszą umowę. W 1948 roku zakład zrobił już 80 tysięcy kafli, a rok później prawie dwa razy tyle. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
-### Róże
+### Nowa kaflarnia
 
 16 grudnia 1964 roku otwarto nową kaflarnię. Ludzie siedzieli na ławkach, deskach i stołach. Za oknem prószył śnieg. Wojtkiewicz miał już 79 lat i był na emeryturze. To jemu pozwolono nacisnąć guzik i uruchomić młyn. Dostał też róże. „To kwiaty dla załogi”, powiedział. W 1947 roku zrobiono tu 40 tysięcy kafli. Nowy zakład miał robić cztery miliony, sto razy więcej. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
-### Człowiek starej daty
+### Koniec kafli
 
 Czterech milionów nie zrobiono nigdy. Najwięcej wyszło 870 tysięcy. Bielak, ten sam, który po wojnie łatał dach, był już kierownikiem. Jeszcze w czasie budowy mówił, że maszyny stoją źle. „Pan jesteś człowiek starej daty”, usłyszał. Potem trzeba było je przestawiać. Tutejsza glina też się nie nadała, było w niej za dużo marglu. Wożono inną, aż ze Śląska. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70272)
 
@@ -454,11 +464,11 @@ W 1988 roku plener odbył się po raz dziesiąty. Przyjechali też goście z 
 
 Latem 1985 roku Nowe Gronowo przyjechało do Starego na turniej. Na czele jechały najstarsze powozy, na końcu najnowsze pojazdy. Był konkurs na haft i na najlepszą potrawę. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) W tym samym roku powstał zespół Gronowianki. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
 
-### Rok 2000
+### Wieś w 2000 roku
 
-W 2000 roku mieszkało tu ponad 800 osób. Wielu nie miało pracy. Zespół ćwiczył po domach, bo we wsi nie było świetlicy. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59938) Jedna z gospodyń przyjmowała turystów. Gość z Łodzi poszedł z rodziną do siana i pomagał, jak umiał. W jej ogrodzie stał stary kamień graniczny. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592)
+W 2000 roku mieszkało tu ponad 800 osób. Wielu nie miało pracy. Zespół Gronowianki ćwiczył po domach, bo we wsi nie było świetlicy. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59938) Jedna z gospodyń przyjmowała turystów. Gość z Łodzi poszedł z rodziną do siana i pomagał, jak umiał. W jej ogrodzie stał stary kamień graniczny. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592)
 
-### Dwieście dwadzieścia trzy podpisy
+### Spór o maszt telefonii
 
 W 2001 roku w środku wsi miał stanąć maszt telefonii komórkowej. Mieszkańcy zebrali 223 podpisy przeciw. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
 
@@ -472,15 +482,13 @@ Na północ od drogi do Witkowa, przy wyschniętym rowie, który był kiedyś gr
 
 Prostszy znak wyjęto z rzeki Kamionki. To słupek z granicy sprzed 1939 roku. Z jednej strony ma literę P, z drugiej D. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
 
-### Trzy tony zboża
+### Zboże dla powodzian
 
 W sierpniu 2001 roku gazeta opisała zbiórki dla powodzian. Sołtys Edward Kutzmann przez telefoniczną linię gazety znalazł wójta gminy spod Gdańska. Sam obiecał trzy tony zboża. Zgłosili się też inni rolnicy. Sołtys liczył, że uda się zebrać co najmniej dziesięć ton. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604) Czy zboże pojechało, nie wiemy.
 
-### Dach pałacu
+### Wieś dostaje pałac
 
 Wieś długo starała się o dwór. W 2002 roku go dostała i zdobyła 58 tysięcy złotych na remont dachu. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) W kwietniu 2003 roku strażacy, rada sołecka i uczniowie zapalili wielkie ognisko. Wcześniej wygrabili liście i gruz, który po remoncie został wokół pałacu. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) W 2010 roku była w nim świetlica i biblioteka. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
-
-Pałac przydawał się też szkole. W lutym 2010 roku gazeta napisała, że uczniowie ćwiczyli na lekcjach głównie na dworze, jeśli pozwalała pogoda, albo w pałacu. Gmina zapowiadała, że jeszcze w tym samym roku zacznie się budowa sali gimnastycznej. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Mówiono o niej od wielu lat. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) Jesienią 2008 roku miała kosztować około dwóch milionów złotych. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583) Rok później był już projekt, a koszt oceniano na 3,64 miliona. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) W listopadzie 2010 roku burmistrz mówił, że ogłoszono przetarg. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662) Czy i kiedy salę zbudowano, nie ustaliliśmy.
 
 ### Wierszyk w języku migowym
 
@@ -490,17 +498,17 @@ W maju 2003 roku gazeta pisała o rewizycie w Bydgoszczy. Dzieci ze Starego 
 
 ### Stara obora dla jaskółek
 
-W lipcu 2004 roku gazeta opisała gospodarstwo Edwarda Kutzmanna, tego samego, który opowiadał o cmentarzu. Polska była w Unii Europejskiej od dwóch miesięcy. Rok wcześniej nie poszedł głosować w referendum, bo nie wierzył, że na wejściu do Unii skorzysta. Teraz zmienił zdanie. Jako jeden z pierwszych we wsi wypełnił wniosek o dopłaty. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
+W lipcu 2004 roku gazeta opisała gospodarstwo Edwarda Kutzmanna, który trzy lata wcześniej jako sołtys opowiadał o cmentarzu. Polska była w Unii Europejskiej od dwóch miesięcy. Rok wcześniej nie poszedł głosować w referendum, bo nie wierzył, że na wejściu do Unii skorzysta. Teraz zmienił zdanie. Jako jeden z pierwszych we wsi wypełnił wniosek o dopłaty. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
 
 Razem z synem planował nową, większą oborę. „Takiej bez jaskółek”, uśmiechał się. „Żeby nikt nie mógł się przyczepić”. On sam uważał, że to pożyteczne ptaki. „W starej oborze jaskółki na pewno będą”, zapewniał. Nie miał zamiaru ich wyganiać. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
 
-### Wróciły z krokodylem
+### Ochotnicza straż pożarna
 
 W kwietniu 2005 roku gazeta opisała wyjazd dziewcząt z młodzieżowej drużyny pożarniczej ze Starego Gronowa. Były na zawodach w Blatnie w Czechach, mieście partnerskim Debrzna. Startowało 25 zespołów, najwięcej czeskich. Dziewczęta zajęły czwarte miejsce. Wygrały za to dodatkową konkurencję, a w niej maskotkę czeskich strażaków, krokodyla. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
 
 W 2007 roku gazeta napisała, że ochotniczą straż założono we wsi na nowo dwa lata wcześniej. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) Strażacy byli tu jednak już w kwietniu 2003 roku. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) Skąd ta różnica, nie wiemy. W kwietniu 2005 roku gazeta pisała, że wygrywają wiele zawodów w powiecie. Prosili wtedy burmistrza o nowy wóz. Odpowiedział, że w tym roku to niemożliwe. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81777) W lipcu wygrali zawody gminy w Debrznie. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) W maju 2007 roku straż miała około pięćdziesięciu członków. W sobotę 5 maja dostała wóz bojowy, używanego stara ze straży w Debrznie. Samochód, który miała wcześniej, nadawał się głównie do wożenia wody. Nowy nabytek przywitano butelką szampana. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
-### Przepis śpiewany do „Kawiarenek”
+### Turniej sołectw w 2005 roku
 
 W sierpniu 2005 roku gazeta opisała turniej sołectw w Starym Gronowie. Sąsiedzi z [Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/) nie dojechali. Przyjechała za to drużyna z Witkowa w województwie kujawsko-pomorskim. Przeciągano linę, śpiewano przepis kucharski na melodię „Kawiarenek” i karmiono się jogurtem z zawiązanymi oczami. Gospodarze wygrali jednym punktem. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
 
@@ -518,6 +526,10 @@ Właścicielka sklepu kupiła go razem z placem, na którym stał pomnik Armii 
 
 W lipcu 2008 roku gazeta opisała ogródek, przy którym zatrzymywali się przechodnie i robili zdjęcia. Stały w nim pługi, brony, opielacz i inne stare narzędzia. Najstarsze były sprzed wojny: grabiarka, sieczkarnia i brukiewnik. „Na tym brukiewniku pracowałam jako dziecko”, wspominała gospodyni. Niektórych narzędzi rodzina używała jeszcze do 1992 roku. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
+### Szkoła czeka na salę
+
+Pałac przydawał się też szkole. W lutym 2010 roku gazeta napisała, że uczniowie ćwiczyli na lekcjach głównie na dworze, jeśli pozwalała pogoda, albo w pałacu. Gmina zapowiadała, że jeszcze w tym samym roku zacznie się budowa sali gimnastycznej. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Mówiono o niej od wielu lat. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) Jesienią 2008 roku miała kosztować około dwóch milionów złotych. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583) Rok później był już projekt, a koszt oceniano na 3,64 miliona. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) W listopadzie 2010 roku burmistrz mówił, że ogłoszono przetarg. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662) Czy i kiedy salę zbudowano, nie ustaliliśmy.
+
 ### Dziś
 
 W 2021 roku mieszkało tu 639 osób. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo) „Teraz udało się to pozbierać w jedną całość”, mówił w 2010 roku sołtys o kaflarni, dawnym PGR i starej wsi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
@@ -527,6 +539,8 @@ W 2021 roku mieszkało tu 639 osób. [1](https://pl.wikipedia.org/wiki/Stare_
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**1349** — Pierwsza wzmianka o wsi, pod nazwą „Grymowo”. [9](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873)
 
 **2 I 1358** — Engilke traci urząd i dostaje łany w Bukowie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -572,8 +586,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1846** — Początek Nowego Gronowa. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853)
 
-**20 IV 1847** — Licytacja mebli we dworze. [28](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
-
 **30 VIII 1847** — Ogłoszenie o budowie gorzelni. [29](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=679)
 
 **1848** — Koniec huty. [4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft57.11844853)
@@ -584,25 +596,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1882** — Notatka o kiju sołtysa. [32](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
 
-**10 VIII 1891** — Utke mówi nauczycielom o pracach ręcznych. [141](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2)
-
 **4–5 V 1894** — Zapowiedziana sprzedaż ziemi we dworze. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_102_246874/page/n10)
 
 **23 X 1895** — Powstaje kasa pożyczkowa. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14)
 
 **1 VII 1896** — Powstaje spółka: fabryka pieców. [36](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
 
-**9 VIII 1899** — Pociąg rozbija wóz gospodarza Krausego. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n4)
-
 **9 IV 1900** — Termin licytacji majątku Grunau. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_010_260109/page/n5)
-
-**IX 1900** — Dwaj czeladnicy okradają śpiącego stróża. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKIBKKYT5BIFKYPRPO4X3ICZLQDUALCN?issuepage=18)
-
-**X 1900** — Dom Janza płonie drugi raz. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4)
-
-**25 XI 1900** — Umiera karczmarz Schlemann. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
-
-**27 XI 1900** — Pociąg rozbija wóz gospodarza Abrahama. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
 
 **VI 1901** — Julius Busjahn królem strzelców. [136](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_131_163703/page/n4)
 
@@ -612,17 +612,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 V 1905** — Chór sadzi lipę ku czci Schillera. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549583/page/n1)
 
-**1905** — Zdjęcie białej wrony z Grunau w książce muzeum. [71](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up)
-
 **19 VIII 1906** — Przemawia poseł antysemitów Böckler. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2)
-
-**VI 1910** — Gazeta: cesarz ojcem chrzestnym siódmego syna garncarza Fladera. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2)
 
 **11 VI 1911** — Otwarcie nowej strzelnicy. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
 
 **1912** — Baron Knigge posłem. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
-
-**X 1913** — Ślub córki barona Knigge. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4)
 
 **X 1913** — Płonie fabryka pieców. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1)
 
@@ -631,6 +625,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 VIII 1920** — Sąd wpisuje fabrykę pieców Emila Conradta. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SJEMMPOVWBKPZQCIUB5XHCDIO4HSI37Y?issuepage=18)
 
 **29 VI 1922** — Gazeta drukuje list z zarzutem, że baron Knigge wystawił fałszywe papiery. Potwierdzenia nie mamy. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FACIQ7ODIN75QPDPZO6MICSTSNI44AH?issuepage=2)
+
+**1926** — Nowy dzwon z napisem „Pokój na ziemi”. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
 **22 X 1931** — Upadłość barona Kniggego i Wilhelma Kniggego młodszego. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AOJWDWXS4GTAELOSRX3NBKGUHJSQY4OJ?issuepage=12)
 
@@ -658,25 +654,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 2001** — 223 podpisy przeciw masztowi. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
 
-**VIII 2001** — Sołtys obiecuje powodzianom trzy tony zboża. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604)
-
 **2002** — Wieś dostaje dwór. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405)
-
-**IX 2002** — Dzieci niesłyszące z Bydgoszczy odwiedzają szkołę. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
-
-**IV 2003** — Strażacy i uczniowie sprzątają wokół pałacu. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545)
-
-**VII 2004** — Rolnik zapowiada, że jaskółki zostaną w starej oborze. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
-
-**IV 2005** — Gazeta pisze o czwartym miejscu dziewcząt na zawodach strażackich w Czechach. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
-
-**VIII 2005** — Gazeta o turnieju sołectw i zawodach siłaczy. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
 
 **5 V 2007** — Straż dostaje wóz bojowy. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 **VI 2008** — Znika pomnik. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
-
-**VII 2008** — Gazeta pisze o starych narzędziach w ogródku. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
 **XI 2009** — Proboszcz mówi gazecie, że wieża kościoła jest po remoncie. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
