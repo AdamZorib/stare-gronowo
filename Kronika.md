@@ -442,9 +442,9 @@ Prostszy znak wyjęto z rzeki Kamionki. To słupek z granicy sprzed 1939 roku
 
 ### Dach pałacu
 
-Wieś długo starała się o dwór. W 2002 roku go dostała i zdobyła 58 tysięcy złotych na remont dachu. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) W 2010 roku była w nim świetlica i biblioteka. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
+Wieś długo starała się o dwór. W 2002 roku go dostała i zdobyła 58 tysięcy złotych na remont dachu. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) W kwietniu 2003 roku strażacy, rada sołecka i uczniowie zapalili wielkie ognisko. Wcześniej wygrabili liście i gruz, który po remoncie został wokół pałacu. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) W 2010 roku była w nim świetlica i biblioteka. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
 
-Pałac przydawał się też szkole. W lutym 2010 roku gazeta napisała, że uczniowie ćwiczyli na lekcjach głównie na dworze, jeśli pozwalała pogoda, albo w pałacu. Gmina zapowiadała, że jeszcze w tym samym roku zacznie się budowa sali gimnastycznej. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) W listopadzie 2010 roku burmistrz mówił, że ogłoszono przetarg. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662) Czy i kiedy salę zbudowano, nie ustaliliśmy.
+Pałac przydawał się też szkole. W lutym 2010 roku gazeta napisała, że uczniowie ćwiczyli na lekcjach głównie na dworze, jeśli pozwalała pogoda, albo w pałacu. Gmina zapowiadała, że jeszcze w tym samym roku zacznie się budowa sali gimnastycznej. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Mówiono o niej od wielu lat. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) Jesienią 2008 roku miała kosztować około dwóch milionów złotych. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583) Rok później był już projekt, a koszt oceniano na 3,64 miliona. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) W listopadzie 2010 roku burmistrz mówił, że ogłoszono przetarg. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662) Czy i kiedy salę zbudowano, nie ustaliliśmy.
 
 ### Wierszyk w języku migowym
 
@@ -456,7 +456,13 @@ W maju 2003 roku gazeta pisała o rewizycie w Bydgoszczy. Dzieci ze Starego 
 
 W kwietniu 2005 roku gazeta opisała wyjazd dziewcząt z młodzieżowej drużyny pożarniczej ze Starego Gronowa. Były na zawodach w Blatnie w Czechach, mieście partnerskim Debrzna. Startowało 25 zespołów, najwięcej czeskich. Dziewczęta zajęły czwarte miejsce. Wygrały za to dodatkową konkurencję, a w niej maskotkę czeskich strażaków, krokodyla. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
 
-Około 2005 roku we wsi założono też na nowo ochotniczą straż. W maju 2007 roku miała około pięćdziesięciu członków. W sobotę 5 maja dostała wóz bojowy, używanego stara ze straży w Debrznie. Samochód, który miała wcześniej, nadawał się głównie do wożenia wody. Nowy nabytek przywitano butelką szampana. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+W 2007 roku gazeta napisała, że ochotniczą straż założono we wsi na nowo dwa lata wcześniej. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) Strażacy byli tu jednak już w kwietniu 2003 roku. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) Skąd ta różnica, nie wiemy. W kwietniu 2005 roku gazeta pisała, że wygrywają wiele zawodów w powiecie. Prosili wtedy burmistrza o nowy wóz. Odpowiedział, że w tym roku to niemożliwe. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81777) W lipcu wygrali zawody gminy w Debrznie. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) W maju 2007 roku straż miała około pięćdziesięciu członków. W sobotę 5 maja dostała wóz bojowy, używanego stara ze straży w Debrznie. Samochód, który miała wcześniej, nadawał się głównie do wożenia wody. Nowy nabytek przywitano butelką szampana. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+
+### Przepis śpiewany do „Kawiarenek”
+
+W sierpniu 2005 roku gazeta opisała turniej sołectw w Starym Gronowie. Sąsiedzi z [Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/) nie dojechali. Przyjechała za to drużyna z Witkowa w województwie kujawsko-pomorskim. Przeciągano linę, śpiewano przepis kucharski na melodię „Kawiarenek” i karmiono się jogurtem z zawiązanymi oczami. Gospodarze wygrali jednym punktem. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
+
+Przy okazji czterech siłaczy nosiło walizki po sześćdziesiąt kilogramów i przewracało ogromną oponę od ciągnika. Trzeba było zrobić to sześć razy i nie każdy dał radę. Jeden ze strażaków, już poza konkursem, przewrócił ją siedem razy. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
 
 ### Składka na wieżę
 
@@ -600,7 +606,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2002** — Dzieci niesłyszące z Bydgoszczy odwiedzają szkołę. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
 
+**IV 2003** — Strażacy i uczniowie sprzątają wokół pałacu. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545)
+
 **IV 2005** — Gazeta pisze o czwartym miejscu dziewcząt na zawodach strażackich w Czechach. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
+
+**VIII 2005** — Gazeta o turnieju sołectw i zawodach siłaczy. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
 
 **5 V 2007** — Straż dostaje wóz bojowy. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
@@ -1179,6 +1189,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Gmina Debrzno: „Dożynki Gminne w Starym Gronowie”, 4 IX 2025](https://debrzno.pl/dozynki-gminne-w-starym-gronowie/) · PL  
    Dożynki gminy 30 sierpnia 2025 roku. — Sprawdzono ze źródłem · XII 2026
+
+130. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 IV 2003, nr 15 (232)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) · PL  
+   S. 10: sprzątanie wokół pałacu w Starym Gronowie. — Tekst rozpoznany maszynowo · XII 2026
+
+131. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 IV 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81777) · PL  
+   S. 13: walne zebranie straży ochotniczej w Starym Gronowie, prośba o nowy wóz. — Tekst rozpoznany maszynowo · XII 2026
+
+132. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) · PL  
+   S. 9: gminne zawody straży ochotniczych w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) · PL  
+   S. 6: turniej sołectw i zawody siłaczy w Starym Gronowie. — Tekst rozpoznany maszynowo · XII 2026
+
+134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583) · PL  
+   S. 6: plan budowy sali gimnastycznej za około 2 miliony złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) · PL  
+   S. 7: projekt sali gimnastycznej, jej wymiary i koszt. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
