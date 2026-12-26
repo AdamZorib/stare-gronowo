@@ -444,6 +444,24 @@ Prostszy znak wyjęto z rzeki Kamionki. To słupek z granicy sprzed 1939 roku
 
 Wieś długo starała się o dwór. W 2002 roku go dostała i zdobyła 58 tysięcy złotych na remont dachu. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) W 2010 roku była w nim świetlica i biblioteka. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
 
+Pałac przydawał się też szkole. W lutym 2010 roku gazeta napisała, że uczniowie ćwiczyli na lekcjach głównie na dworze, jeśli pozwalała pogoda, albo w pałacu. Gmina zapowiadała, że jeszcze w tym samym roku zacznie się budowa sali gimnastycznej. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) W listopadzie 2010 roku burmistrz mówił, że ogłoszono przetarg. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662) Czy i kiedy salę zbudowano, nie ustaliliśmy.
+
+### Wierszyk w języku migowym
+
+We wrześniu 2002 roku szkołę w Starym Gronowie odwiedziło dwanaścioro dzieci z ośrodka dla niesłyszących i słabo słyszących w Bydgoszczy. Były tu dwie godziny. Czwarta klasa szykowała się do tego spotkania już rok wcześniej. Uczniowie umieli przedstawić się w języku migowym, a teraz razem z gośćmi uczyli się wierszyka. Goście przywieźli w prezencie elementarz „Pięć paluszków u ręki”. Dyrektor przyznał, że na początku obawiał się tego spotkania. „Jak się później okazało, zupełnie niepotrzebnie”. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
+
+W maju 2003 roku gazeta pisała o rewizycie w Bydgoszczy. Dzieci ze Starego Gronowa zobaczyły tam pantomimę „Aniołek w klatce”. Zagrali ją uczniowie ośrodka. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+
+### Wróciły z krokodylem
+
+W kwietniu 2005 roku gazeta opisała wyjazd dziewcząt z młodzieżowej drużyny pożarniczej ze Starego Gronowa. Były na zawodach w Blatnie w Czechach, mieście partnerskim Debrzna. Startowało 25 zespołów, najwięcej czeskich. Dziewczęta zajęły czwarte miejsce. Wygrały za to dodatkową konkurencję, a w niej maskotkę czeskich strażaków, krokodyla. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
+
+Około 2005 roku we wsi założono też na nowo ochotniczą straż. W maju 2007 roku miała około pięćdziesięciu członków. W sobotę 5 maja dostała wóz bojowy, używanego stara ze straży w Debrznie. Samochód, który miała wcześniej, nadawał się głównie do wożenia wody. Nowy nabytek przywitano butelką szampana. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+
+### Składka na wieżę
+
+We wrześniu 2005 roku około dwustu rodzin ze Starego i [Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/) zgodziło się co miesiąc wpłacać pieniądze na remont kościoła. Dość regularnie płaciło 170 rodzin. Zbierano średnio dwa tysiące złotych miesięcznie. W czerwcu 2006 roku było ponad 16 tysięcy. To starczało na początek remontu wieży, zaplanowany na wrzesień. Brakowało jeszcze około 20 tysięcy. Proboszcz mówił, że parafia nie ma tylu pieniędzy, ale może pożyczać tysiąc złotych miesięcznie. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586) W listopadzie 2009 roku proboszcz z Debrzna powiedział gazecie, że wieżę w Starym Gronowie wyremontowano. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
+
 ### Pomnik przed sklepem
 
 Właścicielka sklepu kupiła go razem z placem, na którym stał pomnik Armii Czerwonej. „Uszkodziłam trzy kosiarki”, skarżyła się. Sołtys odpowiadał: działka jest jej, „pomnik nasz”. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259) W październiku 2007 roku zwołano zebranie wsi. Starsi mówili, że żołnierze nie tylko przepędzili Niemców. Okradali też domy i gwałcili kobiety. Większość była za rozbiórką. Pomnik zniknął w czerwcu 2008 roku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
@@ -451,6 +469,8 @@ Właścicielka sklepu kupiła go razem z placem, na którym stał pomnik Armii 
 ### Dziś
 
 W 2021 roku mieszkało tu 639 osób. [1](https://pl.wikipedia.org/wiki/Stare_Gronowo) „Teraz udało się to pozbierać w jedną całość”, mówił w 2010 roku sołtys o kaflarni, dawnym PGR i starej wsi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
+
+30 sierpnia 2025 roku w Starym Gronowie były dożynki gminy Debrzno. Po mszy korowód przeszedł do parku przy pałacu. [129](https://debrzno.pl/dozynki-gminne-w-starym-gronowie/)
 
 ## Kalendarium
 
@@ -578,7 +598,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2002** — Wieś dostaje dwór. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405)
 
+**IX 2002** — Dzieci niesłyszące z Bydgoszczy odwiedzają szkołę. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
+
+**IV 2005** — Gazeta pisze o czwartym miejscu dziewcząt na zawodach strażackich w Czechach. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
+
+**5 V 2007** — Straż dostaje wóz bojowy. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+
 **VI 2008** — Znika pomnik. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
+
+**XI 2009** — Proboszcz mówi gazecie, że wieża kościoła jest po remoncie. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
+
+**30 VIII 2025** — Dożynki gminy Debrzno. [129](https://debrzno.pl/dozynki-gminne-w-starym-gronowie/)
 
 ## Liczby, nazwy, osoby
 
@@ -1122,6 +1152,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Hohenstein-Ernstthaler Tageblatt, 17 VIII 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSS7OS2GDEQSMWM45QJIKK3QTXIVSSBI?issuepage=2) · DE  
    S. 2, wiadomość ze Złotowa z 16 VIII o wieży za granicą. O celu wieży gazeta tylko zgaduje. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 IX 2002, nr 39/204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419) · PL  
+   S. 3: dzieci z ośrodka dla niesłyszących w Bydgoszczy z wizytą w szkole. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556) · PL  
+   S. 11: rewizyta w Bydgoszczy i pantomima „Aniołek w klatce”. — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 IV 2005, nr 15 (339)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778) · PL  
+   S. 10: „Wróciły z krokodylem”, zawody młodych strażaków w Blatnie. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) · PL  
+   S. 3: straż w Starym Gronowie dostaje wóz bojowy. — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 VI 2006, nr 23](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586) · PL  
+   S. 3: składki na remont kościoła. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
+   S. 4: proboszcz z Debrzna o remontach kościołów w parafii. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) · PL  
+   S. 5: „Wyrośnie nowa sala”, plan budowy sali gimnastycznej. — Tekst rozpoznany maszynowo · XII 2026
+
+128. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 XI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662) · PL  
+   S. 9: burmistrz Debrzna o planach, między innymi o przetargu na salę gimnastyczną w Starym Gronowie. — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Gmina Debrzno: „Dożynki Gminne w Starym Gronowie”, 4 IX 2025](https://debrzno.pl/dozynki-gminne-w-starym-gronowie/) · PL  
+   Dożynki gminy 30 sierpnia 2025 roku. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
