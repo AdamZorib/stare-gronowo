@@ -250,7 +250,7 @@ Po pierwszej wojnie granica z Polską stanęła niecałe dwa kilometry za wsią
 
 Za słupami granicznymi mapa jest pusta. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-Przepustkę dostawał ten, kto miał za granicą ziemię albo chodził do kościoła ewangelickiego w Grunau. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416) W 1926 roku zawisł w nim nowy dzwon z napisem „Pokój na ziemi”. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) W 1927 roku do szkoły chodziło 121 dzieci. Uczyło je trzech nauczycieli. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+Przepustkę dostawał ten, kto miał za granicą ziemię albo chodził do kościoła ewangelickiego w Grunau. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416) W 1926 roku zawisł w nim nowy dzwon z napisem „Pokój na ziemi”. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) W 1927 roku do szkoły chodziło 121 dzieci. Uczyło je trzech nauczycieli. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up) Kierownik szkoły Genke stał w 1925 roku na czele koła pszczelarzy. [83](https://archive.org/details/mab-15/page/n72)
 
 ### 1 września 1939
 
@@ -856,6 +856,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [„Der Gesellige”, Grudziądz, nr 188, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n4) · DE  
    Wiadomość z Człuchowa z 10 sierpnia: pociąg najechał na wóz Krausego — Odczyt ze skanu · XII 2026
+
+83. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
+   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich Genke ze Starego Gronowa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
