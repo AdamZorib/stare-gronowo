@@ -60,7 +60,7 @@ Kościół był najpewniej w rękach luteranów. Katoliccy biskupi chcieli go o
 
 ### Próba wody
 
-Catharina Bätke mieszkała w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Pastor zapisał, że była miła, bystra i gospodarna. Bydło dobrze się jej chowało. Sąsiedzi zaczęli mówić o czarach. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
+Catharina Bätke mieszkała w Myśligoszczy. Pastor zapisał, że była miła, bystra i gospodarna. Bydło dobrze się jej chowało. Sąsiedzi zaczęli mówić o czarach. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
 W okolicy podejrzanych wrzucano do wody. Kto nie tonął, uchodził za czarownika. Catharina sama namówiła męża, żeby zawiózł ją na taką próbę do Grunau. Unosiła się na wodzie, tak jak inne. [12](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=2)
 
@@ -259,6 +259,16 @@ Wiadomość z 3 czerwca 1901 roku: strzał dla cesarza, król i dwaj rycerze.
 ### Mniej niż połowa ceny
 
 Fabryka pieców zbankrutowała i poszła na przymusową licytację. Gazeta napisała o tym na początku czerwca 1902 roku. Kupili ją razem kupcy Stakebrand i Klotz z Chojnic oraz firma synów Elkusa ze Złotowa. Zapłacili 52 tysiące marek. Wcześniej ktoś dał za nią 120 tysięcy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528934/page/n1) Sześć lat wcześniej ta sama fabryka pokazywała w Grudziądzu zielony piec. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_171_257734/page/n4)
+
+### Stulecie kościoła
+
+Pod koniec września 1902 roku ewangelicy świętowali stulecie swojego kościoła. [138](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_222_164159/page/n4) Zbudował go generał von Pelet. Z Gdańska przyjechali Meyer i Doeblin, którzy kierowali Kościołem ewangelickim w prowincji. Patronem, czyli opiekunem kościoła, był Hilgendorff, właściciel majątku w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Dostał Order Orła Czerwonego czwartej klasy. Odznaczenia dostali też dwaj ludzie ze wsi: August Henke z rady parafii i gospodarz Gustav Abraham. [137](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_230_164171/page/n1)
+
+![Ordery na stulecie](assets/u_stulecie1902.webp)
+
+Gazeta wymienia gości z Gdańska i trzech odznaczonych: Hilgendorffa, Henkego i Abrahama. [137](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_230_164171/page/n1)
+
+Według zapowiedzi podczas święta miano położyć kamień węgielny pod wieżę kościoła. Miały śpiewać chór kościelny i chór nauczycieli. [138](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_222_164159/page/n4) Czy kamień położono, druga wiadomość nie mówi.
 
 ### Gospoda Pod Lipą Schillera
 
@@ -565,6 +575,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1901** — Julius Busjahn królem strzelców. [136](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_131_163703/page/n4)
 
 **VI 1902** — Gazeta pisze o sprzedaży zbankrutowanej fabryki pieców. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528934/page/n1)
+
+**IX 1902** — Stulecie kościoła. Odznaczenia dla Henkego i Abrahama. [137](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_230_164171/page/n1)
 
 **9 V 1905** — Chór sadzi lipę ku czci Schillera. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549583/page/n1)
 
@@ -1220,6 +1232,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 136. [„Die Presse”, Toruń, nr 131, 7 VI 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_131_163703/page/n4) · DE  
    Wiadomość z powiatu złotowskiego z 3 czerwca: strzelanie królewskie bractwa z Grunau — Odczyt ze skanu · XII 2026
+
+137. [„Die Presse”, Toruń, nr 230, 1 X 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_230_164171/page/n1) · DE  
+   Wiadomość ze Złotowa z 28 września: goście z Gdańska i odznaczenia na stulecie parafii — Odczyt ze skanu · XII 2026
+
+138. [„Die Presse”, Toruń, nr 222, 21 IX 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_222_164159/page/n4) · DE  
+   Zapowiedź z 18 września: stulecie kościoła i kamień węgielny pod wieżę 29 września — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
