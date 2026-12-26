@@ -472,6 +472,10 @@ Na północ od drogi do Witkowa, przy wyschniętym rowie, który był kiedyś gr
 
 Prostszy znak wyjęto z rzeki Kamionki. To słupek z granicy sprzed 1939 roku. Z jednej strony ma literę P, z drugiej D. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
 
+### Trzy tony zboża
+
+W sierpniu 2001 roku gazeta opisała zbiórki dla powodzian. Sołtys Edward Kutzmann przez telefoniczną linię gazety znalazł wójta gminy spod Gdańska. Sam obiecał trzy tony zboża. Zgłosili się też inni rolnicy. Sołtys liczył, że uda się zebrać co najmniej dziesięć ton. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604) Czy zboże pojechało, nie wiemy.
+
 ### Dach pałacu
 
 Wieś długo starała się o dwór. W 2002 roku go dostała i zdobyła 58 tysięcy złotych na remont dachu. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405) W kwietniu 2003 roku strażacy, rada sołecka i uczniowie zapalili wielkie ognisko. Wcześniej wygrabili liście i gruz, który po remoncie został wokół pałacu. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) W 2010 roku była w nim świetlica i biblioteka. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
@@ -483,6 +487,12 @@ Pałac przydawał się też szkole. W lutym 2010 roku gazeta napisała, że uc
 We wrześniu 2002 roku szkołę w Starym Gronowie odwiedziło dwanaścioro dzieci z ośrodka dla niesłyszących i słabo słyszących w Bydgoszczy. Były tu dwie godziny. Czwarta klasa szykowała się do tego spotkania już rok wcześniej. Uczniowie umieli przedstawić się w języku migowym, a teraz razem z gośćmi uczyli się wierszyka. Goście przywieźli w prezencie elementarz „Pięć paluszków u ręki”. Dyrektor przyznał, że na początku obawiał się tego spotkania. „Jak się później okazało, zupełnie niepotrzebnie”. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
 
 W maju 2003 roku gazeta pisała o rewizycie w Bydgoszczy. Dzieci ze Starego Gronowa zobaczyły tam pantomimę „Aniołek w klatce”. Zagrali ją uczniowie ośrodka. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+
+### Stara obora dla jaskółek
+
+W lipcu 2004 roku gazeta opisała gospodarstwo Edwarda Kutzmanna, tego samego, który opowiadał o cmentarzu. Polska była w Unii Europejskiej od dwóch miesięcy. Rok wcześniej nie poszedł głosować w referendum, bo nie wierzył, że na wejściu do Unii skorzysta. Teraz zmienił zdanie. Jako jeden z pierwszych we wsi wypełnił wniosek o dopłaty. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
+
+Razem z synem planował nową, większą oborę. „Takiej bez jaskółek”, uśmiechał się. „Żeby nikt nie mógł się przyczepić”. On sam uważał, że to pożyteczne ptaki. „W starej oborze jaskółki na pewno będą”, zapewniał. Nie miał zamiaru ich wyganiać. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
 
 ### Wróciły z krokodylem
 
@@ -503,6 +513,10 @@ We wrześniu 2005 roku około dwustu rodzin ze Starego i [Nowego Gronowa](https
 ### Pomnik przed sklepem
 
 Właścicielka sklepu kupiła go razem z placem, na którym stał pomnik Armii Czerwonej. „Uszkodziłam trzy kosiarki”, skarżyła się. Sołtys odpowiadał: działka jest jej, „pomnik nasz”. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259) W październiku 2007 roku zwołano zebranie wsi. Starsi mówili, że żołnierze nie tylko przepędzili Niemców. Okradali też domy i gwałcili kobiety. Większość była za rozbiórką. Pomnik zniknął w czerwcu 2008 roku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
+
+### Brukiewnik w ogródku
+
+W lipcu 2008 roku gazeta opisała ogródek, przy którym zatrzymywali się przechodnie i robili zdjęcia. Stały w nim pługi, brony, opielacz i inne stare narzędzia. Najstarsze były sprzed wojny: grabiarka, sieczkarnia i brukiewnik. „Na tym brukiewniku pracowałam jako dziecko”, wspominała gospodyni. Niektórych narzędzi rodzina używała jeszcze do 1992 roku. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
 ### Dziś
 
@@ -644,11 +658,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 2001** — 223 podpisy przeciw masztowi. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
 
+**VIII 2001** — Sołtys obiecuje powodzianom trzy tony zboża. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604)
+
 **2002** — Wieś dostaje dwór. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405)
 
 **IX 2002** — Dzieci niesłyszące z Bydgoszczy odwiedzają szkołę. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
 
 **IV 2003** — Strażacy i uczniowie sprzątają wokół pałacu. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545)
+
+**VII 2004** — Rolnik zapowiada, że jaskółki zostaną w starej oborze. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
 
 **IV 2005** — Gazeta pisze o czwartym miejscu dziewcząt na zawodach strażackich w Czechach. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
 
@@ -657,6 +675,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 V 2007** — Straż dostaje wóz bojowy. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 **VI 2008** — Znika pomnik. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
+
+**VII 2008** — Gazeta pisze o starych narzędziach w ogródku. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
 **XI 2009** — Proboszcz mówi gazecie, że wieża kościoła jest po remoncie. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
@@ -1273,6 +1293,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 143. [Staatsbürger-Zeitung, gazeta antysemitów, 23 VIII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2) · DE  
    S. 2: poseł Böckler w Nowym i Starym Gronowie. Gazeta chwali własnego człowieka. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 VII 2004, nr 28 (302)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239) · PL  
+   S. 5: reportaż o rolnikach z gminy Debrzno po wejściu do Unii Europejskiej. — Tekst rozpoznany maszynowo · XII 2026
+
+145. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535) · PL  
+   S. 10: „Unikatowe narzędzia w ogródku”. — Tekst rozpoznany maszynowo · XII 2026
+
+146. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604) · PL  
+   S. 3: „SOS dla powodzian”, zbiórki w powiecie. Sołtys Starego Gronowa obiecuje zboże. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
