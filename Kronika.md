@@ -1150,7 +1150,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 18, rejestr handlowy sądu w Złotowie, 25 VIII: firma Emila Conradta. — Odczyt ze skanu · XII 2026
 
 113. [Dortmunder Zeitung, 8 IV 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X4ZXPPZLVIPAVIDMLSRLJQ2OU6AZ663L?issuepage=7) · DE  
-   S. 7: reklamy na stemplach pocztowych, wśród nich Grunau. — Tekst rozpoznany maszynowo · XII 2026
+   S. 7: reklamy na stemplach pocztowych, wśród nich Grunau. — Odczyt ze skanu · XII 2026
 
 114. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 V 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6N4XP6CWH4GQQKEO7WI5ITILQJFELW7V?issuepage=16) · DE  
    S. 16, rejestr handlowy: spółka „Grunau Keramik”, umowa z 21 III 1929. — Odczyt ze skanu · XII 2026
