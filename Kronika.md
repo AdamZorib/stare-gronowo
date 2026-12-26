@@ -96,6 +96,14 @@ Książka o pruskich generałach. W środku strony: „może jedyny generał a
 
 W 1802 roku wieś dostała murowany kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Generał zapłacił i sam narysował plan. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193) Kosztowało go to dziesięć tysięcy talarów. [59](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr193) Kościół stoi do dziś. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82646)
 
+Rok przed śmiercią, wiosną 1822 roku, generał dał dwadzieścia tysięcy wypalonych cegieł ludziom, którym [spłonęły domy w Debrznie](https://adamzorib.github.io/debrzno/#pozar1822). [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YAFI4UMHLGICBCGGH26SAWMOV3QJRE5E?issuepage=9)
+
+### Niedziele ze szczepieniem
+
+Zimą 1804 roku generał zaprosił do szkoły wszystkich rodziców z dziećmi. Król chciał, żeby szczepiono przeciw ospie. Generał sam to wytłumaczył. Rodziców przekonywał, z dziećmi rozmawiał jak najmilej i prawie każdemu dał drobny prezent. Potem Zoch, miejski chirurg z Debrzna, od razu zaszczepił dzieci. Generał zapłacił. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7EAXN6ZE2CUWIP2WWEMGA4RERM4OU7QO?issuepage=7)
+
+Wszystko się udało, więc generał zaprosił okolicę. Od 29 stycznia, w każdą niedzielę od ósmej rano do czwartej po południu, Zoch miał szczepić w Grunau każde dziecko, za darmo. O rozgłoszenie tego generał poprosił władze Debrzna, Sępólna, Kamienia i Człuchowa. Pochwaliła go za to gazeta w Gocie, w środku Niemiec. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7EAXN6ZE2CUWIP2WWEMGA4RERM4OU7QO?issuepage=8) Ile dzieci przyjechało, nie wiemy.
+
 ### Szkoła z 1809 roku
 
 Izba miała sześć okien. Na ścianach wisiało ponad sześćdziesiąt mądrych zdań, wypisanych dużymi literami. Dziewczęta nosiły czerwone wstążki. Generał przychodził i sam odpytywał dzieci. Dwudziestu ośmiorgu, które lepiej czytały, dał po książeczce o tym, co robić w biedzie i przy pożarze. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
@@ -222,6 +230,12 @@ Termin wyznaczono na 9 kwietnia 1900 roku, na dziesiątą rano, w sądzie. [91
 
 Po polsku: w Gronowie, we dworze. Sąd zmienia miejsce licytacji. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_010_260109/page/n5)
 
+### Okradziony stróż
+
+We wrześniu 1900 roku do wsi przyszli w nocy dwaj wędrowni czeladnicy, garncarz i stolarz. Przed jedną z werand spał nocny stróż. Spał tak mocno, że przeszukali mu kieszenie. Znaleźli pięć marek i trzydzieści fenigów. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKIBKKYT5BIFKYPRPO4X3ICZLQDUALCN?issuepage=18)
+
+W lutym 1901 roku sąd w Chojnicach skazał jednego na miesiąc, a drugiego na rok więzienia. Obaj byli już wcześniej karani za kradzieże. Stróż też coś usłyszał. Dla dobra swojego i mieszkańców ma nie nosić na służbę „trunku na sen”. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKIBKKYT5BIFKYPRPO4X3ICZLQDUALCN?issuepage=18) Czy naprawdę coś wypił, gazeta tylko się domyślała.
+
 ### Dwa pożary Janza
 
 Gospodarz Janz mieszkał poza wsią, wśród pól. Dom raz już mu spłonął i został odbudowany. Gazeta pisze tu o wiośnie 1900 roku, ale nie wiadomo, czy wtedy się palił, czy go odbudowano. W październiku spłonął drugi raz, cały. Nie był jeszcze ubezpieczony. Spaliło się też 300 marek, meble, bielizna i ubrania. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4)
@@ -276,6 +290,16 @@ Wiadomość o zaręczynach z sierpnia 1913 roku. Grunau to Stare Gronowo. [87
 
 W czasie pierwszej wojny światowej Knigge zarządzał powiatem w Lipawie, w swojej rodzinnej Kurlandii. Zmarł w 1932 roku w Pile. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) W 1929 roku na liście towarzystwa miłośników drzew był baron Knigge z Grunau, najpewniej on. [73](https://archive.org/details/DDG_MV_1929/page/n71/mode/1up)
 
+### Siódmy syn garncarza
+
+W czerwcu 1910 roku gazeta podała, że cesarz Wilhelm II został ojcem chrzestnym siódmego syna garncarza Louisa Fladera z Grunau. Cesarz pozwolił wpisać swoje imię do księgi parafialnej i podarował chłopcu książeczkę oszczędnościową, a na niej pięćdziesiąt marek. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2) Jak chłopiec miał na imię, gazeta nie podała. Może jego ojciec robił piece w miejscowej fabryce, ale tego też nie wiemy.
+
+![Cesarz ojcem chrzestnym](assets/u_flader1910.webp)
+
+Wiadomość o siódmym synu garncarza Fladera z Grunau w gazecie z 14 czerwca 1910 roku. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2)
+
+Rok wcześniej dwór sprzedawał przez gazetę świeże szparagi, od trzydziestu do trzydziestu pięciu fenigów za funt. Skrzynki miały jechać na stację w [Bukowie](https://adamzorib.github.io/bukowo/#kartofle1906). [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14)
+
 ### Zostały mury
 
 W październiku 1913 roku fabryka pieców spłonęła. Ogień pojawił się w nocy na górnym piętrze. Z budynku zostały tylko zewnętrzne mury. Spaliła się też maszynownia obok. Fabryka miała pracować dalej, ale tylko częściowo. Część robotników miała na jakiś czas stracić pracę. Fabryka należała wtedy do kupca Hillebranda ze Złotowa. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1)
@@ -284,7 +308,7 @@ W październiku 1913 roku fabryka pieców spłonęła. Ogień pojawił się w�
 
 Po polsku: spłonęła fabryka pieców w Gronowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1)
 
-Na mapie z 1936 roku fabryka jest zaznaczona. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) Kto i kiedy ją odbudował, nie wiemy. W 1947 roku były tu rudery i walące się szopy. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+W 1920 roku fabrykę pieców miał już Emil Conradt. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SJEMMPOVWBKPZQCIUB5XHCDIO4HSI37Y?issuepage=18) Kiedy dokładnie ją odbudowano, nie wiemy. Na mapie z 1936 roku jest zaznaczona. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) W 1947 roku były tu rudery i walące się szopy. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
 ### Listy strat
 
@@ -309,6 +333,32 @@ Po pierwszej wojnie granica z Polską stanęła niecałe dwa kilometry za wsią
 Za słupami granicznymi mapa jest pusta. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 Przepustkę dostawał ten, kto miał za granicą ziemię albo chodził do kościoła ewangelickiego w Grunau. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416) W 1926 roku zawisł w nim nowy dzwon z napisem „Pokój na ziemi”. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) W 1927 roku do szkoły chodziło 121 dzieci. Uczyło je trzech nauczycieli. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up) Kierownik szkoły Genke stał w 1925 roku na czele koła pszczelarzy. [83](https://archive.org/details/mab-15/page/n72)
+
+W sierpniu 1928 roku niemiecka gazeta napisała, że cztery kilometry od wsi, po polskiej stronie, budują wieżę. Ludzie zza granicy mówili, że będzie miała osiemdziesiąt metrów. Gazeta uznała, że służy wojsku, bo z tego miejsca widać dwa niemieckie powiaty. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSS7OS2GDEQSMWM45QJIKK3QTXIVSSBI?issuepage=2) To tylko domysł. Do czego była wieża i czy ją skończono, nie wiemy.
+
+### Kafle Emila Conradta
+
+W sierpniu 1920 roku sąd w Złotowie wpisał do rejestru nową firmę w Grunau. Emil Conradt miał fabrykę pieców i handlował drewnem i materiałami budowlanymi. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SJEMMPOVWBKPZQCIUB5XHCDIO4HSI37Y?issuepage=18) Siedem lat wcześniej z fabryki zostały po pożarze same mury. Czy Conradt odbudował ją sam, czy kupił już gotową, nie wiemy.
+
+W 1927 roku listy z Grunau miały na stemplu pocztowym reklamę: „Sprawdzone piece kaflowe każdego rodzaju”. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X4ZXPPZLVIPAVIDMLSRLJQ2OU6AZ663L?issuepage=7) Dwa lata później żona Conradta, Agnes, założyła z Kurtem i Hansem Conradtami spółkę „Grunau Keramik”. Kurt i Hans to najpewniej ich synowie. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6N4XP6CWH4GQQKEO7WI5ITILQJFELW7V?issuepage=16) 2 grudnia 1932 roku spółka zbankrutowała. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJIMKD6YOQZFJOBOXQQZ6X4OHQL5MWQC?issuepage=15)
+
+Firma „Fabryka pieców Grunau” istniała dalej. Wiosną 1939 roku jej właścicielem był kupiec Karl Possekel z Królewca, a we wrześniu 1940 roku znowu Emil Conradt. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFE6UGPB4YTZWKTUWMSDMV2VGJ2JOC5K?issuepage=24) [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I7EZADCJSS4KNDFXLCP6AIWDROWB4GGT?issuepage=10) Siedem lat później polski kierownik zastał tu rudery. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+
+### Kto to był Radabus?
+
+Pod koniec czerwca 1922 roku, kilka dni po zabójstwie ministra Rathenaua w Berlinie, lewicowe gazety wydrukowały list otwarty Felixa Clausa. Claus pisał, że ludzie z prawicy dawali mu pieniądze i pomagali się ukrywać. Wymienił ich z nazwiska. Jednym był baron Knigge z Grunau. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FACIQ7ODIN75QPDPZO6MICSTSNI44AH?issuepage=2)
+
+Było to w 1921 roku. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VEXYTKTOE7BYUMAFIHBOM5JCQ5MW7ARY?issuepage=2) Baron miał go trzymać u siebie trzy tygodnie. Był naczelnikiem okręgu, więc miał pieczęcie i druki. Według Clausa wystawił mu dowód ze zdjęciem, świadectwo pracy i świadectwo z policji, wszystko fałszywe. Urzędnik barona miał przy tym powiedzieć: „Tu niejeden poszukiwany może się ukryć. Tu jest wszystko”. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FACIQ7ODIN75QPDPZO6MICSTSNI44AH?issuepage=2)
+
+Nacjonaliści z Piły odpowiedzieli w prawicowej gazecie. Według nich Claus był we dworze osiem do dziesięciu dni i podał się za Radabusa. Wyglądał na zupełnie wyczerpanego. Baron miał nie wiedzieć, że ten człowiek nazywa się inaczej, i pomógł mu z litości. Dwa razy wsparł go też pieniędzmi. Przy wyjeździe dał mu kartę z wklejonymi znaczkami, najpewniej ubezpieczenia, i wymeldowanie na nazwisko, które tamten sam podał. 28 czerwca byli u barona dwaj tajni policjanci z Berlina. Według nacjonalistów odjechali zadowoleni. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VEXYTKTOE7BYUMAFIHBOM5JCQ5MW7ARY?issuepage=2)
+
+Obie strony walczyły ze sobą o władzę i obie miały powód, żeby przesadzać. Kto mówił prawdę, nie wiemy. O żadnym procesie nic nie znaleźliśmy.
+
+### Baron bankrutuje
+
+W czwartek 22 października 1931 roku o szesnastej sąd w Złotowie ogłosił upadłość barona Kniggego, dawnego posła. O tej samej godzinie ogłosił drugą, Wilhelma Kniggego młodszego, najpewniej syna. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AOJWDWXS4GTAELOSRX3NBKGUHJSQY4OJ?issuepage=12) 4 marca 1932 roku wierzyciele zgodzili się na ugodę i w kwietniu obie sprawy zamknięto. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QXXCK7CAXTHP7ESY4BTXWKC6ZCP5YQ7K?issuepage=20) Ile dostali, nie wiemy.
+
+W lipcu 1932 roku stary baron umarł w Pile. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) Dwór został najpewniej przy rodzinie. Jeszcze w styczniu 1945 roku baron Knigge uciekał stąd wozem. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
 
 ### 1 września 1939
 
@@ -430,6 +480,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1802** — Murowany kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html)
 
+**29 I 1804** — Początek darmowych szczepień w niedziele, według ogłoszenia generała. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7EAXN6ZE2CUWIP2WWEMGA4RERM4OU7QO?issuepage=8)
+
 **1809** — Wizytator chwali szkołę. [15](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=193)
 
 **17 I 1813** — Odwrót wojsk Napoleona. [16](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=10)
@@ -468,6 +520,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 IV 1900** — Termin licytacji majątku Grunau. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_010_260109/page/n5)
 
+**IX 1900** — Dwaj czeladnicy okradają śpiącego stróża. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKIBKKYT5BIFKYPRPO4X3ICZLQDUALCN?issuepage=18)
+
 **X 1900** — Dom Janza płonie drugi raz. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4)
 
 **25 XI 1900** — Umiera karczmarz Schlemann. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
@@ -480,6 +534,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1905** — Zdjęcie białej wrony z Grunau w książce muzeum. [71](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up)
 
+**VI 1910** — Gazeta: cesarz ojcem chrzestnym siódmego syna garncarza Fladera. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2)
+
 **11 VI 1911** — Otwarcie nowej strzelnicy. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
 
 **1912** — Baron Knigge posłem. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
@@ -489,6 +545,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1913** — Płonie fabryka pieców. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1)
 
 **1914–1919** — Listy strat z wojny. Przy 25 nazwiskach słowo „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
+
+**25 VIII 1920** — Sąd wpisuje fabrykę pieców Emila Conradta. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SJEMMPOVWBKPZQCIUB5XHCDIO4HSI37Y?issuepage=18)
+
+**29 VI 1922** — Gazeta drukuje list z zarzutem, że baron Knigge wystawił fałszywe papiery. Potwierdzenia nie mamy. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FACIQ7ODIN75QPDPZO6MICSTSNI44AH?issuepage=2)
+
+**22 X 1931** — Upadłość barona Kniggego i Wilhelma Kniggego młodszego. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AOJWDWXS4GTAELOSRX3NBKGUHJSQY4OJ?issuepage=12)
+
+**2 XII 1932** — Upadłość spółki „Grunau Keramik”. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJIMKD6YOQZFJOBOXQQZ6X4OHQL5MWQC?issuepage=15)
 
 **1 IX 1939** — Wojsko przekracza granicę pod wsią. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
@@ -555,6 +619,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **von Pelet** — generał i dziedzic
 
+**Zoch** — chirurg z Debrzna, szczepił dzieci w 1804 roku
+
 **Karoline von Pelet z domu von Wedel** — założyła Wedelshof
 
 **Börner** — prowadził hutę szkła
@@ -576,6 +642,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Carl Schlemann** — karczmarz
 
 **Wilhelm Knigge** — baron, poseł
+
+**Emil Conradt** — właściciel fabryki pieców
+
+**Louis Flader** — garncarz, 1910 rok
 
 **Witold Wojtkiewicz** — pierwszy kierownik kaflarni
 
@@ -1001,6 +1071,57 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [S. Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976, Słupskie Studia Historyczne 2, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
    Gromada Stare Gronowo wyłączona z powiatu złotowskiego i przyłączona do gromady Debrzno — Tekst rozpoznany maszynowo · XII 2026
+
+104. [National-Zeitung der Deutschen (Gotha), 15 III 1804](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7EAXN6ZE2CUWIP2WWEMGA4RERM4OU7QO?issuepage=7) · DE  
+   S. 7: szczepienie dzieci w Grunau (w druku „Grunow”), generał von Pelet i chirurg Zoch. — Odczyt ze skanu · XII 2026
+
+105. [National-Zeitung der Deutschen (Gotha), 15 III 1804](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7EAXN6ZE2CUWIP2WWEMGA4RERM4OU7QO?issuepage=8) · DE  
+   S. 8: ogłoszenie generała o darmowych szczepieniach w niedziele od 29 I. — Odczyt ze skanu · XII 2026
+
+106. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 9 V 1822](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YAFI4UMHLGICBCGGH26SAWMOV3QJRE5E?issuepage=9) · DE  
+   S. 9: prośba pastora Wildego z 3 V o pomoc dla pogorzelców z Debrzna; dary landrata Lessego i generała von Peleta. — Odczyt ze skanu · XII 2026
+
+107. [Hamburger Fremdenblatt, 26 II 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKIBKKYT5BIFKYPRPO4X3ICZLQDUALCN?issuepage=18) · DE  
+   S. 18: sprawa dwóch czeladników przed sądem w Chojnicach. — Odczyt ze skanu · XII 2026
+
+108. [Deutsche Tageszeitung, 4 V 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14) · DE  
+   S. 14, ogłoszenie dworu Grunau o szparagach. — Odczyt ze skanu · XII 2026
+
+109. [National-Zeitung, 14 VI 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2) · DE  
+   S. 2: „Cesarz ojcem chrzestnym”. — Odczyt ze skanu · XII 2026
+
+110. [Hamburger Echo, 29 VI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FACIQ7ODIN75QPDPZO6MICSTSNI44AH?issuepage=2) · DE  
+   S. 2: list otwarty Felixa Clausa, tu z błędem „Craus”. Gazeta socjaldemokratów, przeciwna nacjonalistom. — Odczyt ze skanu · XII 2026
+
+111. [Hallesche Zeitung, 1 VII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VEXYTKTOE7BYUMAFIHBOM5JCQ5MW7ARY?issuepage=2) · DE  
+   S. 2: odpowiedź nacjonalistów z Piły. Gazeta prawicowa, po stronie barona. — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 5 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SJEMMPOVWBKPZQCIUB5XHCDIO4HSI37Y?issuepage=18) · DE  
+   S. 18, rejestr handlowy sądu w Złotowie, 25 VIII: firma Emila Conradta. — Odczyt ze skanu · XII 2026
+
+113. [Dortmunder Zeitung, 8 IV 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X4ZXPPZLVIPAVIDMLSRLJQ2OU6AZ663L?issuepage=7) · DE  
+   S. 7: reklamy na stemplach pocztowych, wśród nich Grunau. — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 V 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6N4XP6CWH4GQQKEO7WI5ITILQJFELW7V?issuepage=16) · DE  
+   S. 16, rejestr handlowy: spółka „Grunau Keramik”, umowa z 21 III 1929. — Odczyt ze skanu · XII 2026
+
+115. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 XII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJIMKD6YOQZFJOBOXQQZ6X4OHQL5MWQC?issuepage=15) · DE  
+   S. 15: upadłość spółki „Grunau Keramik”, 2 XII 1932. — Odczyt ze skanu · XII 2026
+
+116. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 10 VI 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFE6UGPB4YTZWKTUWMSDMV2VGJ2JOC5K?issuepage=24) · DE  
+   S. 24, rejestr handlowy, 30 V: właścicielem fabryki jest Karl Possekel. — Odczyt ze skanu · XII 2026
+
+117. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 30 IX 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I7EZADCJSS4KNDFXLCP6AIWDROWB4GGT?issuepage=10) · DE  
+   S. 10, rejestr handlowy, 11 IX: właścicielem fabryki jest znowu Emil Conradt. — Odczyt ze skanu · XII 2026
+
+118. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 X 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AOJWDWXS4GTAELOSRX3NBKGUHJSQY4OJ?issuepage=12) · DE  
+   S. 12, sąd w Złotowie, 22 X: upadłość barona Kniggego seniora i juniora. — Odczyt ze skanu · XII 2026
+
+119. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QXXCK7CAXTHP7ESY4BTXWKC6ZCP5YQ7K?issuepage=20) · DE  
+   S. 20, sąd w Złotowie, 6 IV: koniec obu spraw po ugodzie z 4 III. — Odczyt ze skanu · XII 2026
+
+120. [Hohenstein-Ernstthaler Tageblatt, 17 VIII 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSS7OS2GDEQSMWM45QJIKK3QTXIVSSBI?issuepage=2) · DE  
+   S. 2, wiadomość ze Złotowa z 16 VIII o wieży za granicą. O celu wieży gazeta tylko zgaduje. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
