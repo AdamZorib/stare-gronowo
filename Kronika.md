@@ -248,6 +248,14 @@ Po polsku: dom mieszkalny spłonął całkowicie. Wiadomość z 16 październik
 
 Karczmarz Carl Schlemann zmarł w 1900 roku. Pożegnały go razem trzy związki: dawni żołnierze, strzelcy i męski chór. „Wierny kolega, miły brat strzelecki i śpiewaczy”, napisali w gazecie. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
 
+### Najlepszy strzał dla cesarza
+
+Na przełomie maja i czerwca 1901 roku bractwo strzeleckie z Grunau wybierało króla. Najcelniej strzelił gospodarz Theodor Schulz, ale strzelał w imieniu cesarza. Królem został więc Julius Busjahn, syn gospodarza. Za nim byli nauczyciel Schudeiske i piekarz Maschke. [136](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_131_163703/page/n4)
+
+![Strzelanie królewskie](assets/u_krol1901.webp)
+
+Wiadomość z 3 czerwca 1901 roku: strzał dla cesarza, król i dwaj rycerze. „Grunau” to Stare Gronowo. [136](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_131_163703/page/n4)
+
 ### Mniej niż połowa ceny
 
 Fabryka pieców zbankrutowała i poszła na przymusową licytację. Gazeta napisała o tym na początku czerwca 1902 roku. Kupili ją razem kupcy Stakebrand i Klotz z Chojnic oraz firma synów Elkusa ze Złotowa. Zapłacili 52 tysiące marek. Wcześniej ktoś dał za nią 120 tysięcy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528934/page/n1) Sześć lat wcześniej ta sama fabryka pokazywała w Grudziądzu zielony piec. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_171_257734/page/n4)
@@ -553,6 +561,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 XI 1900** — Umiera karczmarz Schlemann. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
 
 **27 XI 1900** — Pociąg rozbija wóz gospodarza Abrahama. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
+
+**VI 1901** — Julius Busjahn królem strzelców. [136](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_131_163703/page/n4)
 
 **VI 1902** — Gazeta pisze o sprzedaży zbankrutowanej fabryki pieców. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528934/page/n1)
 
@@ -1207,6 +1217,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 135. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) · PL  
    S. 7: projekt sali gimnastycznej, jej wymiary i koszt. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [„Die Presse”, Toruń, nr 131, 7 VI 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_131_163703/page/n4) · DE  
+   Wiadomość z powiatu złotowskiego z 3 czerwca: strzelanie królewskie bractwa z Grunau — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
