@@ -148,9 +148,13 @@ Po śmierci męża majątkiem zajęła się Karoline von Pelet, z domu von Wede
 
 Ogłoszenie o dzierżawie majątku. [23](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=465)
 
+### Cholera
+
+W 1831 roku przez Prusy szła cholera. Dotarła i do Grunau. W listopadzie urząd ogłosił, że wieś jest już od niej wolna. [22](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=845) Ilu ludzi zmarło, nie wiemy.
+
 ### Pięćdziesiąt siedem lat
 
-Pastor Grützmacher służył tu od 1787 roku do śmierci w 1845 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) Po pięćdziesięciu latach pracy dostał od króla order. [25](https://www.digitale-sammlungen.de/de/view/bsb10486443?page=309) W 1834 roku do parafii przyłączono ewangelików z okolic Kamienia. Za chrzest płacili 22 srebrne grosze, a za naukę i konfirmację talara. [24](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=705) Pastor zostawił bogatą bibliotekę, wóz, sanie i dwie krowy. Wszystko wystawiono na licytację. [27](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
+Pastor Grützmacher służył tu od 1787 roku do śmierci w 1845 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/stare-gronowo.html) W 1814 roku pomagał przy kursie dla osiemnastu nauczycieli w [Bukowie](https://adamzorib.github.io/bukowo/#kurs). [139](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23) Po pięćdziesięciu latach pracy dostał od króla order. [25](https://www.digitale-sammlungen.de/de/view/bsb10486443?page=309) W 1838 roku w Bukowie spłonęły [kościół i piętnaście domów](https://adamzorib.github.io/bukowo/#pozar1838). Pastor prosił wtedy o pomoc dla tej wsi w berlińskiej gazecie. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7) W 1834 roku do parafii przyłączono ewangelików z okolic Kamienia. Za chrzest płacili 22 srebrne grosze, a za naukę i konfirmację talara. [24](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=705) Pastor zostawił bogatą bibliotekę, wóz, sanie i dwie krowy. Wszystko wystawiono na licytację. [27](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=370)
 
 ![„Bogaty zbiór książek”](assets/licytacja1845.webp)
 
@@ -161,10 +165,6 @@ W 1847 roku von Gemmingen, który był dziedzicem po Peletach, wystawił na li
 ![„Mahoniowe i brzozowe”](assets/meble1847.webp)
 
 Licytacja mebli we dworze. [28](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=244)
-
-### Cholera
-
-W 1831 roku przez Prusy szła cholera. Dotarła i do Grunau. W listopadzie urząd ogłosił, że wieś jest już od niej wolna. [22](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=845) Ilu ludzi zmarło, nie wiemy.
 
 ### Nowe Gronowo
 
@@ -197,6 +197,14 @@ Wilhelm Uthke miał w 1887 roku 65 lat i wciąż uczył. Miał 151 uczniów i
 ### Zasłonięty obraz
 
 Zimą z 1883 na 1884 rok pastorzy z Grunau i Debrzna zamówili do szkół portrety Lutra. Uczyły się w nich dzieci obu wyznań. Część katolickich nauczycieli zapowiedziała, że nie wejdzie do klasy, dopóki obraz nie będzie zasłonięty. Tak pisała katolicka gazeta. [33](https://www.digitale-sammlungen.de/de/view/bsb11464627?page=5)
+
+### Prace ręczne
+
+10 sierpnia 1891 roku nauczyciele z okolicy spotkali się w [Debrznie](https://adamzorib.github.io/debrzno/). Utke z Grunau, najpewniej tutejszy nauczyciel, mówił o pracach ręcznych w szkole. Pokazał ładne rzeczy, które zrobiły dzieci. [141](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2) Tak samo nazywał się karczmarz, w którego ogrodzie posadzono później lipę Schillera. Czy byli rodziną, nie wiemy.
+
+### Kasa pięciu sąsiadów
+
+23 października 1895 roku powstała w Grunau kasa pożyczkowa. Przyjmowała oszczędności i pożyczała pieniądze członkom. Za jej długi odpowiadali całym majątkiem. Na czele stał Köhne z Battrow, a zastępował go Höpffner z Grunau, najpewniej tutejszy dziedzic. W zarządzie byli jeszcze Blank z młyna w Grunau, Wegener z Beatenhof i Fengler z [Babuscha](https://adamzorib.github.io/debrzno/#babusch1864). [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14) Cztery lata później sąd wyznaczył licytację majątku dziedzica.
 
 ### Fabryka pieców
 
@@ -282,6 +290,22 @@ Według zapowiedzi podczas święta miano położyć kamień węgielny pod wież
 
 Ptak na dole to „prawie całkiem biała” wrona z Grunau. Nad nią wisi gniazdo remiza znad Wisły. [71](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up)
 
+### Poseł antysemitów
+
+W niedzielę 19 sierpnia 1906 roku wieczorem przemawiał tu poseł Böckler. Należał do partii antysemitów, czyli ludzi, którzy z wrogości do Żydów zrobili program polityczny. Po południu mówił to samo w [Nowym Gronowie](https://adamzorib.github.io/nowe-gronowo/). Chodziło o podatki. Zebranie otworzył nauczyciel Genke okrzykiem na cześć cesarza. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2) To najpewniej on w 1925 roku kierował kołem pszczelarzy. [83](https://archive.org/details/mab-15/page/n72)
+
+Znamy to tylko z gazety, która popierała Böcklera. Jej słowom o tłumie i oklaskach lepiej nie ufać.
+
+### Siódmy syn garncarza
+
+W czerwcu 1910 roku gazeta podała, że cesarz Wilhelm II został ojcem chrzestnym siódmego syna garncarza Louisa Fladera z Grunau. Cesarz pozwolił wpisać swoje imię do księgi parafialnej i podarował chłopcu książeczkę oszczędnościową, a na niej pięćdziesiąt marek. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2) Jak chłopiec miał na imię, gazeta nie podała. Może jego ojciec robił piece w miejscowej fabryce, ale tego też nie wiemy.
+
+![Cesarz ojcem chrzestnym](assets/u_flader1910.webp)
+
+Wiadomość o siódmym synu garncarza Fladera z Grunau w gazecie z 14 czerwca 1910 roku. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2)
+
+Rok wcześniej dwór sprzedawał przez gazetę świeże szparagi, od trzydziestu do trzydziestu pięciu fenigów za funt. Skrzynki miały jechać na stację w [Bukowie](https://adamzorib.github.io/bukowo/#kartofle1906). [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14)
+
 ### Poseł
 
 Baron Wilhelm Knigge urodził się w Kurlandii, dziś na Łotwie. Do jedenastego roku życia uczył się w domu. Służył w huzarach. W 1912 roku, już jako dziedzic Grunau, został posłem do parlamentu w Berlinie. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295) Wybrano go w okręgu, który obejmował powiaty człuchowski i złotowski. Należał do konserwatystów. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge)
@@ -307,16 +331,6 @@ W czerwcu 1913 roku żona barona, Klara z domu Castell-Rüdenhausen, dostała
 Wiadomość o zaręczynach z sierpnia 1913 roku. Grunau to Stare Gronowo. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_200_168446/page/n1)
 
 W czasie pierwszej wojny światowej Knigge zarządzał powiatem w Lipawie, w swojej rodzinnej Kurlandii. Zmarł w 1932 roku w Pile. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) W 1929 roku na liście towarzystwa miłośników drzew był baron Knigge z Grunau, najpewniej on. [73](https://archive.org/details/DDG_MV_1929/page/n71/mode/1up)
-
-### Siódmy syn garncarza
-
-W czerwcu 1910 roku gazeta podała, że cesarz Wilhelm II został ojcem chrzestnym siódmego syna garncarza Louisa Fladera z Grunau. Cesarz pozwolił wpisać swoje imię do księgi parafialnej i podarował chłopcu książeczkę oszczędnościową, a na niej pięćdziesiąt marek. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2) Jak chłopiec miał na imię, gazeta nie podała. Może jego ojciec robił piece w miejscowej fabryce, ale tego też nie wiemy.
-
-![Cesarz ojcem chrzestnym](assets/u_flader1910.webp)
-
-Wiadomość o siódmym synu garncarza Fladera z Grunau w gazecie z 14 czerwca 1910 roku. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2)
-
-Rok wcześniej dwór sprzedawał przez gazetę świeże szparagi, od trzydziestu do trzydziestu pięciu fenigów za funt. Skrzynki miały jechać na stację w [Bukowie](https://adamzorib.github.io/bukowo/#kartofle1906). [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14)
 
 ### Zostały mury
 
@@ -556,7 +570,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1882** — Notatka o kiju sołtysa. [32](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
 
+**10 VIII 1891** — Utke mówi nauczycielom o pracach ręcznych. [141](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2)
+
 **4–5 V 1894** — Zapowiedziana sprzedaż ziemi we dworze. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_102_246874/page/n10)
+
+**23 X 1895** — Powstaje kasa pożyczkowa. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14)
 
 **1 VII 1896** — Powstaje spółka: fabryka pieców. [36](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
 
@@ -581,6 +599,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 V 1905** — Chór sadzi lipę ku czci Schillera. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549583/page/n1)
 
 **1905** — Zdjęcie białej wrony z Grunau w książce muzeum. [71](https://archive.org/details/daswestpreussisc00danzuoft/page/n128/mode/1up)
+
+**19 VIII 1906** — Przemawia poseł antysemitów Böckler. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2)
 
 **VI 1910** — Gazeta: cesarz ojcem chrzestnym siódmego syna garncarza Fladera. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG2TYMH7LON442K2ZN7INJHUKBE4733K?issuepage=2)
 
@@ -1238,6 +1258,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [„Die Presse”, Toruń, nr 222, 21 IX 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_222_164159/page/n4) · DE  
    Zapowiedź z 18 września: stulecie kościoła i kamień węgielny pod wieżę 29 września — Odczyt ze skanu · XII 2026
+
+139. [Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23) · DE  
+   S. 17: kurs w Buchholz w 1814 roku, pomaga pastor Grützmacher z Grunau. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 30 X 1838](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7) · DE  
+   S. 7–8: apel o pomoc dla Buchholz, podpisali go urzędnik Rhode i pastor Grützmacher. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [„Der Gesellige”, Grudziądz, nr 187, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2) · DE  
+   Wiadomość z Debrzna z 10 sierpnia: narada nauczycieli, mówi Utke z Grunau. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Deutscher Reichsanzeiger, 27 XI 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14) · DE  
+   S. 14: „Grunauer Darlehnskassen-Verein”, statut z 23 X 1895 i skład zarządu. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [Staatsbürger-Zeitung, gazeta antysemitów, 23 VIII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2) · DE  
+   S. 2: poseł Böckler w Nowym i Starym Gronowie. Gazeta chwali własnego człowieka. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
