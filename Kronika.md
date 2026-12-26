@@ -10,7 +10,7 @@ Pierwszy raz wieś pojawia się w dokumencie z 1349 roku, pod nazwą „Grymo
 
 ### Sołtys bez sołectwa
 
-W 1358 roku komtur z [Człuchowa](https://adamzorib.github.io/czluchow/) dał Engilkemu dwa łany w [Bukowie](https://adamzorib.github.io/bukowo/). Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w [Bukowie](https://adamzorib.github.io/bukowo/). Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Kazimierz Wielki
 
@@ -199,6 +199,10 @@ Na ziemi dworu znaleziono dobrą glinę. W 1895 roku stała tu już fabryka pi
 Fabryka pieców w spisie spółek. [36](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
 
 W 1897 roku przyjechali tu wozami drabiniastymi uczniowie z Debrzna. Dyrektor Dander pokazał im fabrykę. Potem w parku dziedzica były śpiewy, gry i ćwiczenia z żelaznymi laskami. [37](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522)
+
+### Wóz na torach
+
+9 sierpnia 1899 roku wóz gospodarza Krausego z Gronowa przejeżdżał przez tory przy dworcu w [Człuchowie](https://adamzorib.github.io/czluchow/). Nadjechał pociąg towarowy i go roztrzaskał. Woźnicę wyrzuciło do rowu. Miał tylko lekką ranę na głowie, a koniowi nic się nie stało. Na przejeździe nie było żadnego szlabanu. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n4) Gazeta pisze po prostu „Grunau”, najpewniej chodzi o Stare Gronowo.
 
 ### Karczmarz Schlemann
 
@@ -393,6 +397,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1882** — Notatka o kiju sołtysa. [32](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
 
 **1 VII 1896** — Powstaje spółka: fabryka pieców. [36](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
+
+**9 VIII 1899** — Pociąg rozbija wóz gospodarza Krausego. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n4)
 
 **25 XI 1900** — Umiera karczmarz Schlemann. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
 
@@ -847,6 +853,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Thorner Zeitung, 30 V 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549583/page/n1) · DE  
    Wiadomość z Grunau z 25 maja: lipa Schillera — Odczyt ze skanu · XII 2026
+
+82. [„Der Gesellige”, Grudziądz, nr 188, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n4) · DE  
+   Wiadomość z Człuchowa z 10 sierpnia: pociąg najechał na wóz Krausego — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
