@@ -208,6 +208,12 @@ Ponad rok później zdarzyło się to znowu. 27 listopada 1900 roku przy stacji
 
 ### Majątek na licytację
 
+W 1894 roku majątek sprzedawano po kawałku. Biuro osadnicze Kamkego z Gdańska ogłosiło kolejny termin sprzedaży ziemi, na 4 i 5 maja, we dworze w Gronowie. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_102_246874/page/n10) W lipcu gazeta napisała, że część majątku zgłoszono do podziału na gospodarstwa rentowe. Rolnik spłacał takie gospodarstwo co roku, po trochu. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_169_247419/page/n5) Ile ziemi sprzedano, nie wiemy.
+
+![„Nächster Verkaufs-Termin in Grunau”](assets/u_termin1894.webp)
+
+Po polsku: następny termin sprzedaży w Gronowie. Początek ogłoszenia biura Kamkego. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_102_246874/page/n10)
+
 W lipcu 1898 roku gazeta podała, że dziedzic Höpfner znalazł na swojej ziemi bardzo dobrą glinę. Chciał założyć cegielnię-spółdzielnię. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224) W październiku 1899 roku sąd w Złotowie wyznaczył przymusową licytację jego majątku. Było to 587 hektarów ziemi. Paula Höpfnera nazwano rentierem ze Słupska. Rentier to człowiek, który żyje z odłożonych pieniędzy. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_306_259552/page/n5) Najpewniej więc nie mieszkał już w Gronowie.
 
 Termin wyznaczono na 9 kwietnia 1900 roku, na dziesiątą rano, w sądzie. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_306_259552/page/n5) W styczniu sąd zmienił miejsce. Licytacja miała się odbyć w Grunau, w samym dworze. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_010_260109/page/n5) Jak się skończyła i kto kupił majątek, nie wiemy. Najpewniej już w 1906 roku należał do barona Kniggego. [95](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592356/page/n4) [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
@@ -215,6 +221,14 @@ Termin wyznaczono na 9 kwietnia 1900 roku, na dziesiątą rano, w sądzie. [91
 ![„In Grunau in dem Gutshause”](assets/u_dwor1900.webp)
 
 Po polsku: w Gronowie, we dworze. Sąd zmienia miejsce licytacji. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_010_260109/page/n5)
+
+### Dwa pożary Janza
+
+Gospodarz Janz mieszkał poza wsią, wśród pól. Dom raz już mu spłonął i został odbudowany. Gazeta pisze tu o wiośnie 1900 roku, ale nie wiadomo, czy wtedy się palił, czy go odbudowano. W październiku spłonął drugi raz, cały. Nie był jeszcze ubezpieczony. Spaliło się też 300 marek, meble, bielizna i ubrania. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4)
+
+![„Das Wohnhaus … ist vollständig niedergebrannt”](assets/u_janz1900.webp)
+
+Po polsku: dom mieszkalny spłonął całkowicie. Wiadomość z 16 października. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4)
 
 ### Karczmarz Schlemann
 
@@ -342,6 +356,12 @@ Czterech milionów nie zrobiono nigdy. Najwięcej wyszło 870 tysięcy. Bielak, 
 
 Najgorsze było co innego. Budowano coraz więcej nowych domów, a kafle kupowano coraz rzadziej. Po wojnie ludzie stali pod bramą w kolejce i brali je jeszcze gorące. Teraz zakład musiał przestać je robić. Robił nawilżacze do kaloryferów i parapety, a potem rurki do osuszania pól. Zwolnione kobiety szyły w domach ubrania dla spółdzielni ze Złotowa. W marcu 1970 roku zostało 48 pracowników i nadzieja na nową produkcję, płytki ceramiczne. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70272)
 
+### Z powiatu do powiatu
+
+We wrześniu 1971 roku gazeta z Koszalina napisała o planach nowych granic. Gromada Stare Gronowo leżała w powiecie złotowskim. Chciano ją połączyć z gromadą Debrzno w powiecie człuchowskim. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71295) Tydzień później wojewódzka rada podjęła uchwały. Gromada Stare Gronowo miała zniknąć z końcem roku. Batorowo i Białobłocie przydzielono do Lipki, a resztę do [Debrzna](https://adamzorib.github.io/debrzno/). Potrzebna była jeszcze zgoda rządu. [102](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+
+Kiedy dokładnie wieś zmieniła powiat, nie jest pewne. Historyk Stefan Żurawski pisze, że z powiatu złotowskiego wyłączono ją już w 1970 roku. [103](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) Gazeta jeszcze we wrześniu 1971 roku umieszczała ją w złotowskim. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71295) Podobnie było z sąsiednią wsią, o czym pisze [kronika Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/#urzedy).
+
 ### Artyści w zakładzie
 
 W latach osiemdziesiątych przyjeżdżali tu na plenery artyści. Spali w szkole, a pracowali w zakładzie. Swoje prace pokazywali potem w Słupsku, w Baszcie Czarownic. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3601) W 1985 roku mieli ozdobić fronton zakładu. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3500)
@@ -440,11 +460,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1882** — Notatka o kiju sołtysa. [32](https://www.digitale-sammlungen.de/de/view/bsb11903532?page=6)
 
+**4–5 V 1894** — Zapowiedziana sprzedaż ziemi we dworze. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_102_246874/page/n10)
+
 **1 VII 1896** — Powstaje spółka: fabryka pieców. [36](https://www.digitale-sammlungen.de/de/view/bsb11815802?page=725)
 
 **9 VIII 1899** — Pociąg rozbija wóz gospodarza Krausego. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n4)
 
 **9 IV 1900** — Termin licytacji majątku Grunau. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_010_260109/page/n5)
+
+**X 1900** — Dom Janza płonie drugi raz. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4)
 
 **25 XI 1900** — Umiera karczmarz Schlemann. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
 
@@ -481,6 +505,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **16 XII 1964** — Otwarcie nowej kaflarni. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
 **III 1970** — Zakład nie robi już kafli. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70272)
+
+**29 IX 1971** — Uchwała: koniec gromady Stare Gronowo. [102](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 **1985** — Turniej z Nowym Gronowem. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436)
 
@@ -957,6 +983,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [„Die Presse”, Toruń, nr 253, 28 października 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1) · DE  
    Wiadomość z Chojnic z 24 października: spłonęła fabryka pieców w Grunau. — Odczyt ze skanu · XII 2026
+
+98. [„Der Gesellige”, Grudziądz, nr 102, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_102_246874/page/n10) · DE  
+   Ogłoszenie biura Kamkego z Gdańska: termin sprzedaży ziemi we dworze Grunau 4 i 5 maja — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 169, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_169_247419/page/n5) · DE  
+   Lista majątków zgłoszonych do podziału na gospodarstwa rentowe — Odczyt ze skanu · XII 2026
+
+100. [„Der Gesellige”, Grudziądz, nr 244, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4) · DE  
+   Wiadomość z powiatu złotowskiego z 16 października: pożar domu Janza — Odczyt ze skanu · XII 2026
+
+101. [Głos Koszaliński, nr 265 z 22 IX 1971, s. 3](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71295) · PL  
+   Propozycje nowych granic gromad i powiatów — Tekst rozpoznany maszynowo · XII 2026
+
+102. [Uchwały WRN w Koszalinie nr XIII/38/71 i XIII/39/71 z 29 IX 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
+   Dz. Urz. WRN 1971, nr 9, poz. 81 i 82: gromada Stare Gronowo włączona do gromady Debrzno, a Batorowo i Białobłocie do gromady Lipka, od 31 XII 1971 — Tekst rozpoznany maszynowo · XII 2026
+
+103. [S. Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976, Słupskie Studia Historyczne 2, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
+   Gromada Stare Gronowo wyłączona z powiatu złotowskiego i przyłączona do gromady Debrzno — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
