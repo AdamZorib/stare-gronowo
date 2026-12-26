@@ -10,7 +10,7 @@ Pierwszy raz wieś pojawia się w dokumencie z 1349 roku, pod nazwą „Grymo
 
 ### Sołtys bez sołectwa
 
-W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w [Bukowie](https://adamzorib.github.io/bukowo/). Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w Bukowie. Powód był prosty. Engilke stracił urząd sołtysa w Grunau. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu sądzi, że wieś przeszła wtedy od zakonu do Polski. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Kazimierz Wielki
 
@@ -204,9 +204,25 @@ W 1897 roku przyjechali tu wozami drabiniastymi uczniowie z Debrzna. Dyrektor
 
 9 sierpnia 1899 roku wóz gospodarza Krausego z Gronowa przejeżdżał przez tory przy dworcu w [Człuchowie](https://adamzorib.github.io/czluchow/). Nadjechał pociąg towarowy i go roztrzaskał. Woźnicę wyrzuciło do rowu. Miał tylko lekką ranę na głowie, a koniowi nic się nie stało. Na przejeździe nie było żadnego szlabanu. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n4) Gazeta pisze po prostu „Grunau”, najpewniej chodzi o Stare Gronowo.
 
+Ponad rok później zdarzyło się to znowu. 27 listopada 1900 roku przy stacji [Bukowo](https://adamzorib.github.io/bukowo/) pociąg osobowy z Piły do Chojnic uderzył w wóz gospodarza Abrahama. Tym razem w gazecie stoi wyraźnie „Alt-Grunau”, czyli Stare Gronowo. Powoził syn gospodarza. Wóz był zniszczony, ale jemu i koniowi nic się nie stało. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
+
+### Majątek na licytację
+
+W lipcu 1898 roku gazeta podała, że dziedzic Höpfner znalazł na swojej ziemi bardzo dobrą glinę. Chciał założyć cegielnię-spółdzielnię. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224) W październiku 1899 roku sąd w Złotowie wyznaczył przymusową licytację jego majątku. Było to 587 hektarów ziemi. Paula Höpfnera nazwano rentierem ze Słupska. Rentier to człowiek, który żyje z odłożonych pieniędzy. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_306_259552/page/n5) Najpewniej więc nie mieszkał już w Gronowie.
+
+Termin wyznaczono na 9 kwietnia 1900 roku, na dziesiątą rano, w sądzie. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_306_259552/page/n5) W styczniu sąd zmienił miejsce. Licytacja miała się odbyć w Grunau, w samym dworze. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_010_260109/page/n5) Jak się skończyła i kto kupił majątek, nie wiemy. Najpewniej już w 1906 roku należał do barona Kniggego. [95](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592356/page/n4) [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
+
+![„In Grunau in dem Gutshause”](assets/u_dwor1900.webp)
+
+Po polsku: w Gronowie, we dworze. Sąd zmienia miejsce licytacji. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_010_260109/page/n5)
+
 ### Karczmarz Schlemann
 
 Karczmarz Carl Schlemann zmarł w 1900 roku. Pożegnały go razem trzy związki: dawni żołnierze, strzelcy i męski chór. „Wierny kolega, miły brat strzelecki i śpiewaczy”, napisali w gazecie. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
+
+### Mniej niż połowa ceny
+
+Fabryka pieców zbankrutowała i poszła na przymusową licytację. Gazeta napisała o tym na początku czerwca 1902 roku. Kupili ją razem kupcy Stakebrand i Klotz z Chojnic oraz firma synów Elkusa ze Złotowa. Zapłacili 52 tysiące marek. Wcześniej ktoś dał za nią 120 tysięcy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528934/page/n1) Sześć lat wcześniej ta sama fabryka pokazywała w Grudziądzu zielony piec. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_171_257734/page/n4)
 
 ### Gospoda Pod Lipą Schillera
 
@@ -236,6 +252,8 @@ Rok wcześniej, 11 czerwca 1911 roku, otwierał w Grunau nową strzelnicę. Pr
 
 Gazeta z Torunia o święcie strzeleckim w Grunau. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
 
+Baronowa Knigge, najpewniej żona barona, miała przemawiać na zjazdach ewangelickich. We wrześniu 1906 roku w Tucholi tematem było to, co dziedziczka powinna robić dla ludzi ze swojej wsi. [95](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592356/page/n4) 3 października 1912 roku w Kościerzynie miała mówić o opiece nad niemowlętami. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_222_166720/page/n5) Znamy tylko zapowiedzi.
+
 W czerwcu 1913 roku żona barona, Klara z domu Castell-Rüdenhausen, dostała srebrny krzyż zasługi dla kobiet. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_140_168386/page/n5) Jesienią w Grunau był ślub. Córka barona, Elko, wyszła za Friedricha von Schwerina, który rządził rejencją we Frankfurcie nad Odrą. Pan młody miał 51 lat i był starszy od teścia. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4) [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) Wcześniej, od 1896 do 1903 roku, był landratem w Toruniu. Pewnie dlatego tamtejsza gazeta pisała i o zaręczynach, i o ślubie. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_200_168446/page/n1) [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4)
 
 ![„Baronesse Elko von Knigge”](assets/u_zareczyny1913.webp)
@@ -243,6 +261,16 @@ W czerwcu 1913 roku żona barona, Klara z domu Castell-Rüdenhausen, dostała
 Wiadomość o zaręczynach z sierpnia 1913 roku. Grunau to Stare Gronowo. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_200_168446/page/n1)
 
 W czasie pierwszej wojny światowej Knigge zarządzał powiatem w Lipawie, w swojej rodzinnej Kurlandii. Zmarł w 1932 roku w Pile. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) W 1929 roku na liście towarzystwa miłośników drzew był baron Knigge z Grunau, najpewniej on. [73](https://archive.org/details/DDG_MV_1929/page/n71/mode/1up)
+
+### Zostały mury
+
+W październiku 1913 roku fabryka pieców spłonęła. Ogień pojawił się w nocy na górnym piętrze. Z budynku zostały tylko zewnętrzne mury. Spaliła się też maszynownia obok. Fabryka miała pracować dalej, ale tylko częściowo. Część robotników miała na jakiś czas stracić pracę. Fabryka należała wtedy do kupca Hillebranda ze Złotowa. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1)
+
+![„Niedergebrannt ist die Ofenfabrik in Grunau”](assets/u_pozar1913gro.webp)
+
+Po polsku: spłonęła fabryka pieców w Gronowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1)
+
+Na mapie z 1936 roku fabryka jest zaznaczona. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) Kto i kiedy ją odbudował, nie wiemy. W 1947 roku były tu rudery i walące się szopy. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
 ### Listy strat
 
@@ -416,7 +444,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 VIII 1899** — Pociąg rozbija wóz gospodarza Krausego. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n4)
 
+**9 IV 1900** — Termin licytacji majątku Grunau. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_010_260109/page/n5)
+
 **25 XI 1900** — Umiera karczmarz Schlemann. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_279_260970)
+
+**27 XI 1900** — Pociąg rozbija wóz gospodarza Abrahama. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
+
+**VI 1902** — Gazeta pisze o sprzedaży zbankrutowanej fabryki pieców. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528934/page/n1)
 
 **9 V 1905** — Chór sadzi lipę ku czci Schillera. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549583/page/n1)
 
@@ -427,6 +461,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1912** — Baron Knigge posłem. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
 
 **X 1913** — Ślub córki barona Knigge. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4)
+
+**X 1913** — Płonie fabryka pieców. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1)
 
 **1914–1919** — Listy strat z wojny. Przy 25 nazwiskach słowo „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
 
@@ -897,6 +933,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 134 wpisy z miejscem Grunau (albo Alt Grunau), Kreis Flatow, 112 różnych nazwisk z imieniem, 25 ze słowem „tot”. Także z przekręconą nazwą, na przykład Grünau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+90. [„Der Gesellige”, Grudziądz, nr 168, 21 lipca 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224) · DE  
+   Höpfner odkrył na swojej ziemi złoże gliny i chce założyć cegielnię-spółdzielnię. — Tekst rozpoznany maszynowo · XII 2026
+
+91. [„Der Gesellige”, Grudziądz, nr 306, 31 grudnia 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_306_259552/page/n5) · DE  
+   Ogłoszenie sądu w Złotowie: przymusowa licytacja majątku Grunau, 587 hektarów. — Odczyt ze skanu · XII 2026
+
+92. [„Der Gesellige”, Grudziądz, nr 10, 13 stycznia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_010_260109/page/n5) · DE  
+   Ogłoszenie sądu w Złotowie z 5 stycznia: licytacja odbędzie się we dworze. — Odczyt ze skanu · XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 280, 30 listopada 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2) · DE  
+   Wiadomość z Chojnic: pociąg rozbija wóz gospodarza Abrahama z Alt-Grunau. — Odczyt ze skanu · XII 2026
+
+94. [„Thorner Zeitung”, 6 czerwca 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528934/page/n1) · DE  
+   Wiadomość z Chojnic z 4 czerwca: licytacja zbankrutowanej fabryki pieców w Grunau. — Odczyt ze skanu · XII 2026
+
+95. [„Thorner Zeitung”, 1 września 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592356/page/n4) · DE  
+   Program zjazdu w Tucholi 18–20 września: baronowa Knigge o zadaniach dziedziczki. — Odczyt ze skanu · XII 2026
+
+96. [„Die Presse”, Toruń, nr 222, 21 września 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_222_166720/page/n5) · DE  
+   Program zjazdu w Kościerzynie 2 i 3 października: baronowa Knigge o opiece nad niemowlętami. — Odczyt ze skanu · XII 2026
+
+97. [„Die Presse”, Toruń, nr 253, 28 października 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_253_168499/page/n1) · DE  
+   Wiadomość z Chojnic z 24 października: spłonęła fabryka pieców w Grunau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
