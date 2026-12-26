@@ -222,7 +222,9 @@ Ptak na dole to „prawie całkiem biała” wrona z Grunau. Nad nią wisi gnia
 
 ### Poseł
 
-Baron Wilhelm Knigge urodził się w Kurlandii, dziś na Łotwie. Do jedenastego roku życia uczył się w domu. Służył w huzarach. W 1912 roku, już jako dziedzic Grunau, został posłem do parlamentu w Berlinie. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
+Baron Wilhelm Knigge urodził się w Kurlandii, dziś na Łotwie. Do jedenastego roku życia uczył się w domu. Służył w huzarach. W 1912 roku, już jako dziedzic Grunau, został posłem do parlamentu w Berlinie. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295) Wybrano go w okręgu, który obejmował powiaty człuchowski i złotowski. Należał do konserwatystów. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge)
+
+Kampania skończyła się awanturą. W sobotę przed wyborami, najpewniej 6 stycznia, około 500 osób przyszło w Krajence na zebranie. Gdy mówił inny kandydat, redaktor Sedlatzek, zrobił się taki tumult, że wezwano żandarmów ze Złotowa. Na ulicach długo jeszcze było głośno. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_007_166493/page/n5) W pierwszej turze Knigge dostał 8081 głosów, najwięcej z sześciu kandydatów, ale nie ponad połowę. W drugiej wygrał z polskim kandydatem, księdzem Pellowskim. Sedlatzek był piąty. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_019_166505/page/n1)
 
 ![Poseł z Grunau](assets/knigge1912.webp)
 
@@ -234,13 +236,19 @@ Rok wcześniej, 11 czerwca 1911 roku, otwierał w Grunau nową strzelnicę. Pr
 
 Gazeta z Torunia o święcie strzeleckim w Grunau. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
 
+W czerwcu 1913 roku żona barona, Klara z domu Castell-Rüdenhausen, dostała srebrny krzyż zasługi dla kobiet. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_140_168386/page/n5) Jesienią w Grunau był ślub. Córka barona, Elko, wyszła za Friedricha von Schwerina, który rządził rejencją we Frankfurcie nad Odrą. Pan młody miał 51 lat i był starszy od teścia. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4) [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) Wcześniej, od 1896 do 1903 roku, był landratem w Toruniu. Pewnie dlatego tamtejsza gazeta pisała i o zaręczynach, i o ślubie. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_200_168446/page/n1) [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4)
+
+![„Baronesse Elko von Knigge”](assets/u_zareczyny1913.webp)
+
+Wiadomość o zaręczynach z sierpnia 1913 roku. Grunau to Stare Gronowo. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_200_168446/page/n1)
+
 W czasie pierwszej wojny światowej Knigge zarządzał powiatem w Lipawie, w swojej rodzinnej Kurlandii. Zmarł w 1932 roku w Pile. [74](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) W 1929 roku na liście towarzystwa miłośników drzew był baron Knigge z Grunau, najpewniej on. [73](https://archive.org/details/DDG_MV_1929/page/n71/mode/1up)
 
 ## 1918–1945 · Tuż za wsią koniec mapy
 
 ![Fabryka, dwór, kościół](assets/mapa1936.webp)
 
-Wieś na mapie 1∶25 000. „Fbr.” to fabryka, „Gut” to dwór, „Zollhaus” to dom celny. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Wieś na mapie 1∶25 000. „Fbr.” to fabryka, „Gut” to dwór, „Zollhaus” to dom celny. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Granica
 
@@ -409,6 +417,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 VI 1911** — Otwarcie nowej strzelnicy. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
 
 **1912** — Baron Knigge posłem. [40](https://www.digitale-sammlungen.de/de/view/bsb00003460?page=295)
+
+**X 1913** — Ślub córki barona Knigge. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4)
 
 **1 IX 1939** — Wojsko przekracza granicę pod wsią. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
@@ -648,7 +658,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 1–3: zapis z księgi zmarłych parafii Grunau o Catharinie Bätke, 14 X 1734. — Odczyt ze skanu · XII 2026
 
 13. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów w latach 1796–1802. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
 14. [Pantheon des Preußischen Heeres, 1835](https://www.digitale-sammlungen.de/de/view/bsb10071443?page=255) · DE  
    S. 242–243: życiorys generała v. Pelet. — Odczyt ze skanu · XII 2026
@@ -831,7 +841,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    „Frhr. Knigge, M. d. Staatsrats, Rgtsbes., Grunau, Kr. Flatow”: członek towarzystwa miłośników drzew i pruskiej Rady Państwa. — Tekst rozpoznany maszynowo · XII 2026
 
 74. [Wikipedia (de), Wilhelm Freiherr Knigge](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) · DE  
-   Poseł, właściciel Grunau; w czasie I wojny szef powiatu w Lipawie; zm. 2 VII 1932 w Pile. — Opracowanie wtórne · odczyt XII 2026
+   Poseł z okręgu Człuchów i Złotów w latach 1912–1918, konserwatysta, właściciel Grunau; w czasie I wojny szef powiatu w Lipawie; zm. 2 VII 1932 w Pile. — Opracowanie wtórne · odczyt XII 2026
 
 75. [S. Zajkowska, „Pod złą gwiazdą urodzona”, Głos, nr 81 (5474), III 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70272) · PL  
    Dlaczego nowa kaflarnia się nie udała: błędny projekt, 870 tysięcy kafli zamiast czterech milionów, koniec produkcji kafli. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
@@ -859,6 +869,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
    S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich Genke ze Starego Gronowa — Odczyt ze skanu · XII 2026
+
+84. [„Die Presse”, Toruń, nr 7, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_007_166493/page/n5) · DE  
+   Koniec kampanii wyborczej w okręgu Człuchów i Złotów, styczeń 1912 — Odczyt ze skanu · XII 2026
+
+85. [„Die Presse”, Toruń, nr 19, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_019_166505/page/n1) · DE  
+   Wyniki wyborów ze stycznia 1912 w okręgu Człuchów i Złotów, obie tury. Że Sedlatzek był redaktorem, a Pellowski księdzem, podaje nr 11 — Odczyt ze skanu · XII 2026
+
+86. [„Die Presse”, Toruń, nr 140, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_140_168386/page/n5) · DE  
+   Odznaczenia, czerwiec 1913: srebrny krzyż zasługi dla Klary Knigge — Odczyt ze skanu · XII 2026
+
+87. [„Die Presse”, Toruń, nr 200, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_200_168446/page/n1) · DE  
+   Wiadomość z 26 sierpnia: zaręczyny Friedricha von Schwerina z baronówną Knigge — Odczyt ze skanu · XII 2026
+
+88. [„Die Presse”, Toruń, nr 244, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_244_168490/page/n4) · DE  
+   Wiadomość ze Złotowa z 15 października: ślub w Grunau — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
