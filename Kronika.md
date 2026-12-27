@@ -16,11 +16,13 @@ W 1358 roku komtur z Człuchowa dał Engilkemu dwa łany w Bukowie, bo Engil
 
 30 stycznia 1370 roku w Bydgoszczy król Kazimierz polecił Andrzejowi z Tucholi założyć tę wieś na nowo. Las miał ustąpić polom. [Zasadźca](https://adamzorib.github.io/czarne/slownik.html#zasadzca) dostał osiemdziesiąt [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) do rozdzielenia. Osiem było dla niego, cztery dla kościoła. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument z 1370 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-92) · [Cały dokument z 1370 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-93)
+
 Trzy razy w roku przyjeżdżał na sądy starosta. Wieś dawała mu obiad: raz sołtys, dwa razy chłopi. Kto nie podał, płacił. Na wojnę sołtys miał jechać konno, w pancerzu i hełmie. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Król zmienił też prawo. Od tej pory o kradzież, zabójstwo czy podpalenie nie sądził tu królewski urzędnik. Sądził sołtys, według prawa z Chełmna. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Obok wsi rósł las dębowy. Na karczowisku siedziało już dziesięciu gospodarzy. Dwunastu miało dopiero przyjść. Dostali osobne pismo. Przez kilka lat nie płacili nic. Ile lat? Pisarz, który przepisywał dokument, tej liczby nie wpisał. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Obok wsi rósł las dębowy. Według wydawcy dokumentu na karczowisku siedziało już dziesięciu gospodarzy, a dwunastu miało dopiero przyjść. Dostali osobne pismo. Na kilka lat zwolniono ich ze wszystkich opłat. Na ile? Wydawca uznał, że pisarz tę liczbę opuścił. Zdanie można też czytać inaczej: dziesięć lat wolnych dla osadzonych, dwanaście dla nowych. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Pierwsze pismo wydał Jan z Czarnkowa, podkanclerzy i autor słynnej kroniki. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Był to ostatni rok życia króla.
 
@@ -1310,4 +1312,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1358–1397, protokół z 1681 roku i zapis z 1734 roku znamy z druków, nie z oryginałów. W historii o próbie wody nie podano, w którym roku się odbyła. Dokument króla z 1370 roku i artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1358–1397, protokół z 1681 roku i zapis z 1734 roku znamy z druków, nie z oryginałów. W historii o próbie wody nie podano, w którym roku się odbyła. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Starego Gronowa, w: Ziemia Czarne, https://adamzorib.github.io/stare-gronowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
