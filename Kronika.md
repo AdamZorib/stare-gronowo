@@ -554,7 +554,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1349** — Pierwsza wzmianka o wsi, pod nazwą „Grymowo”. [9](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873)
 
-**2 I 1358** — Engilke traci urząd i dostaje łany w Bukowie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**2 I 1358** — Engilke ma łany w Bukowie za utracony urząd. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **30 I 1370** — Kazimierz Wielki każe założyć wieś na nowo. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
