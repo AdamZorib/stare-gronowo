@@ -518,6 +518,10 @@ Przy okazji czterech siłaczy nosiło walizki po sześćdziesiąt kilogramów i�
 
 We wrześniu 2005 roku około dwustu rodzin ze Starego i [Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/) zgodziło się co miesiąc wpłacać pieniądze na remont kościoła. Dość regularnie płaciło 170 rodzin. Zbierano średnio dwa tysiące złotych miesięcznie. W czerwcu 2006 roku było ponad 16 tysięcy. To starczało na początek remontu wieży, zaplanowany na wrzesień. Brakowało jeszcze około 20 tysięcy. Proboszcz mówił, że parafia nie ma tylu pieniędzy, ale może pożyczać tysiąc złotych miesięcznie. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586) W listopadzie 2009 roku proboszcz z Debrzna powiedział gazecie, że wieżę w Starym Gronowie wyremontowano. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
+### Za duża paczka
+
+Jesienią 2006 roku mieszkaniec Starego Gronowa czekał na zderzaki do samochodu. Zapłacił za przesyłkę około 80 złotych i był pewny, że poczta przywiezie ją do domu. Paczka miała 1,8 metra długości i 70 centymetrów szerokości. Zderzaki zostały jednak na poczcie w [Debrznie](https://adamzorib.github.io/debrzno/). Poczta tłumaczyła, że paczka nie zmieściła się do corsy, którą jeździła doręczycielka. Zostawiła więc zawiadomienie i przeprosiła. Adresat długo pracował, dlatego urząd poczekał na niego do osiemnastej, dwie godziny dłużej niż zwykle. Zderzaki zmieściły się do opla astry. Naprawę samochodu trzeba było przełożyć o tydzień. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
+
 ### Pomnik przed sklepem
 
 Właścicielka sklepu kupiła go razem z placem, na którym stał pomnik Armii Czerwonej. „Uszkodziłam trzy kosiarki”, skarżyła się. Sołtys odpowiadał: działka jest jej, „pomnik nasz”. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82259) W październiku 2007 roku zwołano zebranie wsi. Starsi mówili, że żołnierze nie tylko przepędzili Niemców. Okradali też domy i gwałcili kobiety. Większość była za rozbiórką. Pomnik zniknął w czerwcu 2008 roku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
@@ -655,6 +659,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 2001** — 223 podpisy przeciw masztowi. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
 
 **2002** — Wieś dostaje dwór. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405)
+
+**3 XI 2006** — Gazeta o paczce, która nie zmieściła się do samochodu poczty. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
 **5 V 2007** — Straż dostaje wóz bojowy. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
@@ -1284,6 +1290,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 146. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604) · PL  
    S. 3: „SOS dla powodzian”, zbiórki w powiecie. Sołtys Starego Gronowa obiecuje zboże. — Odczyt ze skanu · XII 2026
+
+147. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) · PL  
+   S. 2: „Duży kłopot z dużą przesyłką”, zderzaki dla mieszkańca Starego Gronowa. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
