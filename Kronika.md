@@ -116,7 +116,7 @@ Opis szkoły w Grunau, druk z 1883 roku. [15](https://www.digitale-sammlungen
 
 ### Odwrót Napoleona
 
-Napoleon przegrał w Rosji. 17 stycznia 1813 roku pod Grunau zebrał się pruski batalion, który osłaniał odwrót cesarskiej gwardii. Rosjanie skręcili za Francuzami i zabrali im prawie wszystkie wozy. [16](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=10)
+Napoleon przegrał w Rosji. 17 stycznia 1813 roku pod Grunau zebrał się pruski batalion, który osłaniał odwrót cesarskiej gwardii. Rosjanie skręcili za Francuzami i zabrali im prawie wszystkie wozy. [16](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=10) To najpewniej batalion majora von Schuttera. Nocował potem w Debrznie i opowiada o nim [tamtejsza kronika](https://adamzorib.github.io/debrzno/#kozacy1813).
 
 ### Generał naprawia drogi
 
@@ -312,7 +312,7 @@ Wiadomość o siódmym synu garncarza Fladera z Grunau w gazecie z 14 czerwc
 
 ### Nowa strzelnica
 
-11 czerwca 1911 roku baron Knigge, dziedzic Grunau, otwierał we wsi nową strzelnicę. Przyjechały bractwa strzeleckie z Sępólna, Debrzna i Chojnic. Baron wygłosił mowę. Najlepiej strzelał mistrz malarski Krueger z Debrzna i to on zabrał do domu ciężki srebrny puchar. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
+11 czerwca 1911 roku baron Knigge, dziedzic Grunau, otwierał we wsi nową strzelnicę. Przyjechały bractwa strzeleckie z Sępólna, Debrzna i Chojnic. Baron wygłosił mowę. Najlepiej strzelał mistrz malarski Krueger z Debrzna. Został królem jubileuszowym i zabrał do domu ciężki srebrny puchar. [72](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_139_166237/page/n6/mode/1up)
 
 ![Nowa strzelnica](assets/strzelnica-1911.webp)
 
