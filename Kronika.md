@@ -128,7 +128,7 @@ Berlińska gazeta chwali nową drogę. [17](https://www.digitale-sammlungen.de/d
 
 ### Huta w lesie
 
-Za czasów generała w lesie działała huta szkła. W 1821 roku zapowiedział, że wydzierżawi ją na dwanaście lat. [19](https://www.digitale-sammlungen.de/de/view/bsb10001666?page=571) Dwa lata później dzierżawcy szukała już wdowa po nim. Huta, pisała, leży „pośrodku lasów”, pięć mil od rzeki, którą można wysłać towar. [20](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=342)
+Za czasów generała w lesie działała huta szkła. W 1821 roku zapowiedział, że wydzierżawi ją na dwanaście lat. [19](https://www.digitale-sammlungen.de/de/view/bsb10001666?page=571) Dwa lata później dzierżawcy szukała już wdowa po nim. Huta, pisała, leży „pośrodku lasów”, pięć mil od Noteci, którą można wysłać towar. [20](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=342)
 
 ![„Pośrodku lasów”](assets/huta1823.webp)
 
