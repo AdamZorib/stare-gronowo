@@ -504,7 +504,7 @@ Razem z synem planował nową, większą oborę. „Takiej bez jaskółek”, u
 
 ### Ochotnicza straż pożarna
 
-W kwietniu 2005 roku gazeta opisała wyjazd dziewcząt z młodzieżowej drużyny pożarniczej ze Starego Gronowa. Były na zawodach w Blatnie w Czechach, mieście partnerskim Debrzna. Startowało 25 zespołów, najwięcej czeskich. Dziewczęta zajęły czwarte miejsce. Wygrały za to dodatkową konkurencję, a w niej maskotkę czeskich strażaków, krokodyla. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
+W kwietniu 2005 roku gazeta opisała wyjazd dziewcząt z młodzieżowej drużyny pożarniczej ze Starego Gronowa. Były na zawodach w Blatnie w Czechach, mieście partnerskim Debrzna. Startowało 25 zespołów, najwięcej czeskich. Dziewczęta zajęły czwarte miejsce. Wygrały za to dodatkową konkurencję, a w niej maskotkę czeskich strażaków, krokodyla. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778) Przed wyjazdem siedem dziewcząt miało w szkole w Starym Gronowie szkolenie z zawodowymi strażakami. Ćwiczyły gaszenie gaśnicą, pierwszą pomoc i przenoszenie rannego na krześle, a także strzelanie i rzut granatem. Do Czech miało pojechać pięć najlepszych. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
 W 2007 roku gazeta napisała, że ochotniczą straż założono we wsi na nowo dwa lata wcześniej. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) Strażacy byli tu jednak już w kwietniu 2003 roku. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) Skąd ta różnica, nie wiemy. W kwietniu 2005 roku gazeta pisała, że wygrywają wiele zawodów w powiecie. Prosili wtedy burmistrza o nowy wóz. Odpowiedział, że w tym roku to niemożliwe. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81777) W lipcu wygrali zawody gminy w Debrznie. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) W maju 2007 roku straż miała około pięćdziesięciu członków. W sobotę 5 maja dostała wóz bojowy, używanego stara ze straży w Debrznie. Samochód, który miała wcześniej, nadawał się głównie do wożenia wody. Nowy nabytek przywitano butelką szampana. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
@@ -513,6 +513,12 @@ W 2007 roku gazeta napisała, że ochotniczą straż założono we wsi na nowo
 W sierpniu 2005 roku gazeta opisała turniej sołectw w Starym Gronowie. Sąsiedzi z [Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/) nie dojechali. Przyjechała za to drużyna z Witkowa w województwie kujawsko-pomorskim. Przeciągano linę, śpiewano przepis kucharski na melodię „Kawiarenek” i karmiono się jogurtem z zawiązanymi oczami. Gospodarze wygrali jednym punktem. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
 
 Przy okazji czterech siłaczy nosiło walizki po sześćdziesiąt kilogramów i przewracało ogromną oponę od ciągnika. Trzeba było zrobić to sześć razy i nie każdy dał radę. Jeden ze strażaków, już poza konkursem, przewrócił ją siedem razy. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
+
+### Córka, zięć i może wnuczka
+
+We wrześniu 2005 roku gazeta opisała dwudzieste urodziny zespołu Gronowianki. Na początku śpiewało w nim czternaście kobiet. Po dwudziestu latach było dziewięć kobiet i dwóch panów. Szefowa miała w zespole córkę i zięcia. Chciała wciągnąć jeszcze siedemnastoletnią wnuczkę. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958)
+
+Na urodziny przyjechały inne zespoły z gminy, między innymi Strzeczonianki i Słupianki. Był toast i zabawy. Do jednej potrzebny był wałek. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958)
 
 ### Składka na wieżę
 
@@ -659,6 +665,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 2001** — 223 podpisy przeciw masztowi. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
 
 **2002** — Wieś dostaje dwór. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67405)
+
+**IX 2005** — Gazeta opisuje dwudzieste urodziny zespołu Gronowianki. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958)
 
 **3 XI 2006** — Gazeta o paczce, która nie zmieściła się do samochodu poczty. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
@@ -1293,6 +1301,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 147. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) · PL  
    S. 2: „Duży kłopot z dużą przesyłką”, zderzaki dla mieszkańca Starego Gronowa. — Tekst rozpoznany maszynowo · XII 2026
+
+148. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 IV 2005, nr 13 (337)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) · PL  
+   S. 6: Krzysztof Lichucki, „Kobiety z granatem”, szkolenie przed zawodami w Blatnie. — Tekst rozpoznany maszynowo · XII 2026
+
+149. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) · PL  
+   S. 9: „Dwudziestolatki”, jubileusz zespołu Gronowianki. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
